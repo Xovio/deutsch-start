@@ -1,0 +1,45 @@
+# Kurs (Module & Lektionen)
+**Stand:** 2026-11-30 · **Status:** live
+
+## Zweck
+Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und Sätzen, einem „Gut zu wissen“-Abschnitt und optional einem Dialog. Reihenfolge = Priorität im Alltag Neuankommender.
+
+## Aktueller Inhalt (199 Einträge)
+| # | Modul | Datei | Lektionen | Dialog in |
+|---|---|---|---|---|
+| 1 | 👋 Erste Schritte | `m1.json` | Hallo & Tschüss · Sich vorstellen · Ich verstehe nicht · Zahlen 0–12 · Zahlen bis 100 | m1l2 (Sprachkurs) |
+| 2 | 🩺 Notfall & Gesundheit | `m2.json` | Notfall · Der Körper · Schmerzen & Symptome · Beim Arzt & in der Apotheke | m2l4 (Arzt anrufen) |
+| 3 | 🏛️ Behörden | `m3.json` | Ämter & Termine · Dokumente · Formulare ausfüllen · Briefe vom Amt | m3l2 (Bürgeramt) |
+| 4 | 🛒 Einkaufen & Geld | `m4.json` | Im Supermarkt · Preise & Bezahlen · Pfand & Öffnungszeiten | m4l2 (Kasse) |
+| 5 | 🏠 Wohnen | `m5.json` | Die Wohnung · Miete & Vermieter · Müll & Hausordnung | m5l2 (Hausmeister) |
+
+## Wie es funktioniert
+- Datenmodell in `src/content/types.ts`: `Module` → `Lesson` → `Item` (`id`, `de`, `tr.{uk,en}`, optional `note`), `Lesson.dialog` optional.
+- `src/content/index.ts` lädt alle Module (Reihenfolge = Anzeige), baut einen Index `findItem / findLesson / findModule`.
+- Startseite schlägt per „Weiterlernen“-Karte die erste nicht abgeschlossene Lektion in Kursreihenfolge vor.
+- Eine Lektion gilt als abgeschlossen, wenn sie einmal durchgespielt wurde (`completedLessons`). Ihre Wörter kommen dann in die [Wiederholung](../wiederholung/README.md).
+
+## Dateien
+`src/content/m*.json`, `src/content/index.ts`, `src/content/types.ts`, `src/screens/Home.tsx`, `src/screens/ModuleView.tsx`, `scripts/check-content.mjs`
+
+## Erweitern
+**Neues Modul:**
+1. `src/content/mN.json` anlegen (Struktur wie `m3.json`).
+2. In `src/content/index.ts` importieren und in `modules` eintragen.
+3. `npm run build`: die Inhaltsprüfung meldet fehlende Übersetzungen, doppelte IDs, Lektionen mit < 4 Einträgen.
+
+**Regeln für Einträge:**
+- IDs: `m<Modul>l<Lektion>-<kurzname>`, z. B. `m3l2-reisepass`. **Nie umbenennen**, sonst geht Fortschritt verloren.
+- Nomen immer mit Artikel (`der Brief`). Höflich mit „Sie“.
+- 8–12 Einträge pro Lektion, mindestens 4 (für Multiple-Choice-Ablenker).
+- Sätze ohne „…“ mit ≥ 3 Wörtern werden automatisch auch als „Satz bauen“ abgefragt. Platzhalter „…“ nur, wo die Lernende selbst etwas einsetzt.
+- `note` für Grammatik-/Kulturhinweise, kurz halten.
+
+## Offene Punkte & Ideen
+- Ukrainische Übersetzungen von Muttersprachlerin gegenlesen lassen (alle Module).
+- Weitere Module: Unterwegs (ÖPNV, Deutschlandticket), Arbeit & Jobcenter, Kinder (Kita/Schule), Uhrzeit & Termine, Bank & Post.
+- Freischaltlogik? Bewusst keine: alle Module sind frei wählbar.
+- Einstufung: Wer schon etwas kann, sollte Lektionen überspringen können.
+
+## Verlauf
+- 2026-11-30: Module 1–2 (MVP), danach Module 3–5 mit Dialogen.

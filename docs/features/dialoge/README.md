@@ -1,0 +1,29 @@
+# Dialoge (Rollenspiele)
+**Stand:** 2026-11-30 · **Status:** live
+
+## Zweck
+Gelernte Sätze in einer echten Gesprächssituation anwenden (Bürgeramt, Arzt anrufen, Kasse …). Die Lernende spielt eine Rolle und wählt passende Antworten.
+
+## Wie es funktioniert
+- `Lesson.dialog = { scene: Tr, partner: string, lines: DialogLine[] }`
+- `who: "a"` = Gegenüber: erscheint automatisch und wird vorgelesen (ca. 1,4 s Pause pro Zeile).
+- `who: "b"` = Lernende: Sie sieht die Bedeutung in ihrer Sprache und wählt zwischen der richtigen deutschen Zeile und den `wrong`-Alternativen. Falsche Wahl wird rot markiert, sie darf erneut wählen.
+- Dialoge gehen nicht in die Bewertung/Wiederholung ein.
+
+## Vorhandene Dialoge
+m1l2 Sprachkurs-Vorstellung · m2l4 Arzttermin am Telefon · m3l2 Anmeldung im Bürgeramt · m4l2 Supermarktkasse · m5l2 Hausmeister wegen Heizung
+
+## Regeln für neue Dialoge
+- 4–8 Zeilen, abwechselnd, natürlich gesprochenes Deutsch.
+- `wrong`-Alternativen: grammatisch plausibel, inhaltlich klar falsch, möglichst nur aus bekannten Wörtern. 2 Stück.
+- Gegenüber realistisch benennen (`Mitarbeiterin`, `Praxis`, `Kassierer` …).
+- Die Inhaltsprüfung verlangt `wrong` bei allen `b`-Zeilen.
+
+## Dateien
+`src/screens/DialogExercise.tsx`, Inhalte in `src/content/m*.json`
+
+## Offene Punkte & Ideen
+- Offene Antworten (Sätze selbst bauen) statt Auswahl.
+- Verzweigte Dialoge (verschiedene Wege).
+- Dialoge auch einzeln wiederholbar machen (eigener Bereich „Rollenspiele“).
+- Echte Audioaufnahmen mit zwei Stimmen.

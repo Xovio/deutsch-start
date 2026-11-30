@@ -26,23 +26,27 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 - Ukrainische Übersetzungen sollen von Muttersprachlern gegengelesen werden. Unsichere Stellen im Commit oder in einer Notiz markieren.
 - Behörden- und Rechtsinfos sind **Orientierung, keine Rechtsberatung**. Bei Infos, die sich ändern können (Telefonnummern, Fristen, Ticketpreise), Stand-Datum angeben und auf offizielle Stellen verweisen.
 
-## Struktur
-- `src/content/` – Kursmodule (`m*.json`, neue Module in `index.ts` eintragen), Sofort-Hilfe (`help.json`), Wissensdatenbank (`knowledge.json`), Typen (`types.ts`)
-- `src/exercises.ts` – baut die Übungsfolge einer Lektion/Wiederholung (Multiple Choice, Hören, Satz bauen, Dialog)
-- `src/screens/` – Bildschirme (Start, Modul, Lektion/Wiederholung, Sofort-Hilfe, Einstellungen) und Übungskomponenten
-- `scripts/check-content.mjs` – Inhaltsprüfung
+## Dokumentation – hier starten
+**Neue Chats:** Erst diese Datei, dann die Doku des Features lesen, an dem gearbeitet wird. **Nach jeder Änderung** die betroffene Feature-Doku aktualisieren (Stand-Datum, „Wie es funktioniert“, „Offene Punkte“).
 
-## Dialoge
-Eine Lektion kann einen `dialog` haben (Rollenspiel am Ende der Lektion). Sprecher `a` ist das Gegenüber, `b` die Lernende. Jede `b`-Zeile braucht `wrong`-Alternativen: plausibel klingend, aber inhaltlich klar falsch, und nur aus bereits bekannten Wörtern gebaut.
-- `src/i18n.ts` – UI-Texte; `src/storage.ts` – lokaler Speicher; `src/srs.ts` – Wiederholung in Abständen; `src/speech.ts` – Sprachausgabe
+Übersicht: [docs/README.md](docs/README.md)
 
-## Wissensdatenbank „Deutschland verstehen“
-Artikel in `src/content/knowledge.json`: kurz, in der Muttersprache, mit Fokus auf das, was in Deutschland **anders** ist als anderswo. Jeder Artikel hat eine Zusammenfassung, Absätze, eine „Was tun?“-Liste, optional `words` (IDs von Kurswörtern) und offizielle `sources` (nur https, nur seriöse/offizielle Seiten). Nach inhaltlicher Prüfung `asOf` aktualisieren. Keine genauen Beträge oder Fristen, die sich oft ändern, ohne Verweis auf die offizielle Quelle.
+| Woran arbeitest du? | Doku | Wichtigste Dateien |
+|---|---|---|
+| Module, Lektionen, Vokabeln | [docs/features/kurs](docs/features/kurs/README.md) | `src/content/m*.json`, `src/content/index.ts` |
+| Übungsarten, Lektionsablauf | [docs/features/uebungen](docs/features/uebungen/README.md) | `src/exercises.ts`, `src/screens/Session.tsx` |
+| Rollenspiel-Dialoge | [docs/features/dialoge](docs/features/dialoge/README.md) | `src/screens/DialogExercise.tsx` |
+| Wiederholung / Spaced Repetition | [docs/features/wiederholung](docs/features/wiederholung/README.md) | `src/srs.ts` |
+| Sofort-Hilfe | [docs/features/sofort-hilfe](docs/features/sofort-hilfe/README.md) | `src/content/help.json`, `src/screens/Help.tsx` |
+| Wissensdatenbank | [docs/features/wissensdatenbank](docs/features/wissensdatenbank/README.md) | `src/content/knowledge.json`, `src/screens/Knowledge.tsx` |
+| Design, Farben, Hell/Dunkel | [docs/features/design](docs/features/design/README.md) | `src/styles.css`, `src/theme.ts` |
+| Speicher, Einstellungen | [docs/features/speicher-einstellungen](docs/features/speicher-einstellungen/README.md) | `src/storage.ts`, `src/screens/Settings.tsx` |
+| Sprachausgabe | [docs/features/sprachausgabe](docs/features/sprachausgabe/README.md) | `src/speech.ts` |
+| Erklärsprachen, UI-Texte | [docs/features/mehrsprachigkeit](docs/features/mehrsprachigkeit/README.md) | `src/i18n.ts`, `src/content/types.ts` |
+| Offline, Installation, Deploy | [docs/features/pwa-deployment](docs/features/pwa-deployment/README.md) | `vite.config.ts`, `.github/workflows/deploy.yml` |
+| Grundlagen-Recherche | [docs/research](docs/research/README.md) | – |
 
-## Ideen für später
-- Weitere Artikel für die Wissensdatenbank (z. B. Kita/Schule, Arbeit & Steuern, ÖPNV/Deutschlandticket, Integrationskurs, Versicherungen)
-- Lückentext-Übungen
-- „Brief verstehen“: typische Behördenbriefe Schritt für Schritt erklärt
-- Weitere Erklärsprachen (Russisch, Arabisch mit RTL-Layout, …)
-- Echte Audioaufnahmen statt Sprachausgabe
-- Verpackung als Store-App (Capacitor)
+Neues Feature → eigenen Ordner unter `docs/features/` mit der Vorlage aus [docs/README.md](docs/README.md) anlegen und hier in die Tabelle eintragen.
+
+## Roadmap & Ideen
+Konzept und Roadmap: [KONZEPT.md](KONZEPT.md). Feature-spezifische Ideen stehen in der jeweiligen Doku unter „Offene Punkte & Ideen“.

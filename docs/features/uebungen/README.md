@@ -1,0 +1,40 @@
+# Übungen
+**Stand:** 2026-11-30 · **Status:** live
+
+## Zweck
+Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind ohne Strafe, falsche Antworten kommen später in anderer Form noch einmal.
+
+## Übungsarten
+| `kind` | Was passiert | Wann |
+|---|---|---|
+| `intro` | Neues Wort zeigen und vorlesen, mit Übersetzung und Hinweis | Neue Lektion, in 3er-Gruppen |
+| `mc-de` | Deutsch sehen/hören → Bedeutung wählen (4 Optionen) | Erste Abfrage jeder Gruppe |
+| `mc-tr` | Übersetzung sehen → deutschen Ausdruck wählen | Gemischte Runde, Wiederholung |
+| `listen` | Nur hören → deutschen Text wählen | Nur wenn eine deutsche Stimme vorhanden ist |
+| `build` | Satz aus Wortbausteinen zusammentippen | Sätze ≥ 3 Wörter ohne „…“, doppelt gewichtet |
+| `dialog` | Rollenspiel, siehe [Dialoge](../dialoge/README.md) | Immer am Ende der Lektion |
+
+## Wie es funktioniert
+- `src/exercises.ts` → `buildLessonQueue`: je 3 Einträge `intro` und dann `mc-de`, danach eine gemischte Runde über alle Einträge (zufällige Art außer `mc-de`), zum Schluss der Dialog.
+- `buildReviewQueue`: jeder fällige Eintrag einmal, zufällige Art.
+- Ablenker (`buildOptions`): andere Einträge aus dem Pool mit verschiedenem Deutsch **und** verschiedener Übersetzung. Pool: in Lektionen die Lektion selbst, in der Wiederholung nur bereits gelernte Wörter.
+- `src/screens/Session.tsx` steuert den Ablauf. Falsche Antwort → derselbe Eintrag wird in anderer Übungsart neu eingereiht, **vor** einem abschließenden Dialog. Bewertet wird nur der erste Versuch (`firstTry`), das fließt in die [Wiederholung](../wiederholung/README.md).
+- Satzbau: `BuildExercise.tsx`, Satzzeichen am Ende bleiben fest, Vergleich wortgenau (Groß-/Kleinschreibung zählt).
+
+## Dateien
+`src/exercises.ts`, `src/screens/Session.tsx`, `src/screens/BuildExercise.tsx`, `src/screens/DialogExercise.tsx`, `src/components.tsx` (ProgressBar, SpeakButton)
+
+## Erweitern (neue Übungsart)
+1. Variante zu `Exercise` in `exercises.ts` hinzufügen und in `quiz()` / `randomKind()` erzeugen.
+2. Darstellung in `Session.tsx` (bei eigenem Zustand eine eigene Komponente mit `key={pos}`), Bewertung über `grade(ok)`.
+3. UI-Texte in `src/i18n.ts` (uk + en).
+
+## Offene Punkte & Ideen
+- Lückentext (Wort im Satz ergänzen).
+- Sprechen üben (Spracherkennung, offline schwierig: prüfen).
+- Tippen statt Auswählen für Fortgeschrittene.
+- Lektionslänge prüfen: ca. 30–35 Schritte bei 11 Einträgen. Eventuell zu lang, Feedback abwarten.
+- Lernende entscheiden lassen, Satzbau-Tiles per Drag & Drop zu verschieben.
+
+## Verlauf
+- 2026-11-30: intro/mc/listen (MVP), danach build + dialog. Bugfixes: veralteter Zustand bei schnellem Tippen, Wiederholungen hinter dem Dialog.
