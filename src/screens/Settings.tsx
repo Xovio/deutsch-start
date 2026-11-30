@@ -1,0 +1,96 @@
+import { useRef, useState } from 'react';
+import type { Lang } from '../content/types';
+import { t } from '../i18n';
+import { defaultState, exportState, parseState, type AppState } from '../storage';
+import { Header } from '../components';
+
+interface Props {
+  state: AppState;
+  lang: Lang;
+  update: (s: AppState) => void;
+  go: (path: string) => void;
+}
+
+export function Settings({ state, lang, update, go }: Props) {
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [msg, setMsg] = useState<string | null>(null);
+
+  const onImport = async (file: File) => {
+    try {
+      const parsed = parseState(JSON.parse(await file.text()));
+      if (!parsed) throw new Error('invalid');
+      update(parsed);
+      setMsg(t(parsed.lang ?? lang, 'importOk'));
+    } catch {
+      setMsg(t(lang, 'importFail'));
+    }
+  };
+
+  return (
+    <div className="screen">
+      <Header title={t(lang, 'settings')} lang={lang} onBack={() => go('/')} />
+      <main className="content">
+        <section className="card">
+          <h2>{t(lang, 'language')}</h2>
+          <div className="segmented">
+            {(['uk', 'en'] as Lang[]).map((l) => (
+              <button key={l} className={state.lang === l ? 'active' : ''} onClick={() => update({ ...state, lang: l })}>
+                {l === 'uk' ? '🇺🇦 Українська' : '🇬🇧 English'}
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <section className="card">
+          <h2>{t(lang, 'speechRate')}</h2>
+          <div className="segmented">
+            <button className={!state.slowSpeech ? 'active' : ''} onClick={() => update({ ...state, slowSpeech: false })}>
+              {t(lang, 'normal')}
+            </button>
+            <button className={state.slowSpeech ? 'active' : ''} onClick={() => update({ ...state, slowSpeech: true })}>
+              🐢 {t(lang, 'slow')}
+            </button>
+          </div>
+        </section>
+
+        <section className="card">
+          <h2>{t(lang, 'backup')}</h2>
+          <p className="muted">{t(lang, 'backupHint')}</p>
+          <div className="row">
+            <button className="btn" onClick={() => exportState(state)}>
+              ⬇️ {t(lang, 'exportBtn')}
+            </button>
+            <button className="btn" onClick={() => fileRef.current?.click()}>
+              ⬆️ {t(lang, 'importBtn')}
+            </button>
+            <input
+              ref={fileRef}
+              type="file"
+              accept="application/json,.json"
+              hidden
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                if (f) onImport(f);
+                e.target.value = '';
+              }}
+            />
+          </div>
+          {msg && <p className="small">{msg}</p>}
+        </section>
+
+        <section className="card">
+          <button
+            className="btn danger"
+            onClick={() => {
+              if (confirm(t(lang, 'resetConfirm'))) update({ ...defaultState(), lang: state.lang });
+            }}
+          >
+            {t(lang, 'reset')}
+          </button>
+        </section>
+
+        <p className="muted small center">{t(lang, 'about')}</p>
+      </main>
+    </div>
+  );
+}

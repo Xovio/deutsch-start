@@ -1,0 +1,143 @@
+{
+  "id": "m1",
+  "icon": "👋",
+  "title": "Erste Schritte",
+  "titleTr": { "uk": "Перші кроки", "en": "First steps" },
+  "info": {
+    "title": { "uk": "«Ви» і «ти» в Німеччині", "en": "Formal and informal “you” in Germany" },
+    "paragraphs": [
+      {
+        "uk": "У німецькій є дві форми звертання: «Sie» (Ви) і «du» (ти). З незнайомими людьми, в установах, у лікаря, у магазині та на роботі з начальством завжди кажуть «Sie».",
+        "en": "German has two ways to say “you”: the polite “Sie” and the informal “du”. With strangers, at offices, at the doctor’s, in shops and with your boss, always use “Sie”."
+      },
+      {
+        "uk": "«du» кажуть друзям, родині, дітям і часто колегам — зазвичай після того, як вам це запропонують («Wollen wir uns duzen?»).",
+        "en": "“du” is for friends, family, children and often colleagues — usually after they offer it (“Wollen wir uns duzen?”)."
+      },
+      {
+        "uk": "Не соромтеся казати, що ви не розумієте. Фраза «Bitte langsam» (Повільніше, будь ласка) — абсолютно нормальна, і більшість людей охоче говорять повільніше.",
+        "en": "Don’t be shy about saying you don’t understand. “Bitte langsam” (Slowly, please) is completely normal, and most people will happily slow down."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m1l1",
+      "title": "Hallo & Tschüss",
+      "titleTr": { "uk": "Привітання і прощання", "en": "Hello & goodbye" },
+      "items": [
+        { "id": "m1l1-hallo", "de": "Hallo!", "tr": { "uk": "Привіт!", "en": "Hello! / Hi!" } },
+        { "id": "m1l1-morgen", "de": "Guten Morgen!", "tr": { "uk": "Доброго ранку!", "en": "Good morning!" } },
+        {
+          "id": "m1l1-tag",
+          "de": "Guten Tag!",
+          "tr": { "uk": "Добрий день!", "en": "Good day! / Hello!" },
+          "note": {
+            "uk": "Ввічливе привітання для установ, магазинів і незнайомих людей.",
+            "en": "The polite greeting for offices, shops and strangers."
+          }
+        },
+        { "id": "m1l1-abend", "de": "Guten Abend!", "tr": { "uk": "Добрий вечір!", "en": "Good evening!" } },
+        { "id": "m1l1-tschuess", "de": "Tschüss!", "tr": { "uk": "Бувай! / Па-па!", "en": "Bye!" } },
+        {
+          "id": "m1l1-wiedersehen",
+          "de": "Auf Wiedersehen!",
+          "tr": { "uk": "До побачення!", "en": "Goodbye!" },
+          "note": { "uk": "Ввічлива форма прощання.", "en": "The polite way to say goodbye." }
+        },
+        { "id": "m1l1-danke", "de": "Danke!", "tr": { "uk": "Дякую!", "en": "Thank you!" } },
+        {
+          "id": "m1l1-bitte",
+          "de": "Bitte.",
+          "tr": { "uk": "Будь ласка.", "en": "Please. / You’re welcome." },
+          "note": {
+            "uk": "«Bitte» означає і «будь ласка» (прохання), і «нема за що» (відповідь на «Danke»).",
+            "en": "“Bitte” means both “please” and “you’re welcome” (reply to “Danke”)."
+          }
+        },
+        { "id": "m1l1-entschuldigung", "de": "Entschuldigung!", "tr": { "uk": "Вибачте!", "en": "Excuse me! / Sorry!" } },
+        { "id": "m1l1-ja", "de": "Ja.", "tr": { "uk": "Так.", "en": "Yes." } },
+        { "id": "m1l1-nein", "de": "Nein.", "tr": { "uk": "Ні.", "en": "No." } }
+      ]
+    },
+    {
+      "id": "m1l2",
+      "title": "Sich vorstellen",
+      "titleTr": { "uk": "Представитися", "en": "Introducing yourself" },
+      "items": [
+        { "id": "m1l2-heisse", "de": "Ich heiße …", "tr": { "uk": "Мене звати …", "en": "My name is …" } },
+        { "id": "m1l2-wieheissen", "de": "Wie heißen Sie?", "tr": { "uk": "Як Вас звати?", "en": "What is your name?" } },
+        { "id": "m1l2-ukraine", "de": "Ich komme aus der Ukraine.", "tr": { "uk": "Я з України.", "en": "I come from Ukraine." } },
+        { "id": "m1l2-woher", "de": "Woher kommen Sie?", "tr": { "uk": "Звідки Ви?", "en": "Where are you from?" } },
+        { "id": "m1l2-wohne", "de": "Ich wohne in …", "tr": { "uk": "Я живу в …", "en": "I live in …" } },
+        { "id": "m1l2-freut", "de": "Freut mich!", "tr": { "uk": "Приємно познайомитися!", "en": "Nice to meet you!" } },
+        { "id": "m1l2-wiegehts", "de": "Wie geht es Ihnen?", "tr": { "uk": "Як у Вас справи?", "en": "How are you?" } },
+        { "id": "m1l2-gutdanke", "de": "Gut, danke. Und Ihnen?", "tr": { "uk": "Добре, дякую. А у Вас?", "en": "Fine, thanks. And you?" } },
+        { "id": "m1l2-alt", "de": "Ich bin 30 Jahre alt.", "tr": { "uk": "Мені 30 років.", "en": "I am 30 years old." } }
+      ]
+    },
+    {
+      "id": "m1l3",
+      "title": "Ich verstehe nicht",
+      "titleTr": { "uk": "Я не розумію", "en": "I don’t understand" },
+      "items": [
+        { "id": "m1l3-verstehe", "de": "Ich verstehe nicht.", "tr": { "uk": "Я не розумію.", "en": "I don’t understand." } },
+        { "id": "m1l3-langsam", "de": "Bitte langsam.", "tr": { "uk": "Повільніше, будь ласка.", "en": "Slowly, please." } },
+        { "id": "m1l3-wiederholen", "de": "Können Sie das bitte wiederholen?", "tr": { "uk": "Можете, будь ласка, повторити?", "en": "Could you repeat that, please?" } },
+        { "id": "m1l3-englisch", "de": "Sprechen Sie Englisch?", "tr": { "uk": "Ви говорите англійською?", "en": "Do you speak English?" } },
+        { "id": "m1l3-wenig", "de": "Ich spreche nur wenig Deutsch.", "tr": { "uk": "Я говорю німецькою лише трохи.", "en": "I only speak a little German." } },
+        { "id": "m1l3-bedeutet", "de": "Was bedeutet das?", "tr": { "uk": "Що це означає?", "en": "What does that mean?" } },
+        { "id": "m1l3-aufschreiben", "de": "Können Sie das aufschreiben?", "tr": { "uk": "Можете це записати?", "en": "Could you write that down?" } },
+        { "id": "m1l3-dolmetscher", "de": "Ich brauche einen Dolmetscher.", "tr": { "uk": "Мені потрібен перекладач.", "en": "I need an interpreter." } },
+        { "id": "m1l3-weissnicht", "de": "Ich weiß es nicht.", "tr": { "uk": "Я не знаю.", "en": "I don’t know." } }
+      ]
+    },
+    {
+      "id": "m1l4",
+      "title": "Zahlen 0–12",
+      "titleTr": { "uk": "Числа 0–12", "en": "Numbers 0–12" },
+      "items": [
+        { "id": "m1l4-0", "de": "null", "tr": { "uk": "0 — нуль", "en": "0 — zero" } },
+        { "id": "m1l4-1", "de": "eins", "tr": { "uk": "1 — один", "en": "1 — one" } },
+        { "id": "m1l4-2", "de": "zwei", "tr": { "uk": "2 — два", "en": "2 — two" } },
+        { "id": "m1l4-3", "de": "drei", "tr": { "uk": "3 — три", "en": "3 — three" } },
+        { "id": "m1l4-4", "de": "vier", "tr": { "uk": "4 — чотири", "en": "4 — four" } },
+        { "id": "m1l4-5", "de": "fünf", "tr": { "uk": "5 — п’ять", "en": "5 — five" } },
+        { "id": "m1l4-6", "de": "sechs", "tr": { "uk": "6 — шість", "en": "6 — six" } },
+        { "id": "m1l4-7", "de": "sieben", "tr": { "uk": "7 — сім", "en": "7 — seven" } },
+        { "id": "m1l4-8", "de": "acht", "tr": { "uk": "8 — вісім", "en": "8 — eight" } },
+        { "id": "m1l4-9", "de": "neun", "tr": { "uk": "9 — дев’ять", "en": "9 — nine" } },
+        { "id": "m1l4-10", "de": "zehn", "tr": { "uk": "10 — десять", "en": "10 — ten" } },
+        { "id": "m1l4-11", "de": "elf", "tr": { "uk": "11 — одинадцять", "en": "11 — eleven" } },
+        { "id": "m1l4-12", "de": "zwölf", "tr": { "uk": "12 — дванадцять", "en": "12 — twelve" } }
+      ]
+    },
+    {
+      "id": "m1l5",
+      "title": "Zahlen bis 100",
+      "titleTr": { "uk": "Числа до 100", "en": "Numbers up to 100" },
+      "items": [
+        { "id": "m1l5-13", "de": "dreizehn", "tr": { "uk": "13 — тринадцять", "en": "13 — thirteen" } },
+        { "id": "m1l5-16", "de": "sechzehn", "tr": { "uk": "16 — шістнадцять", "en": "16 — sixteen" } },
+        { "id": "m1l5-17", "de": "siebzehn", "tr": { "uk": "17 — сімнадцять", "en": "17 — seventeen" } },
+        { "id": "m1l5-20", "de": "zwanzig", "tr": { "uk": "20 — двадцять", "en": "20 — twenty" } },
+        {
+          "id": "m1l5-21",
+          "de": "einundzwanzig",
+          "tr": { "uk": "21 — двадцять один", "en": "21 — twenty-one" },
+          "note": {
+            "uk": "Увага: німці кажуть спочатку одиниці, потім десятки — «один-і-двадцять».",
+            "en": "Careful: Germans say the ones first, then the tens — “one-and-twenty”."
+          }
+        },
+        { "id": "m1l5-30", "de": "dreißig", "tr": { "uk": "30 — тридцять", "en": "30 — thirty" } },
+        { "id": "m1l5-45", "de": "fünfundvierzig", "tr": { "uk": "45 — сорок п’ять", "en": "45 — forty-five" } },
+        { "id": "m1l5-50", "de": "fünfzig", "tr": { "uk": "50 — п’ятдесят", "en": "50 — fifty" } },
+        { "id": "m1l5-60", "de": "sechzig", "tr": { "uk": "60 — шістдесят", "en": "60 — sixty" } },
+        { "id": "m1l5-70", "de": "siebzig", "tr": { "uk": "70 — сімдесят", "en": "70 — seventy" } },
+        { "id": "m1l5-98", "de": "achtundneunzig", "tr": { "uk": "98 — дев’яносто вісім", "en": "98 — ninety-eight" } },
+        { "id": "m1l5-100", "de": "hundert", "tr": { "uk": "100 — сто", "en": "100 — one hundred" } }
+      ]
+    }
+  ]
+}

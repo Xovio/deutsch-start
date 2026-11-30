@@ -1,0 +1,57 @@
+{
+  "numbers": [
+    { "number": "112", "label": { "uk": "Швидка допомога і пожежна", "en": "Ambulance & fire brigade" } },
+    { "number": "110", "label": { "uk": "Поліція", "en": "Police" } },
+    { "number": "116 117", "label": { "uk": "Черговий лікар (вночі, у вихідні)", "en": "On-call doctor (nights, weekends)" } }
+  ],
+  "sections": [
+    {
+      "id": "h-verstaendigung",
+      "icon": "💬",
+      "title": { "uk": "Порозумітися", "en": "Communicating" },
+      "phrases": [
+        { "id": "h1", "de": "Ich verstehe nicht.", "tr": { "uk": "Я не розумію.", "en": "I don’t understand." } },
+        { "id": "h2", "de": "Bitte sprechen Sie langsam.", "tr": { "uk": "Будь ласка, говоріть повільно.", "en": "Please speak slowly." } },
+        { "id": "h3", "de": "Ich spreche nur wenig Deutsch.", "tr": { "uk": "Я говорю німецькою лише трохи.", "en": "I only speak a little German." } },
+        { "id": "h4", "de": "Sprechen Sie Englisch oder Ukrainisch?", "tr": { "uk": "Ви говорите англійською або українською?", "en": "Do you speak English or Ukrainian?" } },
+        { "id": "h5", "de": "Können Sie das bitte aufschreiben?", "tr": { "uk": "Можете, будь ласка, це записати?", "en": "Could you please write that down?" } },
+        { "id": "h6", "de": "Ich brauche einen Dolmetscher.", "tr": { "uk": "Мені потрібен перекладач.", "en": "I need an interpreter." } }
+      ]
+    },
+    {
+      "id": "h-notfall",
+      "icon": "🚨",
+      "title": { "uk": "Екстрений випадок", "en": "Emergency" },
+      "phrases": [
+        { "id": "h10", "de": "Hilfe! Bitte rufen Sie einen Krankenwagen!", "tr": { "uk": "Допоможіть! Будь ласка, викличте швидку!", "en": "Help! Please call an ambulance!" } },
+        { "id": "h11", "de": "Bitte rufen Sie die Polizei!", "tr": { "uk": "Будь ласка, викличте поліцію!", "en": "Please call the police!" } },
+        { "id": "h12", "de": "Ich brauche sofort einen Arzt.", "tr": { "uk": "Мені терміново потрібен лікар.", "en": "I need a doctor immediately." } },
+        { "id": "h13", "de": "Ich habe starke Schmerzen.", "tr": { "uk": "У мене сильний біль.", "en": "I am in severe pain." } },
+        { "id": "h14", "de": "Mein Kind ist krank.", "tr": { "uk": "Моя дитина хвора.", "en": "My child is sick." } }
+      ]
+    },
+    {
+      "id": "h-arzt",
+      "icon": "🩺",
+      "title": { "uk": "У лікаря", "en": "At the doctor’s" },
+      "phrases": [
+        { "id": "h20", "de": "Ich möchte einen Termin machen.", "tr": { "uk": "Я хочу записатися на прийом.", "en": "I would like to make an appointment." } },
+        { "id": "h21", "de": "Ich habe seit … Tagen Schmerzen hier.", "tr": { "uk": "У мене вже … днів болить ось тут.", "en": "I have had pain here for … days." } },
+        { "id": "h22", "de": "Ich bin allergisch gegen …", "tr": { "uk": "У мене алергія на …", "en": "I am allergic to …" } },
+        { "id": "h23", "de": "Ich brauche eine Krankmeldung.", "tr": { "uk": "Мені потрібен лікарняний.", "en": "I need a sick note." } }
+      ]
+    },
+    {
+      "id": "h-amt",
+      "icon": "🏛️",
+      "title": { "uk": "В установі", "en": "At an office" },
+      "phrases": [
+        { "id": "h30", "de": "Ich habe einen Termin um … Uhr.", "tr": { "uk": "У мене призначено на … годину.", "en": "I have an appointment at … o’clock." } },
+        { "id": "h31", "de": "Ich habe diesen Brief bekommen. Was muss ich tun?", "tr": { "uk": "Я отримав(ла) цей лист. Що мені потрібно зробити?", "en": "I received this letter. What do I have to do?" } },
+        { "id": "h32", "de": "Welche Dokumente brauche ich?", "tr": { "uk": "Які документи мені потрібні?", "en": "Which documents do I need?" } },
+        { "id": "h33", "de": "Können Sie mir bitte helfen, das Formular auszufüllen?", "tr": { "uk": "Можете, будь ласка, допомогти заповнити цей бланк?", "en": "Could you please help me fill in this form?" } },
+        { "id": "h34", "de": "Bis wann muss ich das abgeben?", "tr": { "uk": "До якого числа мені потрібно це здати?", "en": "By when do I have to hand this in?" } }
+      ]
+    }
+  ]
+}

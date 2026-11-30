@@ -1,0 +1,125 @@
+import { useEffect, useMemo, useState } from 'react';
+import { findItem, findLesson, findModule } from './content';
+import type { Item } from './content/types';
+import { buildLessonQueue, buildReviewQueue } from './exercises';
+import { t } from './i18n';
+import { answer, isDue, newCard } from './srs';
+import { speechAvailable } from './speech';
+import { loadState, saveState, type AppState } from './storage';
+import { Onboarding } from './screens/Onboarding';
+import { Home } from './screens/Home';
+import { ModuleView } from './screens/ModuleView';
+import { Session, type SessionResult } from './screens/Session';
+import { Help } from './screens/Help';
+import { Settings } from './screens/Settings';
+
+const REVIEW_LIMIT = 20;
+
+function useHashPath(): [string, (p: string) => void] {
+  const read = () => window.location.hash.replace(/^#/, '') || '/';
+  const [path, setPath] = useState(read);
+  useEffect(() => {
+    const onChange = () => {
+      setPath(read());
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener('hashchange', onChange);
+    return () => window.removeEventListener('hashchange', onChange);
+  }, []);
+  return [path, (p) => (window.location.hash = p)];
+}
+
+export function App() {
+  const [state, setState] = useState<AppState>(loadState);
+  const [path, go] = useHashPath();
+
+  const update = (s: AppState) => {
+    setState(s);
+    saveState(s);
+  };
+
+  useEffect(() => {
+    document.documentElement.lang = state.lang ?? 'de';
+  }, [state.lang]);
+
+  const dueIds = useMemo(
+    () => Object.entries(state.cards).filter(([id, c]) => findItem(id) && isDue(c)).map(([id]) => id),
+    // Recompute when cards change or the route changes (time passes between screens).
+    [state.cards, path],
+  );
+
+  if (!state.lang) return <Onboarding onChoose={(lang) => update({ ...state, lang })} />;
+  const lang = state.lang;
+  const [, route, param] = path.split('/');
+
+  if (route === 'module' && param) {
+    const module = findModule(param);
+    if (module) return <ModuleView module={module} state={state} lang={lang} go={go} />;
+  }
+
+  if (route === 'lesson' && param) {
+    const found = findLesson(param);
+    if (found) {
+      const { lesson, module } = found;
+      const pool = module.lessons.flatMap((l) => l.items);
+      const lessonPool = lesson.items.length >= 4 ? lesson.items : pool;
+      return (
+        <Session
+          key={lesson.id}
+          lang={lang}
+          slow={state.slowSpeech}
+          initialQueue={buildLessonQueue(lesson.items, lessonPool, lang, speechAvailable())}
+          pool={lessonPool}
+          finishText={t(lang, 'finishedLesson')}
+          onQuit={() => go(`/module/${module.id}`)}
+          onFinish={() => {
+            const cards = { ...state.cards };
+            for (const it of lesson.items) cards[it.id] ??= newCard();
+            const completedLessons = state.completedLessons.includes(lesson.id)
+              ? state.completedLessons
+              : [...state.completedLessons, lesson.id];
+            update({ ...state, cards, completedLessons });
+            go(`/module/${module.id}`);
+          }}
+        />
+      );
+    }
+  }
+
+  if (route === 'review') {
+    const items = dueIds
+      .sort((a, b) => state.cards[a].due - state.cards[b].due)
+      .slice(0, REVIEW_LIMIT)
+      .map((id) => findItem(id)!.item);
+    if (items.length > 0) {
+      // Distractors only come from words the learner has already met; fall back to the
+      // items' own lessons if that is too few to build four options.
+      let pool: Item[] = Object.keys(state.cards).flatMap((id) => findItem(id)?.item ?? []);
+      if (pool.length < 4) {
+        pool = [...new Set(items.map((it) => findItem(it.id)!.lesson))].flatMap((l) => l.items);
+      }
+      return (
+        <Session
+          key="review"
+          lang={lang}
+          slow={state.slowSpeech}
+          initialQueue={buildReviewQueue(items, pool, lang, speechAvailable())}
+          pool={pool}
+          finishText={t(lang, 'finishedReview')}
+          onQuit={() => go('/')}
+          onFinish={(r: SessionResult) => {
+            const cards = { ...state.cards };
+            for (const [id, ok] of Object.entries(r.firstTry)) if (cards[id]) cards[id] = answer(cards[id], ok);
+            update({ ...state, cards });
+            go('/');
+          }}
+        />
+      );
+    }
+  }
+
+  if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;
+  if (route === 'settings') return <Settings state={state} lang={lang} update={update} go={go} />;
+
+  return <Home state={state} lang={lang} dueCount={dueIds.length} go={go} />;
+}

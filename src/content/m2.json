@@ -1,0 +1,117 @@
+{
+  "id": "m2",
+  "icon": "🩺",
+  "title": "Notfall & Gesundheit",
+  "titleTr": { "uk": "Екстрені випадки і здоров’я", "en": "Emergencies & health" },
+  "info": {
+    "title": { "uk": "Як працює медицина в Німеччині", "en": "How healthcare works in Germany" },
+    "paragraphs": [
+      {
+        "uk": "112 — швидка допомога і пожежна, 110 — поліція. Дзвінки безкоштовні, навіть без SIM-картки. Вночі та у вихідні, якщо це не загроза життю, телефонуйте 116 117 — черговий лікар.",
+        "en": "112 is the ambulance and fire brigade, 110 is the police. Calls are free, even without a SIM card. At night and on weekends, if it’s not life-threatening, call 116 117 for the on-call doctor service."
+      },
+      {
+        "uk": "Зазвичай спочатку йдуть до сімейного лікаря (Hausarzt). Він направляє до спеціаліста (Überweisung). На прийом треба записуватися заздалегідь — телефоном або онлайн.",
+        "en": "Usually you first go to a family doctor (Hausarzt), who refers you to specialists (Überweisung). You need to book appointments in advance — by phone or online."
+      },
+      {
+        "uk": "На кожен прийом беріть картку медичного страхування (Gesundheitskarte) від своєї лікарняної каси (Krankenkasse).",
+        "en": "Bring your health insurance card (Gesundheitskarte) from your health insurance fund (Krankenkasse) to every appointment."
+      },
+      {
+        "uk": "Ліки за рецептом продаються лише в аптеці (Apotheke). Вночі та в неділю завжди працює чергова аптека (Notdienst-Apotheke) — адреса вивішена на дверях кожної аптеки.",
+        "en": "Prescription medicine is only sold at a pharmacy (Apotheke). At night and on Sundays there is always an emergency pharmacy (Notdienst-Apotheke) — its address is posted on every pharmacy door."
+      },
+      {
+        "uk": "Якщо ви хворі і не можете працювати або піти на курс, лікар дає довідку про непрацездатність (Krankmeldung).",
+        "en": "If you are sick and can’t work or attend your course, the doctor gives you a sick note (Krankmeldung)."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m2l1",
+      "title": "Notfall",
+      "titleTr": { "uk": "Екстрений випадок", "en": "Emergency" },
+      "items": [
+        { "id": "m2l1-hilfe", "de": "Hilfe!", "tr": { "uk": "Допоможіть!", "en": "Help!" } },
+        { "id": "m2l1-krankenwagen", "de": "Rufen Sie einen Krankenwagen!", "tr": { "uk": "Викличте швидку!", "en": "Call an ambulance!" } },
+        { "id": "m2l1-polizei", "de": "Rufen Sie die Polizei!", "tr": { "uk": "Викличте поліцію!", "en": "Call the police!" } },
+        { "id": "m2l1-brennt", "de": "Es brennt!", "tr": { "uk": "Пожежа!", "en": "Fire!" } },
+        { "id": "m2l1-arzt", "de": "Ich brauche einen Arzt.", "tr": { "uk": "Мені потрібен лікар.", "en": "I need a doctor." } },
+        { "id": "m2l1-notfall", "de": "Das ist ein Notfall.", "tr": { "uk": "Це екстрений випадок.", "en": "This is an emergency." } },
+        { "id": "m2l1-adresse", "de": "Meine Adresse ist …", "tr": { "uk": "Моя адреса …", "en": "My address is …" } },
+        { "id": "m2l1-verletzt", "de": "Ich bin verletzt.", "tr": { "uk": "Я поранений / поранена.", "en": "I am injured." } },
+        { "id": "m2l1-bewusstlos", "de": "Er ist bewusstlos.", "tr": { "uk": "Він непритомний.", "en": "He is unconscious." } }
+      ]
+    },
+    {
+      "id": "m2l2",
+      "title": "Der Körper",
+      "titleTr": { "uk": "Тіло", "en": "The body" },
+      "items": [
+        { "id": "m2l2-kopf", "de": "der Kopf", "tr": { "uk": "голова", "en": "the head" } },
+        { "id": "m2l2-bauch", "de": "der Bauch", "tr": { "uk": "живіт", "en": "the belly / stomach" } },
+        { "id": "m2l2-ruecken", "de": "der Rücken", "tr": { "uk": "спина", "en": "the back" } },
+        { "id": "m2l2-hals", "de": "der Hals", "tr": { "uk": "горло; шия", "en": "the throat; the neck" } },
+        { "id": "m2l2-zahn", "de": "der Zahn", "tr": { "uk": "зуб", "en": "the tooth" } },
+        { "id": "m2l2-ohr", "de": "das Ohr", "tr": { "uk": "вухо", "en": "the ear" } },
+        { "id": "m2l2-auge", "de": "das Auge", "tr": { "uk": "око", "en": "the eye" } },
+        { "id": "m2l2-herz", "de": "das Herz", "tr": { "uk": "серце", "en": "the heart" } },
+        { "id": "m2l2-arm", "de": "der Arm", "tr": { "uk": "рука", "en": "the arm" } },
+        { "id": "m2l2-bein", "de": "das Bein", "tr": { "uk": "нога", "en": "the leg" } },
+        {
+          "id": "m2l2-brust",
+          "de": "die Brust",
+          "tr": { "uk": "груди", "en": "the chest" },
+          "note": {
+            "uk": "Вчіть іменники разом з артиклем: der (чол. рід), die (жін. рід), das (сер. рід). Рід у німецькій часто не збігається з українським.",
+            "en": "Learn nouns together with their article: der (masculine), die (feminine), das (neuter)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m2l3",
+      "title": "Schmerzen & Symptome",
+      "titleTr": { "uk": "Біль і симптоми", "en": "Pain & symptoms" },
+      "items": [
+        { "id": "m2l3-schmerzen", "de": "Ich habe Schmerzen.", "tr": { "uk": "У мене болить. / Мені боляче.", "en": "I am in pain." } },
+        {
+          "id": "m2l3-kopfschmerzen",
+          "de": "Ich habe Kopfschmerzen.",
+          "tr": { "uk": "У мене болить голова.", "en": "I have a headache." },
+          "note": {
+            "uk": "Частина тіла + «schmerzen»: Bauchschmerzen, Rückenschmerzen, Zahnschmerzen, Halsschmerzen.",
+            "en": "Body part + “schmerzen”: Bauchschmerzen, Rückenschmerzen, Zahnschmerzen, Halsschmerzen."
+          }
+        },
+        { "id": "m2l3-tutweh", "de": "Mein Bauch tut weh.", "tr": { "uk": "У мене болить живіт.", "en": "My stomach hurts." } },
+        { "id": "m2l3-fieber", "de": "Ich habe Fieber.", "tr": { "uk": "У мене температура.", "en": "I have a fever." } },
+        { "id": "m2l3-husten", "de": "Ich habe Husten.", "tr": { "uk": "У мене кашель.", "en": "I have a cough." } },
+        { "id": "m2l3-schlecht", "de": "Mir ist schlecht.", "tr": { "uk": "Мене нудить. / Мені погано.", "en": "I feel sick." } },
+        { "id": "m2l3-schwindlig", "de": "Mir ist schwindlig.", "tr": { "uk": "У мене паморочиться голова.", "en": "I feel dizzy." } },
+        { "id": "m2l3-seit", "de": "Seit drei Tagen.", "tr": { "uk": "Вже три дні.", "en": "For three days." } },
+        { "id": "m2l3-schwanger", "de": "Ich bin schwanger.", "tr": { "uk": "Я вагітна.", "en": "I am pregnant." } },
+        { "id": "m2l3-allergisch", "de": "Ich bin allergisch gegen …", "tr": { "uk": "У мене алергія на …", "en": "I am allergic to …" } }
+      ]
+    },
+    {
+      "id": "m2l4",
+      "title": "Beim Arzt & in der Apotheke",
+      "titleTr": { "uk": "У лікаря і в аптеці", "en": "At the doctor’s & pharmacy" },
+      "items": [
+        { "id": "m2l4-termin", "de": "Ich möchte einen Termin machen.", "tr": { "uk": "Я хочу записатися на прийом.", "en": "I would like to make an appointment." } },
+        { "id": "m2l4-heute", "de": "Haben Sie heute noch einen Termin frei?", "tr": { "uk": "У Вас є ще вільний час на сьогодні?", "en": "Do you have an appointment free today?" } },
+        { "id": "m2l4-krank", "de": "Ich bin krank.", "tr": { "uk": "Я хворий / хвора.", "en": "I am sick." } },
+        { "id": "m2l4-karte", "de": "Hier ist meine Gesundheitskarte.", "tr": { "uk": "Ось моя картка медичного страхування.", "en": "Here is my health insurance card." } },
+        { "id": "m2l4-rezept", "de": "das Rezept", "tr": { "uk": "рецепт", "en": "the prescription" } },
+        { "id": "m2l4-krankmeldung", "de": "die Krankmeldung", "tr": { "uk": "лікарняний (довідка)", "en": "the sick note" } },
+        { "id": "m2l4-ueberweisung", "de": "die Überweisung", "tr": { "uk": "направлення (до спеціаліста)", "en": "the referral (to a specialist)" } },
+        { "id": "m2l4-apotheke", "de": "die Apotheke", "tr": { "uk": "аптека", "en": "the pharmacy" } },
+        { "id": "m2l4-wieoft", "de": "Wie oft muss ich das nehmen?", "tr": { "uk": "Як часто мені це приймати?", "en": "How often do I have to take this?" } },
+        { "id": "m2l4-tabletten", "de": "die Tabletten", "tr": { "uk": "таблетки", "en": "the pills" } }
+      ]
+    }
+  ]
+}
