@@ -65,7 +65,7 @@ export function DialogExercise({ dialog, lang, slow, onDone }: Props) {
         {dialog.lines.slice(0, shown).map((l, i) => (
           <div key={i} className={`bubble ${l.who === 'a' ? 'them' : 'me'}`}>
             <small className="bubble-who">{l.who === 'a' ? dialog.partner : t(lang, 'you')}</small>
-            <div className="bubble-de">
+            <div className="bubble-de" lang="de">
               {l.de} <SpeakButton text={l.de} lang={lang} slow={slow} />
             </div>
             <small className="bubble-tr">{l.tr[lang]}</small>
@@ -79,7 +79,7 @@ export function DialogExercise({ dialog, lang, slow, onDone }: Props) {
           <p className="prompt-label">
             {t(lang, 'yourTurn')} <span className="muted">({current.tr[lang]})</span>
           </p>
-          <div className="options">
+          <div className="options" lang="de">
             {options.map((o) => (
               <button
                 key={o}

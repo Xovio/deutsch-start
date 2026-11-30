@@ -20,3 +20,6 @@ Neue Gruppe/Sätze in `help.json`. IDs eindeutig (`h<Nummer>` bzw. `h-<gruppe>`)
 - Gruppen: Unterwegs/ÖPNV, Polizei, Schule/Kita.
 - Rückwärts-Übersetzung: Satz auf Ukrainisch für die deutsche Gegenseite zeigen? (z. B. „Bitte sprechen Sie langsam“ für Behördenmitarbeitende)
 - Telefonnummern regelmäßig prüfen (Stand-Datum).
+
+## Verlauf
+- 2026-11-30: Notfall-Symbol 🚨 durch 🆘 ersetzt (Sirenen-Motiv vermeiden, trauma-sensibel).

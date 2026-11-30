@@ -1,8 +1,13 @@
 /**
  * Simple Leitner-style spaced repetition.
  * Box 1 = due tomorrow, each correct answer moves the card up one box,
- * a wrong answer sends it back to box 1.
+ * a wrong answer sends it back to box 1, "almost" keeps the box.
+ * Above LEARNED_BOX a card only rises after *productive* recall (speaking,
+ * building the sentence) – recognising it among options is not enough.
+ * See docs/features/wiederholung.
  */
+export type Grade = 'right' | 'almost' | 'wrong';
+
 export interface CardState {
   box: number;
   /** Epoch ms when the card is due again. */
@@ -30,8 +35,14 @@ export function newCard(now = Date.now()): CardState {
   return { box: 1, due: dueIn(INTERVAL_DAYS[1], now) };
 }
 
-export function answer(card: CardState, correct: boolean, now = Date.now()): CardState {
-  const box = correct ? Math.min(card.box + 1, MAX_BOX) : 1;
+export function answer(card: CardState, grade: Grade, productive: boolean, now = Date.now()): CardState {
+  let box: number;
+  if (grade === 'wrong') box = 1;
+  else if (grade === 'almost') box = Math.max(1, card.box);
+  else {
+    box = Math.min(card.box + 1, MAX_BOX);
+    if (!productive) box = Math.min(box, Math.max(card.box, LEARNED_BOX));
+  }
   return { box, due: dueIn(INTERVAL_DAYS[box], now) };
 }
 

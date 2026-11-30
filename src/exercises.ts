@@ -1,11 +1,18 @@
 import type { Dialog, Item, Lang } from './content/types';
+import { LEARNED_BOX } from './srs';
 
-export type QuizKind = 'mc-de' | 'mc-tr' | 'listen' | 'build';
+export type QuizKind = 'mc-de' | 'mc-tr' | 'listen' | 'build' | 'speak';
+
+/** Exercise kinds where the learner produces German themselves (counts for higher SRS boxes). */
+export function isProductive(kind: QuizKind): boolean {
+  return kind === 'build' || kind === 'speak';
+}
 
 export type Exercise =
   | { kind: 'intro'; item: Item }
   | { kind: 'mc-de' | 'mc-tr' | 'listen'; item: Item; options: Item[] }
   | { kind: 'build'; item: Item; tiles: string[]; answer: string[]; end: string }
+  | { kind: 'speak'; item: Item }
   | { kind: 'dialog'; dialog: Dialog };
 
 export function shuffle<T>(arr: T[]): T[] {
@@ -44,6 +51,7 @@ function buildOptions(item: Item, pool: Item[], lang: Lang): Item[] {
 }
 
 export function quiz(item: Item, pool: Item[], lang: Lang, kind: QuizKind): Exercise {
+  if (kind === 'speak') return { kind, item };
   if (kind === 'build') {
     const { words, end } = tokenize(item.de);
     let tiles = shuffle(words);
@@ -55,7 +63,7 @@ export function quiz(item: Item, pool: Item[], lang: Lang, kind: QuizKind): Exer
 }
 
 export function randomKind(item: Item, canListen: boolean, exclude?: QuizKind): QuizKind {
-  const kinds: QuizKind[] = ['mc-de', 'mc-tr'];
+  const kinds: QuizKind[] = ['mc-de', 'mc-tr', 'speak'];
   if (canListen) kinds.push('listen');
   if (canBuild(item)) kinds.push('build', 'build'); // weighted: production practice is valuable
   const allowed = kinds.filter((k) => k !== exclude);
@@ -86,6 +94,21 @@ export function buildLessonQueue(
   return queue;
 }
 
-export function buildReviewQueue(items: Item[], pool: Item[], lang: Lang, canListen: boolean): Exercise[] {
-  return shuffle(items).map((item) => quiz(item, pool, lang, randomKind(item, canListen)));
+/**
+ * Review: every due item once. Items already at/above LEARNED_BOX get a productive
+ * exercise (build or speak), since only those can move them further up.
+ */
+export function buildReviewQueue(
+  items: Item[],
+  pool: Item[],
+  lang: Lang,
+  canListen: boolean,
+  boxOf: (id: string) => number,
+): Exercise[] {
+  return shuffle(items).map((item) => {
+    if (boxOf(item.id) >= LEARNED_BOX) {
+      return quiz(item, pool, lang, canBuild(item) && Math.random() < 0.5 ? 'build' : 'speak');
+    }
+    return quiz(item, pool, lang, randomKind(item, canListen));
+  });
 }

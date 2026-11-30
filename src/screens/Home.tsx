@@ -2,7 +2,7 @@ import { knowledge, modules } from '../content';
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import { LEARNED_BOX } from '../srs';
-import type { AppState } from '../storage';
+import { daysSince, type AppState } from '../storage';
 import { Header } from '../components';
 
 interface Props {
@@ -24,6 +24,9 @@ function nextLesson(state: AppState) {
 export function Home({ state, lang, dueCount, go }: Props) {
   const next = nextLesson(state);
   const fresh = state.completedLessons.length === 0;
+  // After a break: a warm welcome instead of guilt or a counter that was "lost".
+  const away = daysSince(state.lastActiveDay);
+  const welcomeBack = away !== null && away >= 3;
 
   return (
     <div className="screen">
@@ -37,14 +40,15 @@ export function Home({ state, lang, dueCount, go }: Props) {
         }
       />
       <main className="content">
-        <p className="greeting">{t(lang, 'greeting')}</p>
+        <p className="greeting">{t(lang, welcomeBack ? 'welcomeBack' : 'greeting')}</p>
+        {welcomeBack && <p className="muted welcome-sub">{t(lang, 'welcomeBackSub')}</p>}
 
         {/* One obvious next step: reduces decisions, keeps the path linear. */}
         {next ? (
           <section className="continue-card">
             <span className="continue-label">{t(lang, fresh ? 'startLabel' : 'continueLabel')}</span>
             <span className="continue-title">
-              <span aria-hidden>{next.module.icon}</span> {next.lesson.title}
+              <span aria-hidden>{next.module.icon}</span> <span lang="de">{next.lesson.title}</span>
             </span>
             <span className="continue-sub">
               {next.lesson.titleTr[lang]} · {next.lesson.items.length} {t(lang, 'words')}
@@ -107,7 +111,7 @@ export function Home({ state, lang, dueCount, go }: Props) {
                   <small className="muted">
                     {i + 1}. {m.titleTr[lang]}
                   </small>
-                  <strong>{m.title}</strong>
+                  <strong lang="de">{m.title}</strong>
                   <small className="muted">
                     {lessonsDone}/{m.lessons.length} {t(lang, 'lessons').toLowerCase()} · {learned}/{items.length}{' '}
                     {t(lang, 'learned')}

@@ -20,7 +20,7 @@
     },
     {
       "id": "h-notfall",
-      "icon": "🚨",
+      "icon": "🆘",
       "title": { "uk": "Екстрений випадок", "en": "Emergency" },
       "phrases": [
         { "id": "h10", "de": "Hilfe! Bitte rufen Sie einen Krankenwagen!", "tr": { "uk": "Допоможіть! Будь ласка, викличте швидку!", "en": "Help! Please call an ambulance!" } },

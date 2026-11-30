@@ -66,7 +66,15 @@
       "titleTr": { "uk": "Представитися", "en": "Introducing yourself" },
       "items": [
         { "id": "m1l2-heisse", "de": "Ich heiße …", "tr": { "uk": "Мене звати …", "en": "My name is …" } },
-        { "id": "m1l2-wieheissen", "de": "Wie heißen Sie?", "tr": { "uk": "Як Вас звати?", "en": "What is your name?" } },
+        {
+          "id": "m1l2-wieheissen",
+          "de": "Wie heißen Sie?",
+          "tr": { "uk": "Як Вас звати?", "en": "What is your name?" },
+          "note": {
+            "uk": "Питання з питальним словом: питальне слово → дієслово → особа. Wie heißen Sie? Woher kommen Sie? «Sie» з великої літери — це ввічливе «Ви».",
+            "en": "Questions with a question word: question word → verb → person. Wie heißen Sie? Woher kommen Sie? Capital “Sie” is the polite “you”."
+          }
+        },
         { "id": "m1l2-ukraine", "de": "Ich komme aus der Ukraine.", "tr": { "uk": "Я з України.", "en": "I come from Ukraine." } },
         { "id": "m1l2-woher", "de": "Woher kommen Sie?", "tr": { "uk": "Звідки Ви?", "en": "Where are you from?" } },
         { "id": "m1l2-wohne", "de": "Ich wohne in …", "tr": { "uk": "Я живу в …", "en": "I live in …" } },
@@ -119,7 +127,15 @@
         { "id": "m1l3-langsam", "de": "Bitte langsam.", "tr": { "uk": "Повільніше, будь ласка.", "en": "Slowly, please." } },
         { "id": "m1l3-wiederholen", "de": "Können Sie das bitte wiederholen?", "tr": { "uk": "Можете, будь ласка, повторити?", "en": "Could you repeat that, please?" } },
         { "id": "m1l3-englisch", "de": "Sprechen Sie Englisch?", "tr": { "uk": "Ви говорите англійською?", "en": "Do you speak English?" } },
-        { "id": "m1l3-wenig", "de": "Ich spreche nur wenig Deutsch.", "tr": { "uk": "Я говорю німецькою лише трохи.", "en": "I only speak a little German." } },
+        {
+          "id": "m1l3-wenig",
+          "de": "Ich spreche nur wenig Deutsch.",
+          "tr": { "uk": "Я говорю німецькою лише трохи.", "en": "I only speak a little German." },
+          "note": {
+            "uk": "Важливе правило: у німецькому реченні дієслово завжди стоїть на другому місці. Ich spreche … / Heute spreche ich … В українській порядок слів вільніший — тут ні.",
+            "en": "Key rule: in a German sentence the verb is always in second position. Ich spreche … / Heute spreche ich …"
+          }
+        },
         { "id": "m1l3-bedeutet", "de": "Was bedeutet das?", "tr": { "uk": "Що це означає?", "en": "What does that mean?" } },
         { "id": "m1l3-aufschreiben", "de": "Können Sie das aufschreiben?", "tr": { "uk": "Можете це записати?", "en": "Could you write that down?" } },
         { "id": "m1l3-dolmetscher", "de": "Ich brauche einen Dolmetscher.", "tr": { "uk": "Мені потрібен перекладач.", "en": "I need an interpreter." } },

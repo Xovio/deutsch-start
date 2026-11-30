@@ -9,6 +9,7 @@ Gelernte Sätze in einer echten Gesprächssituation anwenden (Bürgeramt, Arzt a
 - `who: "a"` = Gegenüber: erscheint automatisch und wird vorgelesen (ca. 1,4 s Pause pro Zeile).
 - `who: "b"` = Lernende: Sie sieht die Bedeutung in ihrer Sprache und wählt zwischen der richtigen deutschen Zeile und den `wrong`-Alternativen. Falsche Wahl wird rot markiert, sie darf erneut wählen.
 - Dialoge gehen nicht in die Bewertung/Wiederholung ein.
+- Der Hinweis bittet, die eigenen Zeilen laut auszusprechen (Sprechen üben ohne Spracherkennung).
 
 ## Vorhandene Dialoge
 m1l2 Sprachkurs-Vorstellung · m2l4 Arzttermin am Telefon · m3l2 Anmeldung im Bürgeramt · m4l2 Supermarktkasse · m5l2 Hausmeister wegen Heizung

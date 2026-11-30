@@ -40,7 +40,7 @@ export function Help({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path:
                     }}
                     title={t(lang, 'showBig')}
                   >
-                    <span className="de">{p.de}</span>
+                    <span className="de" lang="de">{p.de}</span>
                     <small className="muted">{p.tr[lang]}</small>
                   </button>
                   <SpeakButton text={p.de} lang={lang} slow={slow} />
@@ -53,7 +53,7 @@ export function Help({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path:
 
       {shown && (
         <div className="fullscreen" onClick={() => setShown(null)} role="dialog" aria-modal="true">
-          <div className="fullscreen-de">{shown.de}</div>
+          <div className="fullscreen-de" lang="de">{shown.de}</div>
           <div className="fullscreen-tr">{shown.tr[lang]}</div>
           <SpeakButton text={shown.de} lang={lang} large />
           <small className="muted">{t(lang, 'tapToClose')}</small>

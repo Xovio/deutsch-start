@@ -35,7 +35,7 @@ export function Settings({ state, lang, update, go }: Props) {
           <div className="segmented">
             {(['uk', 'en'] as Lang[]).map((l) => (
               <button key={l} className={state.lang === l ? 'active' : ''} onClick={() => update({ ...state, lang: l })}>
-                {l === 'uk' ? '🇺🇦 Українська' : '🇬🇧 English'}
+                {l === 'uk' ? 'Українська' : 'English'}
               </button>
             ))}
           </div>
@@ -106,6 +106,10 @@ export function Settings({ state, lang, update, go }: Props) {
           </button>
         </section>
 
+        <p className="trust">
+          <span aria-hidden>🔒</span>
+          <span>{t(lang, 'privacy')}</span>
+        </p>
         <p className="muted small center">{t(lang, 'about')}</p>
       </main>
     </div>

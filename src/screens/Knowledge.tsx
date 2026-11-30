@@ -3,7 +3,7 @@ import { findItem, knowledge } from '../content';
 import type { KnowledgeArticle, Lang } from '../content/types';
 import { t } from '../i18n';
 import type { AppState } from '../storage';
-import { Header, SpeakButton } from '../components';
+import { De, Header, SpeakButton } from '../components';
 
 function formatAsOf(asOf: string, lang: Lang): string {
   const [y, m] = asOf.split('-').map(Number);
@@ -83,6 +83,9 @@ export function KnowledgeArticleView({
           </span>
           <h1>{article.title[lang]}</h1>
           <p className="article-summary">{article.summary[lang]}</p>
+          <span className="asof-badge">
+            🗓️ {t(lang, 'asOf')} {formatAsOf(knowledge.asOf, lang)}
+          </span>
         </div>
 
         {article.paragraphs.map((p, i) => (
@@ -109,7 +112,7 @@ export function KnowledgeArticleView({
               {words.map((w) => (
                 <div key={w.id} className="phrase">
                   <span className="phrase-main">
-                    <span className="de">{w.de}</span>
+                    <De text={w.de} className="de" />
                     <small className="muted">{w.tr[lang]}</small>
                   </span>
                   <SpeakButton text={w.de} lang={lang} slow={slow} />

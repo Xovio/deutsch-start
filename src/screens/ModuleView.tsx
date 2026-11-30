@@ -46,7 +46,7 @@ export function ModuleView({ module, state, lang, go }: Props) {
               <button key={l.id} className={`lesson-card${done ? ' done' : ''}`} onClick={() => go(`/lesson/${l.id}`)}>
                 <span className="lesson-num">{done ? '✓' : i + 1}</span>
                 <span className="module-text">
-                  <strong>{l.title}</strong>
+                  <strong lang="de">{l.title}</strong>
                   <small className="muted">
                     {l.titleTr[lang]} · {l.items.length} {t(lang, 'words')}
                   </small>

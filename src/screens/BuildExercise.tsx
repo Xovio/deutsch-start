@@ -27,7 +27,7 @@ export function BuildExercise({ prompt, tiles, answer, end, lang, checked, onChe
         <div className="tr big">{prompt}</div>
       </div>
 
-      <div className={`build-line${checked ? (correct ? ' ok' : ' bad') : ''}`} aria-live="polite">
+      <div lang="de" className={`build-line${checked ? (correct ? ' ok' : ' bad') : ''}`} aria-live="polite">
         {placed.map((ti, pos) => (
           <button
             key={`${ti}-${pos}`}
@@ -42,7 +42,7 @@ export function BuildExercise({ prompt, tiles, answer, end, lang, checked, onChe
         {placed.length === 0 && <span className="muted small">{t(lang, 'tapWords')}</span>}
       </div>
 
-      <div className="tile-bank">
+      <div className="tile-bank" lang="de">
         {tiles.map((w, i) => (
           <button
             key={i}

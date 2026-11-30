@@ -14,7 +14,8 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
   theme: 'system' | 'light' | 'dark',
   cards: { [itemId]: { box, due } },  // Wiederholung
   completedLessons: string[],
-  readArticles: string[]
+  readArticles: string[],
+  lastActiveDay: string | null      // JJJJ-MM-TT, nur für die Begrüßung nach einer Pause
 }
 ```
 - `parseState` validiert jedes Feld einzeln und füllt fehlende mit Standardwerten. **Neue optionale Felder brauchen keine Versionserhöhung**, wenn ein sinnvoller Standardwert existiert.

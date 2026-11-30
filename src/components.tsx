@@ -57,3 +57,25 @@ export function ProgressBar({ value }: { value: number }) {
     </div>
   );
 }
+
+const ARTICLE = /^(der|die|das)\s/;
+
+/**
+ * German text, marked with lang="de" (screen readers, hyphenation) and with a leading
+ * article colour-coded (der/die/das) so learners notice grammatical gender.
+ */
+export function De({ text, className, articles = true }: { text: string; className?: string; articles?: boolean }) {
+  const m = articles ? text.match(ARTICLE) : null;
+  return (
+    <span lang="de" className={className}>
+      {m ? (
+        <>
+          <span className={`art art-${m[1]}`}>{m[1]}</span>
+          {text.slice(m[1].length)}
+        </>
+      ) : (
+        text
+      )}
+    </span>
+  );
+}

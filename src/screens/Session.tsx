@@ -1,15 +1,23 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Item, Lang } from '../content/types';
-import { quiz, randomKind, type Exercise } from '../exercises';
+import { isProductive, quiz, randomKind, type Exercise, type QuizKind } from '../exercises';
 import { t } from '../i18n';
 import { speak, speechAvailable } from '../speech';
-import { ProgressBar, SpeakButton } from '../components';
+import type { Grade } from '../srs';
+import { De, ProgressBar, SpeakButton } from '../components';
 import { BuildExercise } from './BuildExercise';
 import { DialogExercise } from './DialogExercise';
+import { SpeakExercise } from './SpeakExercise';
+
+/** First-try outcome per item, used to update spaced repetition. */
+export interface ItemResult {
+  grade: Grade;
+  /** True if the item was produced (spoken/built), not just recognised. */
+  productive: boolean;
+}
 
 export interface SessionResult {
-  /** item id → answered correctly on the first try */
-  firstTry: Record<string, boolean>;
+  firstTry: Record<string, ItemResult>;
 }
 
 interface Props {
@@ -27,9 +35,9 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
   const [pos, setPos] = useState(0);
   /** Multiple-choice: id of the picked option. */
   const [picked, setPicked] = useState<string | null>(null);
-  /** null = not answered yet; for intro/dialog true once the "next" button may show. */
-  const [result, setResult] = useState<boolean | null>(null);
-  const [firstTry, setFirstTry] = useState<Record<string, boolean>>({});
+  /** null = not answered yet. For dialogs: 'right' once finished. */
+  const [result, setResult] = useState<Grade | null>(null);
+  const [firstTry, setFirstTry] = useState<Record<string, ItemResult>>({});
   const [done, setDone] = useState(false);
   const canListen = useMemo(() => speechAvailable(), []);
 
@@ -42,16 +50,16 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
   }, [pos, done]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (done) {
-    const total = Object.keys(firstTry).length;
-    const correct = Object.values(firstTry).filter(Boolean).length;
+    const all = Object.values(firstTry);
+    const right = all.filter((r) => r.grade === 'right').length;
     return (
       <div className="screen session">
         <div className="finish">
           <div className="finish-emoji">🎉</div>
           <h2>{t(lang, 'finishedTitle')}</h2>
-          {total > 0 && (
+          {all.length > 0 && (
             <p className="finish-score">
-              {t(lang, 'score')}: <strong>{correct} / {total}</strong>
+              {t(lang, 'score')}: <strong>{right} / {all.length}</strong>
             </p>
           )}
           <p>{finishText}</p>
@@ -63,40 +71,43 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
     );
   }
 
-  const next = () => {
+  const advance = (q: Exercise[]) => {
     setPicked(null);
     setResult(null);
-    if (pos + 1 >= queue.length) setDone(true);
+    if (pos + 1 >= q.length) setDone(true);
     else setPos(pos + 1);
   };
 
-  /** Records a graded answer and re-queues the item in a different form if it was wrong. */
-  const grade = (ok: boolean) => {
-    if (ex.kind === 'intro' || !('item' in ex)) return;
-    const { item, kind } = ex;
-    setResult(ok);
-    if (!(item.id in firstTry)) setFirstTry({ ...firstTry, [item.id]: ok });
-    if (kind !== 'listen' && kind !== 'mc-de') speak(item.de, slow);
-    if (!ok) {
-      // Ask again later in a different form – but before a closing dialog, which should stay last.
-      const retry = quiz(item, pool, lang, randomKind(item, canListen, kind));
-      const last = queue[queue.length - 1];
-      setQueue(
-        last?.kind === 'dialog' && pos < queue.length - 1
-          ? [...queue.slice(0, -1), retry, last]
-          : [...queue, retry],
-      );
-    }
+  /**
+   * Records a graded answer. Anything not fully right is asked again later in a
+   * different form – but before a closing dialog, which should stay last.
+   * Returns the (possibly extended) queue.
+   */
+  const grade = (g: Grade): Exercise[] => {
+    if (!('item' in ex) || ex.kind === 'intro') return queue;
+    const item = ex.item;
+    const kind = ex.kind as QuizKind;
+    setResult(g);
+    if (!(item.id in firstTry)) setFirstTry({ ...firstTry, [item.id]: { grade: g, productive: isProductive(kind) } });
+    if (kind === 'mc-tr' || kind === 'build') speak(item.de, slow);
+    if (g === 'right') return queue;
+    const retry = quiz(item, pool, lang, randomKind(item, canListen, kind));
+    const last = queue[queue.length - 1];
+    const q =
+      last?.kind === 'dialog' && pos < queue.length - 1 ? [...queue.slice(0, -1), retry, last] : [...queue, retry];
+    setQueue(q);
+    return q;
   };
 
   const choose = (option: Item) => {
     if (result !== null || !('item' in ex)) return;
     setPicked(option.id);
-    grade(option.id === ex.item.id);
+    grade(option.id === ex.item.id ? 'right' : 'wrong');
   };
 
   const neutral = ex.kind === 'intro' || ex.kind === 'dialog';
-  const showFooter = ex.kind === 'intro' || result !== null;
+  // Self-graded speaking advances immediately – no "wrong" banner for an honest self-assessment.
+  const showFooter = ex.kind === 'intro' || (result !== null && ex.kind !== 'speak');
 
   return (
     <div className="screen session">
@@ -111,7 +122,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
         {ex.kind === 'intro' && (
           <div className="card intro-card">
             <span className="badge">{t(lang, 'newWord')}</span>
-            <div className="de big">{ex.item.de}</div>
+            <De text={ex.item.de} className="de big" />
             <SpeakButton text={ex.item.de} lang={lang} large />
             <div className="tr">{ex.item.tr[lang]}</div>
             {ex.item.note && <p className="note">💡 {ex.item.note[lang]}</p>}
@@ -127,12 +138,16 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
             end={ex.end}
             lang={lang}
             checked={result !== null}
-            onCheck={grade}
+            onCheck={(ok) => grade(ok ? 'right' : 'wrong')}
           />
         )}
 
+        {ex.kind === 'speak' && (
+          <SpeakExercise key={pos} item={ex.item} lang={lang} slow={slow} onGrade={(g) => advance(grade(g))} />
+        )}
+
         {ex.kind === 'dialog' && (
-          <DialogExercise key={pos} dialog={ex.dialog} lang={lang} slow={slow} onDone={() => setResult(true)} />
+          <DialogExercise key={pos} dialog={ex.dialog} lang={lang} slow={slow} onDone={() => setResult('right')} />
         )}
 
         {(ex.kind === 'mc-de' || ex.kind === 'mc-tr' || ex.kind === 'listen') && (
@@ -145,7 +160,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
             <div className="card prompt-card">
               {ex.kind === 'mc-de' && (
                 <>
-                  <div className="de big">{ex.item.de}</div>
+                  <De text={ex.item.de} className="de big" />
                   <SpeakButton text={ex.item.de} lang={lang} />
                 </>
               )}
@@ -159,7 +174,8 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
                 else if (result !== null && o.id === picked) cls += ' wrong';
                 return (
                   <button key={o.id} className={cls} onClick={() => choose(o)} disabled={result !== null}>
-                    {ex.kind === 'mc-de' ? o.tr[lang] : o.de}
+                    {/* No article colours in options: they would compete with the right/wrong colours. */}
+                    {ex.kind === 'mc-de' ? o.tr[lang] : <De text={o.de} articles={false} />}
                   </button>
                 );
               })}
@@ -169,20 +185,20 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
       </div>
 
       {showFooter && (
-        <div className={`feedback ${neutral ? '' : result ? 'ok' : 'bad'}`}>
-          {!neutral && (
+        <div className={`feedback ${neutral ? '' : result === 'right' ? 'ok' : 'bad'}`}>
+          {!neutral && 'item' in ex && (
             <div className="feedback-text">
-              <strong>{result ? `✓ ${t(lang, 'correct')}` : `✗ ${t(lang, 'wrong')}`}</strong>
-              {!result && (
+              <strong>{result === 'right' ? `✓ ${t(lang, 'correct')}` : `✗ ${t(lang, 'wrong')}`}</strong>
+              {result !== 'right' && (
                 <div>
-                  {ex.item.de} — {ex.item.tr[lang]}
+                  <De text={ex.item.de} /> — {ex.item.tr[lang]}
                 </div>
               )}
               {ex.item.note && <div className="note">💡 {ex.item.note[lang]}</div>}
             </div>
           )}
           {ex.kind === 'dialog' && <strong className="feedback-text">✅ {t(lang, 'dialogDone')}</strong>}
-          <button className="btn primary" onClick={next} autoFocus>
+          <button className="btn primary" onClick={() => advance(queue)} autoFocus>
             {t(lang, 'next')}
           </button>
         </div>

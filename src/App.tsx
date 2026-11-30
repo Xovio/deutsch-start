@@ -5,7 +5,7 @@ import { buildLessonQueue, buildReviewQueue } from './exercises';
 import { t } from './i18n';
 import { answer, isDue, newCard } from './srs';
 import { speechAvailable } from './speech';
-import { loadState, saveState, type AppState } from './storage';
+import { loadState, saveState, today, type AppState } from './storage';
 import { useTheme } from './theme';
 import { Onboarding } from './screens/Onboarding';
 import { Home } from './screens/Home';
@@ -81,7 +81,7 @@ export function App() {
             const completedLessons = state.completedLessons.includes(lesson.id)
               ? state.completedLessons
               : [...state.completedLessons, lesson.id];
-            update({ ...state, cards, completedLessons });
+            update({ ...state, cards, completedLessons, lastActiveDay: today() });
             go(`/module/${module.id}`);
           }}
         />
@@ -106,14 +106,15 @@ export function App() {
           key="review"
           lang={lang}
           slow={state.slowSpeech}
-          initialQueue={buildReviewQueue(items, pool, lang, speechAvailable())}
+          initialQueue={buildReviewQueue(items, pool, lang, speechAvailable(), (id) => state.cards[id]?.box ?? 0)}
           pool={pool}
           finishText={t(lang, 'finishedReview')}
           onQuit={() => go('/')}
           onFinish={(r: SessionResult) => {
             const cards = { ...state.cards };
-            for (const [id, ok] of Object.entries(r.firstTry)) if (cards[id]) cards[id] = answer(cards[id], ok);
-            update({ ...state, cards });
+            for (const [id, res] of Object.entries(r.firstTry))
+              if (cards[id]) cards[id] = answer(cards[id], res.grade, res.productive);
+            update({ ...state, cards, lastActiveDay: today() });
             go('/');
           }}
         />

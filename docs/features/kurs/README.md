@@ -34,6 +34,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 8–12 Einträge pro Lektion, mindestens 4 (für Multiple-Choice-Ablenker).
 - Sätze ohne „…“ mit ≥ 3 Wörtern werden automatisch auch als „Satz bauen“ abgefragt. Platzhalter „…“ nur, wo die Lernende selbst etwas einsetzt.
 - `note` für Grammatik-/Kulturhinweise, kurz halten.
+- **Kontrastive Hinweise** für Ukrainisch sprechende Lernende stehen dort, wo das Phänomen zuerst vorkommt: Wortstellung in Fragen (`m1l2-wieheissen`), Verb an zweiter Stelle (`m1l3-wenig`), Artikel/Genus mit Farberklärung (`m2l2-kopf`). Weitere Stellen: Nebensatz (Verb am Ende), Vokallänge.
 
 ## Offene Punkte & Ideen
 - Ukrainische Übersetzungen von Muttersprachlerin gegenlesen lassen (alle Module).
@@ -43,3 +44,4 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 
 ## Verlauf
 - 2026-11-30: Module 1–2 (MVP), danach Module 3–5 mit Dialogen.
+- 2026-11-30: Kontrastive Grammatikhinweise, Trauma-Check der Inhalte (Recherche-Empfehlungen 6 + 7).

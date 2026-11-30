@@ -12,29 +12,31 @@ Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind o
 | `mc-tr` | Übersetzung sehen → deutschen Ausdruck wählen | Gemischte Runde, Wiederholung |
 | `listen` | Nur hören → deutschen Text wählen | Nur wenn eine deutsche Stimme vorhanden ist |
 | `build` | Satz aus Wortbausteinen zusammentippen | Sätze ≥ 3 Wörter ohne „…“, doppelt gewichtet |
+| `speak` | Bedeutung sehen → **laut sagen** → aufdecken + anhören → selbst bewerten (Вийшло / Майже / Ще ні) | Gemischte Runde, Wiederholung ab Box 3. Ohne Spracherkennung, offline |
 | `dialog` | Rollenspiel, siehe [Dialoge](../dialoge/README.md) | Immer am Ende der Lektion |
 
 ## Wie es funktioniert
 - `src/exercises.ts` → `buildLessonQueue`: je 3 Einträge `intro` und dann `mc-de`, danach eine gemischte Runde über alle Einträge (zufällige Art außer `mc-de`), zum Schluss der Dialog.
-- `buildReviewQueue`: jeder fällige Eintrag einmal, zufällige Art.
+- `buildReviewQueue`: jeder fällige Eintrag einmal. Ab Box 3 immer produktiv (`speak` oder `build`), sonst zufällige Art.
 - Ablenker (`buildOptions`): andere Einträge aus dem Pool mit verschiedenem Deutsch **und** verschiedener Übersetzung. Pool: in Lektionen die Lektion selbst, in der Wiederholung nur bereits gelernte Wörter.
-- `src/screens/Session.tsx` steuert den Ablauf. Falsche Antwort → derselbe Eintrag wird in anderer Übungsart neu eingereiht, **vor** einem abschließenden Dialog. Bewertet wird nur der erste Versuch (`firstTry`), das fließt in die [Wiederholung](../wiederholung/README.md).
+- `src/screens/Session.tsx` steuert den Ablauf. Falsche Antwort → derselbe Eintrag wird in anderer Übungsart neu eingereiht, **vor** einem abschließenden Dialog. Bewertet wird nur der erste Versuch (`firstTry`: `grade` = right/almost/wrong + `productive`), das fließt in die [Wiederholung](../wiederholung/README.md). `build` und `speak` gelten als *produktiv* (`isProductive`). Sprechen wird nach der Selbstbewertung ohne Rot/Grün-Banner direkt weitergeschaltet.
 - Satzbau: `BuildExercise.tsx`, Satzzeichen am Ende bleiben fest, Vergleich wortgenau (Groß-/Kleinschreibung zählt).
 
 ## Dateien
-`src/exercises.ts`, `src/screens/Session.tsx`, `src/screens/BuildExercise.tsx`, `src/screens/DialogExercise.tsx`, `src/components.tsx` (ProgressBar, SpeakButton)
+`src/exercises.ts`, `src/screens/Session.tsx`, `src/screens/BuildExercise.tsx`, `src/screens/SpeakExercise.tsx`, `src/screens/DialogExercise.tsx`, `src/components.tsx` (ProgressBar, SpeakButton, `De` für deutschen Text mit Artikelfarben)
 
 ## Erweitern (neue Übungsart)
 1. Variante zu `Exercise` in `exercises.ts` hinzufügen und in `quiz()` / `randomKind()` erzeugen.
-2. Darstellung in `Session.tsx` (bei eigenem Zustand eine eigene Komponente mit `key={pos}`), Bewertung über `grade(ok)`.
+2. Darstellung in `Session.tsx` (bei eigenem Zustand eine eigene Komponente mit `key={pos}`), Bewertung über `grade('right' | 'almost' | 'wrong')`, produktive Arten in `isProductive` eintragen.
 3. UI-Texte in `src/i18n.ts` (uk + en).
 
 ## Offene Punkte & Ideen
 - Lückentext (Wort im Satz ergänzen).
-- Sprechen üben (Spracherkennung, offline schwierig: prüfen).
+- Aussprache-Feedback per Spracherkennung, nur lokal und opt-in (Recherche: wirksam, aber Browser-Erkennung schickt meist Audio an Server).
 - Tippen statt Auswählen für Fortgeschrittene.
 - Lektionslänge prüfen: ca. 30–35 Schritte bei 11 Einträgen. Eventuell zu lang, Feedback abwarten.
 - Lernende entscheiden lassen, Satzbau-Tiles per Drag & Drop zu verschieben.
 
 ## Verlauf
 - 2026-11-30: intro/mc/listen (MVP), danach build + dialog. Bugfixes: veralteter Zustand bei schnellem Tippen, Wiederholungen hinter dem Dialog.
+- 2026-11-30: `speak` (Sprechen mit Selbstbewertung) und dreistufige Bewertung, umgesetzt nach [Recherche](../../research/2026-11-recherche-bericht.md) Empfehlung 1.

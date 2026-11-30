@@ -14,7 +14,7 @@ Ruhiges, freundliches, gut lesbares Design. Grün als Markenfarbe (Lieblingsfarb
 | `--bad` | `#b42318` | `#f19a8f` | Fehler, Sofort-Hilfe |
 | `--accent` | `#e8a317` | `#e9b949` | Badges („Neu“, Zähler) |
 
-Ziel: Kontrast ≥ 4,5 : 1 (WCAG AA) für Text.
+Ziel: Kontrast ≥ 4,5 : 1 (WCAG AA) für Text. **Geprüft 2026-11-30:** alle Text-/Hintergrund-Paare in beiden Modi ≥ 4,6 : 1 (knappstes: `--primary` auf `--primary-soft` hell = 4,60).
 
 ## Theme-Umschaltung
 - Einstellung `theme`: `system` (Standard) | `light` | `dark`, gespeichert in `AppState`.
@@ -27,14 +27,22 @@ Ziel: Kontrast ≥ 4,5 : 1 (WCAG AA) für Text.
 - **Nicht nur Farbe:** ✓/✗ zusätzlich zu Grün/Rot (Farbschwäche).
 - **Dark Mode:** kein reines Schwarz, entsättigtes Grün, große gesättigte Flächen vermeiden.
 - Touch-Ziele ≥ 44 px, Basis-Schrift 17 px, `prefers-reduced-motion` respektiert.
-- Flaggen-Emojis vermeiden (Windows zeigt nur Buchstaben).
+- Sprachauswahl ohne Flaggen, nur Eigenbezeichnung („Українська“, „English“). Flaggen stehen für Staaten, nicht Sprachen, und Windows zeigt nur Buchstaben.
+- **Artikelfarben:** `der` blau, `die` rot, `das` grün (`De`-Komponente, CSS `--art-*`). Nicht in Antwortoptionen, dort würden sie mit Richtig/Falsch-Farben konkurrieren.
+- Deutscher Text ist mit `lang="de"` ausgezeichnet (WCAG 3.1.2, Screenreader).
+- **Vertrauen sichtbar:** 🔒-Hinweis „Kein Konto, nichts verlässt das Handy, keine Behörde“ in Onboarding und Einstellungen. Stand-Datum oben in jedem Wissensartikel.
+- **Trauma-sensibel:** keine Kriegs-, Sirenen-, Uniform- oder Fluchtmotive. Fehler- und Rückkehr-Texte freundlich, ohne Schuld.
 
 ## Dateien
 `src/styles.css`, `src/theme.ts`, `index.html`, `public/icon.svg`, `src/components.tsx`
 
 ## Offene Punkte & Ideen
 - Recherche-Ergebnisse aus [research](../../research/README.md) einarbeiten.
-- Kontraste systematisch messen (z. B. Lighthouse/axe).
+- Kontraste bei Farbänderungen erneut messen (Rechenweg: relative Luminanz nach WCAG).
 - Eigene Illustrationen statt Emojis (einheitlicher Stil, offline).
 - PNG-Icons zusätzlich zum SVG (ältere Android-Versionen, iOS-Homescreen).
 - RTL-Layout vorbereiten (für Arabisch/Farsi).
+
+## Verlauf
+- 2026-11-30: Grünes Theme, Hell/Dunkel.
+- 2026-11-30: Artikelfarben, `lang="de"`, Flaggen entfernt, Vertrauens-Hinweis, Kontraste geprüft (Recherche-Empfehlungen 3, 4, 7).

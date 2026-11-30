@@ -50,7 +50,15 @@
       "title": "Der Körper",
       "titleTr": { "uk": "Тіло", "en": "The body" },
       "items": [
-        { "id": "m2l2-kopf", "de": "der Kopf", "tr": { "uk": "голова", "en": "the head" } },
+        {
+          "id": "m2l2-kopf",
+          "de": "der Kopf",
+          "tr": { "uk": "голова", "en": "the head" },
+          "note": {
+            "uk": "У німецькій є артиклі: der (чол. рід), die (жін. рід), das (сер. рід). Рід часто не збігається з українським: «голова» — жіночого роду, а der Kopf — чоловічого. Тому вчіть кожен іменник разом з артиклем. Кольори допомагають: der — синій, die — червоний, das — зелений.",
+            "en": "German has articles: der (masculine), die (feminine), das (neuter). The gender is often not logical, so learn every noun together with its article. Colours help: der is blue, die is red, das is green."
+          }
+        },
         { "id": "m2l2-bauch", "de": "der Bauch", "tr": { "uk": "живіт", "en": "the belly / stomach" } },
         { "id": "m2l2-ruecken", "de": "der Rücken", "tr": { "uk": "спина", "en": "the back" } },
         { "id": "m2l2-hals", "de": "der Hals", "tr": { "uk": "горло; шия", "en": "the throat; the neck" } },
@@ -63,11 +71,7 @@
         {
           "id": "m2l2-brust",
           "de": "die Brust",
-          "tr": { "uk": "груди", "en": "the chest" },
-          "note": {
-            "uk": "Вчіть іменники разом з артиклем: der (чол. рід), die (жін. рід), das (сер. рід). Рід у німецькій часто не збігається з українським.",
-            "en": "Learn nouns together with their article: der (masculine), die (feminine), das (neuter)."
-          }
+          "tr": { "uk": "груди", "en": "the chest" }
         }
       ]
     },

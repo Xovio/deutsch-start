@@ -13,3 +13,15 @@ Grundlagen, auf die sich Design- und Inhaltsentscheidungen stützen. Neue Featur
 | [notizen/needs_and_existing_offers.md](notizen/needs_and_existing_offers.md) | Rohnotizen: Bedarfe Ukrainer:innen, bestehende Apps & Lücken | 2026-11-30 |
 
 **Achtung:** Rechtliche Angaben (Kapitel 4) ändern sich laufend. Offene Punkte stehen im Bericht unter „Offene Fragen und Unsicherheiten“. Einige Zahlen beruhen nur auf Abstracts oder Suchauszügen. Vor öffentlicher Verwendung am Original prüfen.
+
+## Umsetzungsstand der Empfehlungen
+| Nr. | Empfehlung | Status |
+|---|---|---|
+| 1 | Sprechen-Schritt, Aufstieg nur nach aktivem Abruf | ✅ 2026-11-30 (`speak`, siehe Übungen/Wiederholung) |
+| 2 | Wiederholung ohne Strafe, Willkommen zurück | ✅ 2026-11-30 (Tageslimit neuer Wörter noch offen) |
+| 3 | Feedback/Farben, `lang="de"`, Kontraste | ✅ 2026-11-30 |
+| 4 | Vertrauen sichtbar | ✅ 2026-11-30 („Über“-Seite noch offen) |
+| 5 | Wissensartikel auf Stand Nov 2026 | ✅ geprüft, keine Änderung nötig |
+| 6 | Kontrastive Hinweise | ✅ 3 Hinweise + Artikelfarben (Nebensatz folgt mit passenden Inhalten) |
+| 7 | Trauma-sensibler Inhalts-Check | ✅ 2026-11-30 |
+| 8–20 | Mittelfristig / Später | offen |

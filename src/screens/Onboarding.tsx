@@ -1,9 +1,9 @@
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 
-const options: { lang: Lang; label: string; flag: string }[] = [
-  { lang: 'uk', label: 'Українська', flag: '🇺🇦' },
-  { lang: 'en', label: 'English', flag: '🇬🇧' },
+const options: { lang: Lang; label: string }[] = [
+  { lang: 'uk', label: 'Українська' },
+  { lang: 'en', label: 'English' },
 ];
 
 export function Onboarding({ onChoose }: { onChoose: (lang: Lang) => void }) {
@@ -22,10 +22,18 @@ export function Onboarding({ onChoose }: { onChoose: (lang: Lang) => void }) {
       <div className="lang-choice">
         {options.map((o) => (
           <button key={o.lang} className="btn big-choice" onClick={() => onChoose(o.lang)}>
-            <span className="flag">{o.flag}</span> {o.label}
+            {o.label}
           </button>
         ))}
       </div>
+      <p className="trust">
+        <span aria-hidden>🔒</span>
+        <span>
+          {t('uk', 'privacy')}
+          <br />
+          {t('en', 'privacy')}
+        </span>
+      </p>
     </div>
   );
 }
