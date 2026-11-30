@@ -4,18 +4,23 @@ import type { CardState } from './srs';
 const KEY = 'deutsch-start';
 const VERSION = 1;
 
+export type Theme = 'system' | 'light' | 'dark';
+
 export interface AppState {
   version: number;
   lang: Lang | null;
   slowSpeech: boolean;
+  theme: Theme;
   /** Spaced-repetition state per item id. */
   cards: Record<string, CardState>;
   /** Ids of completed lessons. */
   completedLessons: string[];
+  /** Ids of knowledge articles the learner has opened. */
+  readArticles: string[];
 }
 
 export function defaultState(): AppState {
-  return { version: VERSION, lang: null, slowSpeech: false, cards: {}, completedLessons: [] };
+  return { version: VERSION, lang: null, slowSpeech: false, theme: 'system', cards: {}, completedLessons: [], readArticles: [] };
 }
 
 /** Validates and migrates an unknown value into AppState. Returns null if unusable. */
@@ -29,8 +34,10 @@ export function parseState(raw: unknown): AppState | null {
     version: VERSION,
     lang: r.lang === 'uk' || r.lang === 'en' ? r.lang : base.lang,
     slowSpeech: typeof r.slowSpeech === 'boolean' ? r.slowSpeech : base.slowSpeech,
+    theme: r.theme === 'light' || r.theme === 'dark' || r.theme === 'system' ? r.theme : base.theme,
     cards: r.cards && typeof r.cards === 'object' ? r.cards : base.cards,
     completedLessons: Array.isArray(r.completedLessons) ? r.completedLessons : base.completedLessons,
+    readArticles: Array.isArray(r.readArticles) ? r.readArticles : base.readArticles,
   };
 }
 

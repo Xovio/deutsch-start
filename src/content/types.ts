@@ -13,11 +13,32 @@ export interface Item {
   note?: Tr;
 }
 
+/**
+ * One line of a role-play dialog. The learner plays speaker "b":
+ * for those lines, `wrong` holds plausible but wrong German alternatives to choose from.
+ */
+export interface DialogLine {
+  who: 'a' | 'b';
+  de: string;
+  tr: Tr;
+  wrong?: string[];
+}
+
+export interface Dialog {
+  /** Short scene description, e.g. "At the citizens' office". */
+  scene: Tr;
+  /** Who speaker "a" is, e.g. "Mitarbeiterin" (German) – shown above their bubbles. */
+  partner: string;
+  lines: DialogLine[];
+}
+
 export interface Lesson {
   id: string;
   title: string; // German title
   titleTr: Tr;
   items: Item[];
+  /** Optional role-play played at the end of the lesson. */
+  dialog?: Dialog;
 }
 
 export interface Module {
@@ -51,4 +72,31 @@ export interface EmergencyNumber {
 export interface HelpContent {
   numbers: EmergencyNumber[];
   sections: HelpSection[];
+}
+
+export interface KnowledgeSource {
+  label: string;
+  url: string;
+}
+
+/** A short "Understanding Germany" article in the learner's language. */
+export interface KnowledgeArticle {
+  id: string;
+  icon: string;
+  category: string;
+  title: Tr;
+  summary: Tr;
+  paragraphs: Tr[];
+  /** Practical checklist ("What to do"). */
+  tips?: Tr[];
+  /** Ids of course items to show as key vocabulary. */
+  words?: string[];
+  sources?: KnowledgeSource[];
+}
+
+export interface KnowledgeContent {
+  /** Month the information was last checked, e.g. "2026-11". */
+  asOf: string;
+  categories: { id: string; title: Tr }[];
+  articles: KnowledgeArticle[];
 }

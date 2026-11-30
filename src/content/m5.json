@@ -1,0 +1,113 @@
+{
+  "id": "m5",
+  "icon": "🏠",
+  "title": "Wohnen",
+  "titleTr": { "uk": "Житло", "en": "Housing" },
+  "info": {
+    "title": { "uk": "Житло в Німеччині", "en": "Housing in Germany" },
+    "paragraphs": [
+      {
+        "uk": "У оголошеннях розрізняють «Kaltmiete» (оренда без комунальних) і «Warmmiete» (оренда разом з опаленням та іншими витратами, Nebenkosten). Порівнюйте завжди Warmmiete. Електрику зазвичай оплачують окремо.",
+        "en": "Listings distinguish “Kaltmiete” (rent without utilities) and “Warmmiete” (rent including heating and other costs, Nebenkosten). Always compare the Warmmiete. Electricity is usually paid separately."
+      },
+      {
+        "uk": "Застава (Kaution) — максимум три місячні Kaltmiete. Після виїзду Ви отримуєте її назад, якщо квартира в порядку. Уважно читайте договір оренди (Mietvertrag) перед підписанням.",
+        "en": "The deposit (Kaution) is at most three months’ Kaltmiete. You get it back when you move out if the flat is in good condition. Read the rental contract (Mietvertrag) carefully before signing."
+      },
+      {
+        "uk": "Сміття сортують: часто жовтий бак або мішок — упаковка, синій — папір, коричневий — харчові відходи, сірий або чорний — решта. Скло несуть до контейнерів (біле, коричневе, зелене). Кольори можуть відрізнятися в різних містах.",
+        "en": "Waste is sorted: often yellow bin or bag — packaging, blue — paper, brown — food waste, grey or black — everything else. Glass goes to public containers (white, brown, green). Colours can differ between cities."
+      },
+      {
+        "uk": "Тиша (Ruhezeit): зазвичай з 22:00 до 6:00 і в неділю. У цей час не шуміть, не свердліть і не вмикайте голосну музику. Правила будинку (Hausordnung) часто висять у під’їзді.",
+        "en": "Quiet hours (Ruhezeit): usually 10 pm to 6 am and on Sundays. Don’t make noise, drill or play loud music then. The house rules (Hausordnung) are often posted in the stairwell."
+      },
+      {
+        "uk": "Регулярно провітрюйте квартиру (кілька разів на день по 5–10 хвилин, вікна навстіж), щоб не з’явилася пліснява. Про поломки повідомляйте орендодавця або домоуправителя (Hausmeister) — краще письмово.",
+        "en": "Air your flat regularly (several times a day, 5–10 minutes, windows wide open) to prevent mould. Report damage to your landlord or caretaker (Hausmeister) — ideally in writing."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m5l1",
+      "title": "Die Wohnung",
+      "titleTr": { "uk": "Квартира", "en": "The flat" },
+      "items": [
+        { "id": "m5l1-wohnung", "de": "die Wohnung", "tr": { "uk": "квартира", "en": "the flat, apartment" } },
+        { "id": "m5l1-zimmer", "de": "das Zimmer", "tr": { "uk": "кімната", "en": "the room" } },
+        { "id": "m5l1-kueche", "de": "die Küche", "tr": { "uk": "кухня", "en": "the kitchen" } },
+        { "id": "m5l1-bad", "de": "das Bad", "tr": { "uk": "ванна кімната", "en": "the bathroom" } },
+        { "id": "m5l1-schlafzimmer", "de": "das Schlafzimmer", "tr": { "uk": "спальня", "en": "the bedroom" } },
+        { "id": "m5l1-balkon", "de": "der Balkon", "tr": { "uk": "балкон", "en": "the balcony" } },
+        { "id": "m5l1-schluessel", "de": "der Schlüssel", "tr": { "uk": "ключ", "en": "the key" } },
+        { "id": "m5l1-heizung", "de": "die Heizung", "tr": { "uk": "опалення, батарея", "en": "the heating" } },
+        { "id": "m5l1-fenster", "de": "das Fenster", "tr": { "uk": "вікно", "en": "the window" } },
+        { "id": "m5l1-stock", "de": "Ich wohne im zweiten Stock.", "tr": { "uk": "Я живу на третьому поверсі.", "en": "I live on the second floor." }, "note": { "uk": "Увага: в Німеччині перший поверх — «Erdgeschoss», тому «zweiter Stock» — це наш третій поверх.", "en": "Note: the ground floor is “Erdgeschoss”, so “zweiter Stock” is the second floor above it (as in British English)." } }
+      ]
+    },
+    {
+      "id": "m5l2",
+      "title": "Miete & Vermieter",
+      "titleTr": { "uk": "Оренда й орендодавець", "en": "Rent & landlord" },
+      "items": [
+        { "id": "m5l2-miete", "de": "die Miete", "tr": { "uk": "орендна плата", "en": "the rent" } },
+        { "id": "m5l2-vermieter", "de": "der Vermieter", "tr": { "uk": "орендодавець", "en": "the landlord" } },
+        { "id": "m5l2-hausmeister", "de": "der Hausmeister", "tr": { "uk": "домоуправитель, завгосп", "en": "the caretaker" } },
+        { "id": "m5l2-kaltmiete", "de": "die Kaltmiete", "tr": { "uk": "оренда без комунальних", "en": "rent without utilities" } },
+        { "id": "m5l2-warmmiete", "de": "die Warmmiete", "tr": { "uk": "оренда з комунальними", "en": "rent including utilities" } },
+        { "id": "m5l2-nebenkosten", "de": "die Nebenkosten", "tr": { "uk": "комунальні та додаткові витрати", "en": "the additional costs, utilities" } },
+        { "id": "m5l2-kaution", "de": "die Kaution", "tr": { "uk": "застава (за квартиру)", "en": "the (rental) deposit" } },
+        { "id": "m5l2-suche", "de": "Ich suche eine Wohnung.", "tr": { "uk": "Я шукаю квартиру.", "en": "I am looking for a flat." } },
+        { "id": "m5l2-kaputt", "de": "Die Heizung ist kaputt.", "tr": { "uk": "Опалення зламалося.", "en": "The heating is broken." } },
+        { "id": "m5l2-reparieren", "de": "Wann können Sie das reparieren?", "tr": { "uk": "Коли Ви можете це полагодити?", "en": "When can you repair it?" } }
+      ],
+      "dialog": {
+        "scene": { "uk": "Дзвінок домоуправителю: зламалося опалення", "en": "Calling the caretaker: the heating is broken" },
+        "partner": "Hausmeister",
+        "lines": [
+          { "who": "a", "de": "Müller, guten Tag.", "tr": { "uk": "Мюллер, добрий день.", "en": "Müller speaking, hello." } },
+          {
+            "who": "b",
+            "de": "Guten Tag, hier ist Olena Kovalenko aus Wohnung drei.",
+            "tr": { "uk": "Добрий день, це Олена Коваленко з квартири три.", "en": "Hello, this is Olena Kovalenko from flat three." },
+            "wrong": ["Guten Tag, ich möchte einen Termin beim Arzt.", "Tschüss, ich wohne in Wohnung drei."]
+          },
+          { "who": "a", "de": "Was kann ich für Sie tun?", "tr": { "uk": "Чим можу Вам допомогти?", "en": "What can I do for you?" } },
+          {
+            "who": "b",
+            "de": "Die Heizung ist kaputt. Es ist sehr kalt.",
+            "tr": { "uk": "Опалення зламалося. Дуже холодно.", "en": "The heating is broken. It’s very cold." },
+            "wrong": ["Die Heizung ist billig. Es ist sehr gut.", "Ich habe Kopfschmerzen. Es ist Sonntag."]
+          },
+          { "who": "a", "de": "Oh, das tut mir leid. Ich komme morgen um neun Uhr. Geht das?", "tr": { "uk": "Ой, мені шкода. Я прийду завтра о дев’ятій. Вам підходить?", "en": "Oh, I’m sorry. I’ll come tomorrow at nine. Does that work?" } },
+          {
+            "who": "b",
+            "de": "Ja, das passt. Vielen Dank!",
+            "tr": { "uk": "Так, підходить. Щиро дякую!", "en": "Yes, that works. Thank you very much!" },
+            "wrong": ["Nein, ich bezahle bar.", "Ja, ich bin allergisch."]
+          },
+          { "who": "a", "de": "Gern. Bis morgen!", "tr": { "uk": "Будь ласка. До завтра!", "en": "You’re welcome. See you tomorrow!" } }
+        ]
+      }
+    },
+    {
+      "id": "m5l3",
+      "title": "Müll & Hausordnung",
+      "titleTr": { "uk": "Сміття і правила будинку", "en": "Waste & house rules" },
+      "items": [
+        { "id": "m5l3-muell", "de": "der Müll", "tr": { "uk": "сміття", "en": "the rubbish, trash" } },
+        { "id": "m5l3-muelltonne", "de": "die Mülltonne", "tr": { "uk": "сміттєвий бак", "en": "the bin" } },
+        { "id": "m5l3-restmuell", "de": "der Restmüll", "tr": { "uk": "змішане сміття (решта)", "en": "general waste" } },
+        { "id": "m5l3-biomuell", "de": "der Biomüll", "tr": { "uk": "харчові відходи", "en": "organic waste" } },
+        { "id": "m5l3-altpapier", "de": "das Altpapier", "tr": { "uk": "макулатура, папір", "en": "waste paper" } },
+        { "id": "m5l3-gelbersack", "de": "der Gelbe Sack", "tr": { "uk": "жовтий мішок (для упаковки)", "en": "the yellow bag (for packaging)" } },
+        { "id": "m5l3-altglas", "de": "das Altglas", "tr": { "uk": "скло (для переробки)", "en": "waste glass" } },
+        { "id": "m5l3-wotonne", "de": "Wo sind die Mülltonnen?", "tr": { "uk": "Де сміттєві баки?", "en": "Where are the bins?" } },
+        { "id": "m5l3-ruhezeit", "de": "die Ruhezeit", "tr": { "uk": "час тиші", "en": "the quiet hours" } },
+        { "id": "m5l3-nachbar", "de": "der Nachbar", "tr": { "uk": "сусід", "en": "the neighbour" } },
+        { "id": "m5l3-hausordnung", "de": "die Hausordnung", "tr": { "uk": "правила будинку", "en": "the house rules" } }
+      ]
+    }
+  ]
+}

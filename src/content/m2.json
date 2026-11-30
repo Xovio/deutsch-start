@@ -111,7 +111,41 @@
         { "id": "m2l4-apotheke", "de": "die Apotheke", "tr": { "uk": "аптека", "en": "the pharmacy" } },
         { "id": "m2l4-wieoft", "de": "Wie oft muss ich das nehmen?", "tr": { "uk": "Як часто мені це приймати?", "en": "How often do I have to take this?" } },
         { "id": "m2l4-tabletten", "de": "die Tabletten", "tr": { "uk": "таблетки", "en": "the pills" } }
-      ]
+      ],
+      "dialog": {
+        "scene": { "uk": "Дзвінок до лікаря: запис на прийом", "en": "Calling the doctor’s office for an appointment" },
+        "partner": "Praxis",
+        "lines": [
+          { "who": "a", "de": "Praxis Dr. Weber, guten Tag.", "tr": { "uk": "Практика доктора Вебера, добрий день.", "en": "Dr Weber’s practice, hello." } },
+          {
+            "who": "b",
+            "de": "Guten Tag. Ich möchte einen Termin machen.",
+            "tr": { "uk": "Добрий день. Я хочу записатися на прийом.", "en": "Hello. I would like to make an appointment." },
+            "wrong": ["Guten Tag. Ich möchte eine Wohnung.", "Guten Tag. Was kostet das?"]
+          },
+          { "who": "a", "de": "Was haben Sie denn?", "tr": { "uk": "А що у Вас?", "en": "What’s the matter?" } },
+          {
+            "who": "b",
+            "de": "Ich habe Fieber und Halsschmerzen.",
+            "tr": { "uk": "У мене температура і болить горло.", "en": "I have a fever and a sore throat." },
+            "wrong": ["Ich habe einen Schlüssel und eine Tasche.", "Ich habe Kopf und Hals."]
+          },
+          { "who": "a", "de": "Seit wann?", "tr": { "uk": "З якого часу?", "en": "Since when?" } },
+          {
+            "who": "b",
+            "de": "Seit drei Tagen.",
+            "tr": { "uk": "Вже три дні.", "en": "For three days." },
+            "wrong": ["Um drei Euro.", "Drei Zimmer."]
+          },
+          { "who": "a", "de": "Können Sie heute um elf Uhr kommen? Bringen Sie bitte Ihre Gesundheitskarte mit.", "tr": { "uk": "Можете прийти сьогодні об одинадцятій? Візьміть, будь ласка, картку медичного страхування.", "en": "Can you come today at eleven? Please bring your health insurance card." } },
+          {
+            "who": "b",
+            "de": "Ja, gern. Vielen Dank! Auf Wiederhören!",
+            "tr": { "uk": "Так, із задоволенням. Щиро дякую! До побачення!", "en": "Yes, gladly. Thank you very much! Goodbye!" },
+            "wrong": ["Nein, ich habe Pfand.", "Ja, ich bin geschlossen."]
+          }
+        ]
+      }
     }
   ]
 }

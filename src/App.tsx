@@ -1,17 +1,19 @@
 import { useEffect, useMemo, useState } from 'react';
-import { findItem, findLesson, findModule } from './content';
+import { findItem, findLesson, findModule, knowledge } from './content';
 import type { Item } from './content/types';
 import { buildLessonQueue, buildReviewQueue } from './exercises';
 import { t } from './i18n';
 import { answer, isDue, newCard } from './srs';
 import { speechAvailable } from './speech';
 import { loadState, saveState, type AppState } from './storage';
+import { useTheme } from './theme';
 import { Onboarding } from './screens/Onboarding';
 import { Home } from './screens/Home';
 import { ModuleView } from './screens/ModuleView';
 import { Session, type SessionResult } from './screens/Session';
 import { Help } from './screens/Help';
 import { Settings } from './screens/Settings';
+import { KnowledgeArticleView, KnowledgeList } from './screens/Knowledge';
 
 const REVIEW_LIMIT = 20;
 
@@ -38,6 +40,7 @@ export function App() {
     saveState(s);
   };
 
+  useTheme(state.theme);
   useEffect(() => {
     document.documentElement.lang = state.lang ?? 'de';
   }, [state.lang]);
@@ -68,7 +71,7 @@ export function App() {
           key={lesson.id}
           lang={lang}
           slow={state.slowSpeech}
-          initialQueue={buildLessonQueue(lesson.items, lessonPool, lang, speechAvailable())}
+          initialQueue={buildLessonQueue(lesson.items, lessonPool, lang, speechAvailable(), lesson.dialog)}
           pool={lessonPool}
           finishText={t(lang, 'finishedLesson')}
           onQuit={() => go(`/module/${module.id}`)}
@@ -116,6 +119,24 @@ export function App() {
         />
       );
     }
+  }
+
+  if (route === 'wissen') {
+    const article = param && knowledge.articles.find((a) => a.id === param);
+    if (article)
+      return (
+        <KnowledgeArticleView
+          article={article}
+          lang={lang}
+          slow={state.slowSpeech}
+          go={go}
+          onRead={() => {
+            if (!state.readArticles.includes(article.id))
+              update({ ...state, readArticles: [...state.readArticles, article.id] });
+          }}
+        />
+      );
+    return <KnowledgeList state={state} lang={lang} go={go} />;
   }
 
   if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;

@@ -17,7 +17,8 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 - **Daten bleiben am Gerät** (localStorage). Nichts wird an einen Server geschickt. Speicherformat versionieren (`version`-Feld) und bei Änderungen migrieren, nie stillschweigend Fortschritt löschen.
 - **Aussprache** über die Web Speech API (`de-DE`). Die App muss auch ohne verfügbare Stimme funktionieren.
 - **Barrierearm & mobil zuerst:** große Touch-Flächen (≥ 44 px), gut lesbare Schrift, ausreichender Kontrast, funktioniert ab 320 px Breite.
-- Vor dem Abschluss einer Änderung: `npm run build` muss fehlerfrei durchlaufen.
+- Vor dem Abschluss einer Änderung: `npm run build` muss fehlerfrei durchlaufen. Der Build startet mit `npm run check-content` (eindeutige IDs, alle Sprachen vorhanden, Dialog-Struktur).
+- Jeder Push auf `main` geht automatisch live (GitHub Pages: https://xovio.github.io/deutsch-start/).
 
 ## Inhaltliche Regeln
 - Deutsch so, wie es im Alltag gesprochen wird: höflich mit **„Sie“** gegenüber Behörden, Ärzten und Fremden. „du“ nur, wo es üblich ist, und das dann erklären.
@@ -26,13 +27,21 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 - Behörden- und Rechtsinfos sind **Orientierung, keine Rechtsberatung**. Bei Infos, die sich ändern können (Telefonnummern, Fristen, Ticketpreise), Stand-Datum angeben und auf offizielle Stellen verweisen.
 
 ## Struktur
-- `src/content/` – Kursmodule (`m*.json`), Sofort-Hilfe (`help.json`), Typen (`types.ts`)
-- `src/screens/` – Bildschirme (Start, Modul, Lektion/Wiederholung, Sofort-Hilfe, Einstellungen)
+- `src/content/` – Kursmodule (`m*.json`, neue Module in `index.ts` eintragen), Sofort-Hilfe (`help.json`), Wissensdatenbank (`knowledge.json`), Typen (`types.ts`)
+- `src/exercises.ts` – baut die Übungsfolge einer Lektion/Wiederholung (Multiple Choice, Hören, Satz bauen, Dialog)
+- `src/screens/` – Bildschirme (Start, Modul, Lektion/Wiederholung, Sofort-Hilfe, Einstellungen) und Übungskomponenten
+- `scripts/check-content.mjs` – Inhaltsprüfung
+
+## Dialoge
+Eine Lektion kann einen `dialog` haben (Rollenspiel am Ende der Lektion). Sprecher `a` ist das Gegenüber, `b` die Lernende. Jede `b`-Zeile braucht `wrong`-Alternativen: plausibel klingend, aber inhaltlich klar falsch, und nur aus bereits bekannten Wörtern gebaut.
 - `src/i18n.ts` – UI-Texte; `src/storage.ts` – lokaler Speicher; `src/srs.ts` – Wiederholung in Abständen; `src/speech.ts` – Sprachausgabe
 
+## Wissensdatenbank „Deutschland verstehen“
+Artikel in `src/content/knowledge.json`: kurz, in der Muttersprache, mit Fokus auf das, was in Deutschland **anders** ist als anderswo. Jeder Artikel hat eine Zusammenfassung, Absätze, eine „Was tun?“-Liste, optional `words` (IDs von Kurswörtern) und offizielle `sources` (nur https, nur seriöse/offizielle Seiten). Nach inhaltlicher Prüfung `asOf` aktualisieren. Keine genauen Beträge oder Fristen, die sich oft ändern, ohne Verweis auf die offizielle Quelle.
+
 ## Ideen für später
-- **Wissensdatenbank „Deutschland verstehen“:** kurze Artikel in der Muttersprache zu dem, was in Deutschland anders ist als anderswo. Zum Beispiel: Vieles läuft per Brief statt per App (Briefkasten regelmäßig leeren, Fristen in Behördenbriefen!), Anmeldung innerhalb von 14 Tagen, Termine beim Amt online buchen, Rundfunkbeitrag, Krankenkasse und Hausarzt-Prinzip, Sonntagsruhe und Ladenöffnungszeiten, Mülltrennung und Pfand, Kündigungsfristen bei Verträgen, Bargeld vs. Karte, SCHUFA. Mit passenden Vokabeln aus dem Kurs verknüpfen.
-- Mini-Dialoge/Rollenspiele, Satzbau- und Lückentext-Übungen
+- Weitere Artikel für die Wissensdatenbank (z. B. Kita/Schule, Arbeit & Steuern, ÖPNV/Deutschlandticket, Integrationskurs, Versicherungen)
+- Lückentext-Übungen
 - „Brief verstehen“: typische Behördenbriefe Schritt für Schritt erklärt
 - Weitere Erklärsprachen (Russisch, Arabisch mit RTL-Layout, …)
 - Echte Audioaufnahmen statt Sprachausgabe

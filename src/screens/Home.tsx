@@ -1,4 +1,4 @@
-import { modules } from '../content';
+import { knowledge, modules } from '../content';
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import { LEARNED_BOX } from '../srs';
@@ -12,7 +12,19 @@ interface Props {
   go: (path: string) => void;
 }
 
+/** The first lesson (in course order) that hasn't been completed yet. */
+function nextLesson(state: AppState) {
+  for (const module of modules) {
+    const lesson = module.lessons.find((l) => !state.completedLessons.includes(l.id));
+    if (lesson) return { module, lesson };
+  }
+  return null;
+}
+
 export function Home({ state, lang, dueCount, go }: Props) {
+  const next = nextLesson(state);
+  const fresh = state.completedLessons.length === 0;
+
   return (
     <div className="screen">
       <Header
@@ -25,29 +37,59 @@ export function Home({ state, lang, dueCount, go }: Props) {
         }
       />
       <main className="content">
-        <button className="help-banner" onClick={() => go('/help')}>
-          <span className="help-icon">🆘</span>
-          <span>
+        <p className="greeting">{t(lang, 'greeting')}</p>
+
+        {/* One obvious next step: reduces decisions, keeps the path linear. */}
+        {next ? (
+          <section className="continue-card">
+            <span className="continue-label">{t(lang, fresh ? 'startLabel' : 'continueLabel')}</span>
+            <span className="continue-title">
+              <span aria-hidden>{next.module.icon}</span> {next.lesson.title}
+            </span>
+            <span className="continue-sub">
+              {next.lesson.titleTr[lang]} · {next.lesson.items.length} {t(lang, 'words')}
+              {next.lesson.dialog && ` · 🎭 ${t(lang, 'withDialog')}`}
+            </span>
+            <button className="btn" onClick={() => go(`/lesson/${next.lesson.id}`)}>
+              {t(lang, 'continueBtn')} →
+            </button>
+          </section>
+        ) : (
+          <section className="card">
+            <p>🎉 {t(lang, 'allDone')}</p>
+          </section>
+        )}
+
+        <div className="quick-row">
+          <button className="quick" onClick={() => go('/review')} disabled={dueCount === 0}>
+            <span className="quick-icon">🔁</span>
+            <strong>
+              {t(lang, 'review')}
+              {dueCount > 0 && <span className="count">{dueCount}</span>}
+            </strong>
+            <small>{dueCount > 0 ? t(lang, 'reviewDue') : t(lang, 'reviewNone')}</small>
+          </button>
+          <button className="quick sos" onClick={() => go('/help')}>
+            <span className="quick-icon">🆘</span>
             <strong>{t(lang, 'help')}</strong>
             <small>{t(lang, 'helpSub')}</small>
-          </span>
-        </button>
+          </button>
+        </div>
 
-        <section className="card review-card">
-          <h2>🔁 {t(lang, 'review')}</h2>
-          {dueCount > 0 ? (
-            <>
-              <p>
-                <strong>{dueCount}</strong> {t(lang, 'reviewDue')}
-              </p>
-              <button className="btn primary" onClick={() => go('/review')}>
-                {t(lang, 'startReview')}
-              </button>
-            </>
-          ) : (
-            <p className="muted">{t(lang, 'reviewNone')}</p>
-          )}
-        </section>
+        <button className="kb-banner" onClick={() => go('/wissen')}>
+          <span className="module-icon" aria-hidden>
+            🧭
+          </span>
+          <span className="module-text">
+            <strong>{t(lang, 'knowledge')}</strong>
+            <small className="muted">{t(lang, 'knowledgeSub')}</small>
+            <small className="muted">
+              {knowledge.articles.filter((a) => state.readArticles.includes(a.id)).length}/{knowledge.articles.length}{' '}
+              {t(lang, 'read')}
+            </small>
+          </span>
+          <span className="chev">›</span>
+        </button>
 
         <h2 className="section-title">{t(lang, 'modules')}</h2>
         <div className="module-list">
@@ -55,9 +97,12 @@ export function Home({ state, lang, dueCount, go }: Props) {
             const items = m.lessons.flatMap((l) => l.items);
             const learned = items.filter((it) => (state.cards[it.id]?.box ?? 0) >= LEARNED_BOX).length;
             const lessonsDone = m.lessons.filter((l) => state.completedLessons.includes(l.id)).length;
+            const complete = lessonsDone === m.lessons.length;
             return (
-              <button key={m.id} className="module-card" onClick={() => go(`/module/${m.id}`)}>
-                <span className="module-icon">{m.icon}</span>
+              <button key={m.id} className={`module-card${complete ? ' complete' : ''}`} onClick={() => go(`/module/${m.id}`)}>
+                <span className="module-icon" aria-hidden>
+                  {m.icon}
+                </span>
                 <span className="module-text">
                   <small className="muted">
                     {i + 1}. {m.titleTr[lang]}
@@ -67,6 +112,9 @@ export function Home({ state, lang, dueCount, go }: Props) {
                     {lessonsDone}/{m.lessons.length} {t(lang, 'lessons').toLowerCase()} · {learned}/{items.length}{' '}
                     {t(lang, 'learned')}
                   </small>
+                  <span className="mini-progress" aria-hidden>
+                    <div style={{ width: `${(lessonsDone / m.lessons.length) * 100}%` }} />
+                  </span>
                 </span>
                 <span className="chev">›</span>
               </button>

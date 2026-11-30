@@ -1,10 +1,12 @@
-import type { Item, Lang } from './content/types';
+import type { Dialog, Item, Lang } from './content/types';
 
-export type QuizKind = 'mc-de' | 'mc-tr' | 'listen';
+export type QuizKind = 'mc-de' | 'mc-tr' | 'listen' | 'build';
 
 export type Exercise =
   | { kind: 'intro'; item: Item }
-  | { kind: QuizKind; item: Item; options: Item[] };
+  | { kind: 'mc-de' | 'mc-tr' | 'listen'; item: Item; options: Item[] }
+  | { kind: 'build'; item: Item; tiles: string[]; answer: string[]; end: string }
+  | { kind: 'dialog'; dialog: Dialog };
 
 export function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -13,6 +15,17 @@ export function shuffle<T>(arr: T[]): T[] {
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a;
+}
+
+/** Splits a sentence into word tiles; the final punctuation mark stays fixed. */
+function tokenize(de: string): { words: string[]; end: string } {
+  const m = de.trim().match(/^(.*?)([.!?]*)$/)!;
+  return { words: m[1].split(/\s+/).filter(Boolean), end: m[2] };
+}
+
+/** Sentences with 3+ words and no "…" placeholder can be built from tiles. */
+export function canBuild(item: Item): boolean {
+  return !item.de.includes('…') && tokenize(item.de).words.length >= 3;
 }
 
 /** Picks the correct item plus up to 3 distractors with distinct German and translated text. */
@@ -31,21 +44,35 @@ function buildOptions(item: Item, pool: Item[], lang: Lang): Item[] {
 }
 
 export function quiz(item: Item, pool: Item[], lang: Lang, kind: QuizKind): Exercise {
+  if (kind === 'build') {
+    const { words, end } = tokenize(item.de);
+    let tiles = shuffle(words);
+    // Avoid handing out the solution already in order.
+    for (let i = 0; i < 5 && tiles.join(' ') === words.join(' '); i++) tiles = shuffle(words);
+    return { kind, item, tiles, answer: words, end };
+  }
   return { kind, item, options: buildOptions(item, pool, lang) };
 }
 
-export function randomKind(canListen: boolean, exclude?: QuizKind): QuizKind {
-  const kinds: QuizKind[] = (canListen ? ['mc-de', 'mc-tr', 'listen'] : ['mc-de', 'mc-tr']).filter(
-    (k) => k !== exclude,
-  ) as QuizKind[];
-  return kinds[Math.floor(Math.random() * kinds.length)];
+export function randomKind(item: Item, canListen: boolean, exclude?: QuizKind): QuizKind {
+  const kinds: QuizKind[] = ['mc-de', 'mc-tr'];
+  if (canListen) kinds.push('listen');
+  if (canBuild(item)) kinds.push('build', 'build'); // weighted: production practice is valuable
+  const allowed = kinds.filter((k) => k !== exclude);
+  return allowed[Math.floor(Math.random() * allowed.length)];
 }
 
 /**
  * A new lesson: introduce items in small groups, quiz each group right away,
- * then finish with one mixed round over everything.
+ * then one mixed round over everything, then the role-play dialog if there is one.
  */
-export function buildLessonQueue(items: Item[], pool: Item[], lang: Lang, canListen: boolean): Exercise[] {
+export function buildLessonQueue(
+  items: Item[],
+  pool: Item[],
+  lang: Lang,
+  canListen: boolean,
+  dialog?: Dialog,
+): Exercise[] {
   const queue: Exercise[] = [];
   const GROUP = 3;
   for (let i = 0; i < items.length; i += GROUP) {
@@ -54,10 +81,11 @@ export function buildLessonQueue(items: Item[], pool: Item[], lang: Lang, canLis
     // First check is always "what does this mean?" – recognition before production.
     for (const item of shuffle(group)) queue.push(quiz(item, pool, lang, 'mc-de'));
   }
-  for (const item of shuffle(items)) queue.push(quiz(item, pool, lang, randomKind(canListen, 'mc-de')));
+  for (const item of shuffle(items)) queue.push(quiz(item, pool, lang, randomKind(item, canListen, 'mc-de')));
+  if (dialog) queue.push({ kind: 'dialog', dialog });
   return queue;
 }
 
 export function buildReviewQueue(items: Item[], pool: Item[], lang: Lang, canListen: boolean): Exercise[] {
-  return shuffle(items).map((item) => quiz(item, pool, lang, randomKind(canListen)));
+  return shuffle(items).map((item) => quiz(item, pool, lang, randomKind(item, canListen)));
 }

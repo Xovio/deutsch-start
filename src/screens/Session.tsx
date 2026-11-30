@@ -4,6 +4,8 @@ import { quiz, randomKind, type Exercise } from '../exercises';
 import { t } from '../i18n';
 import { speak, speechAvailable } from '../speech';
 import { ProgressBar, SpeakButton } from '../components';
+import { BuildExercise } from './BuildExercise';
+import { DialogExercise } from './DialogExercise';
 
 export interface SessionResult {
   /** item id → answered correctly on the first try */
@@ -23,7 +25,10 @@ interface Props {
 export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, onQuit }: Props) {
   const [queue, setQueue] = useState(initialQueue);
   const [pos, setPos] = useState(0);
+  /** Multiple-choice: id of the picked option. */
   const [picked, setPicked] = useState<string | null>(null);
+  /** null = not answered yet; for intro/dialog true once the "next" button may show. */
+  const [result, setResult] = useState<boolean | null>(null);
   const [firstTry, setFirstTry] = useState<Record<string, boolean>>({});
   const [done, setDone] = useState(false);
   const canListen = useMemo(() => speechAvailable(), []);
@@ -60,24 +65,38 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
 
   const next = () => {
     setPicked(null);
+    setResult(null);
     if (pos + 1 >= queue.length) setDone(true);
     else setPos(pos + 1);
   };
 
-  const choose = (option: Item) => {
-    if (picked || ex.kind === 'intro') return;
-    setPicked(option.id);
-    const ok = option.id === ex.item.id;
-    if (!(ex.item.id in firstTry)) setFirstTry({ ...firstTry, [ex.item.id]: ok });
-    if (ex.kind !== 'listen' && ex.kind !== 'mc-de') speak(ex.item.de, slow);
+  /** Records a graded answer and re-queues the item in a different form if it was wrong. */
+  const grade = (ok: boolean) => {
+    if (ex.kind === 'intro' || !('item' in ex)) return;
+    const { item, kind } = ex;
+    setResult(ok);
+    if (!(item.id in firstTry)) setFirstTry({ ...firstTry, [item.id]: ok });
+    if (kind !== 'listen' && kind !== 'mc-de') speak(item.de, slow);
     if (!ok) {
-      // Ask again later in a different way.
-      setQueue([...queue, quiz(ex.item, pool, lang, randomKind(canListen, ex.kind))]);
+      // Ask again later in a different form – but before a closing dialog, which should stay last.
+      const retry = quiz(item, pool, lang, randomKind(item, canListen, kind));
+      const last = queue[queue.length - 1];
+      setQueue(
+        last?.kind === 'dialog' && pos < queue.length - 1
+          ? [...queue.slice(0, -1), retry, last]
+          : [...queue, retry],
+      );
     }
   };
 
-  const answered = picked !== null;
-  const wasCorrect = answered && picked === ex.item.id;
+  const choose = (option: Item) => {
+    if (result !== null || !('item' in ex)) return;
+    setPicked(option.id);
+    grade(option.id === ex.item.id);
+  };
+
+  const neutral = ex.kind === 'intro' || ex.kind === 'dialog';
+  const showFooter = ex.kind === 'intro' || result !== null;
 
   return (
     <div className="screen session">
@@ -99,7 +118,24 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
           </div>
         )}
 
-        {ex.kind !== 'intro' && (
+        {ex.kind === 'build' && (
+          <BuildExercise
+            key={pos}
+            prompt={ex.item.tr[lang]}
+            tiles={ex.tiles}
+            answer={ex.answer}
+            end={ex.end}
+            lang={lang}
+            checked={result !== null}
+            onCheck={grade}
+          />
+        )}
+
+        {ex.kind === 'dialog' && (
+          <DialogExercise key={pos} dialog={ex.dialog} lang={lang} slow={slow} onDone={() => setResult(true)} />
+        )}
+
+        {(ex.kind === 'mc-de' || ex.kind === 'mc-tr' || ex.kind === 'listen') && (
           <>
             <p className="prompt-label">
               {ex.kind === 'mc-de' && t(lang, 'whatMeans')}
@@ -119,10 +155,10 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
             <div className="options">
               {ex.options.map((o) => {
                 let cls = 'option';
-                if (answered && o.id === ex.item.id) cls += ' correct';
-                else if (answered && o.id === picked) cls += ' wrong';
+                if (result !== null && o.id === ex.item.id) cls += ' correct';
+                else if (result !== null && o.id === picked) cls += ' wrong';
                 return (
-                  <button key={o.id} className={cls} onClick={() => choose(o)} disabled={answered}>
+                  <button key={o.id} className={cls} onClick={() => choose(o)} disabled={result !== null}>
                     {ex.kind === 'mc-de' ? o.tr[lang] : o.de}
                   </button>
                 );
@@ -132,12 +168,12 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
         )}
       </div>
 
-      {(ex.kind === 'intro' || answered) && (
-        <div className={`feedback ${ex.kind === 'intro' ? '' : wasCorrect ? 'ok' : 'bad'}`}>
-          {ex.kind !== 'intro' && (
+      {showFooter && (
+        <div className={`feedback ${neutral ? '' : result ? 'ok' : 'bad'}`}>
+          {!neutral && (
             <div className="feedback-text">
-              <strong>{wasCorrect ? t(lang, 'correct') : t(lang, 'wrong')}</strong>
-              {!wasCorrect && (
+              <strong>{result ? `✓ ${t(lang, 'correct')}` : `✗ ${t(lang, 'wrong')}`}</strong>
+              {!result && (
                 <div>
                   {ex.item.de} — {ex.item.tr[lang]}
                 </div>
@@ -145,6 +181,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
               {ex.item.note && <div className="note">💡 {ex.item.note[lang]}</div>}
             </div>
           )}
+          {ex.kind === 'dialog' && <strong className="feedback-text">✅ {t(lang, 'dialogDone')}</strong>}
           <button className="btn primary" onClick={next} autoFocus>
             {t(lang, 'next')}
           </button>

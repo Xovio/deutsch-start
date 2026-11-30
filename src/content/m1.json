@@ -74,7 +74,41 @@
         { "id": "m1l2-wiegehts", "de": "Wie geht es Ihnen?", "tr": { "uk": "Як у Вас справи?", "en": "How are you?" } },
         { "id": "m1l2-gutdanke", "de": "Gut, danke. Und Ihnen?", "tr": { "uk": "Добре, дякую. А у Вас?", "en": "Fine, thanks. And you?" } },
         { "id": "m1l2-alt", "de": "Ich bin 30 Jahre alt.", "tr": { "uk": "Мені 30 років.", "en": "I am 30 years old." } }
-      ]
+      ],
+      "dialog": {
+        "scene": { "uk": "Перше заняття на мовному курсі", "en": "First day at the language course" },
+        "partner": "Lehrerin",
+        "lines": [
+          { "who": "a", "de": "Guten Morgen! Ich heiße Frau Schmidt. Wie heißen Sie?", "tr": { "uk": "Доброго ранку! Мене звати пані Шмідт. Як Вас звати?", "en": "Good morning! My name is Ms Schmidt. What is your name?" } },
+          {
+            "who": "b",
+            "de": "Guten Morgen! Ich heiße Olena.",
+            "tr": { "uk": "Доброго ранку! Мене звати Олена.", "en": "Good morning! My name is Olena." },
+            "wrong": ["Guten Morgen! Ich wohne Olena.", "Tschüss! Ich komme aus Olena."]
+          },
+          { "who": "a", "de": "Freut mich! Woher kommen Sie?", "tr": { "uk": "Приємно познайомитися! Звідки Ви?", "en": "Nice to meet you! Where are you from?" } },
+          {
+            "who": "b",
+            "de": "Ich komme aus der Ukraine.",
+            "tr": { "uk": "Я з України.", "en": "I come from Ukraine." },
+            "wrong": ["Ich heiße aus der Ukraine.", "Ich bin 30 Jahre alt."]
+          },
+          { "who": "a", "de": "Und wo wohnen Sie jetzt?", "tr": { "uk": "А де Ви зараз живете?", "en": "And where do you live now?" } },
+          {
+            "who": "b",
+            "de": "Ich wohne in Leipzig.",
+            "tr": { "uk": "Я живу в Лейпцигу.", "en": "I live in Leipzig." },
+            "wrong": ["Ich komme in Leipzig.", "Ich verstehe Leipzig."]
+          },
+          { "who": "a", "de": "Schön! Herzlich willkommen im Kurs!", "tr": { "uk": "Чудово! Ласкаво просимо на курс!", "en": "Lovely! Welcome to the course!" } },
+          {
+            "who": "b",
+            "de": "Danke schön!",
+            "tr": { "uk": "Дуже дякую!", "en": "Thank you very much!" },
+            "wrong": ["Entschuldigung!", "Nein."]
+          }
+        ]
+      }
     },
     {
       "id": "m1l3",

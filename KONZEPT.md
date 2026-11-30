@@ -50,9 +50,9 @@ Zu jedem Modul optional ein kurzer **„Gut zu wissen“-Abschnitt** in der Mutt
 - Später: Verpackung als Android-/iOS-App mit Capacitor
 
 ## Roadmap
-1. **MVP:** App-Gerüst, Sprachwahl (UK/EN), Modul 1 + 2 komplett, Karteikarten + Multiple Choice + Hören, Spaced Repetition, Sofort-Hilfe-Seite, offline-fähig
-2. Weitere Übungstypen (Satzbau, Lückentext, Dialoge), Module 3–5
+1. ✅ **MVP:** App-Gerüst, Sprachwahl (UK/EN), Modul 1 + 2 komplett, Karteikarten + Multiple Choice + Hören, Spaced Repetition, Sofort-Hilfe-Seite, offline-fähig
+2. ✅ Satzbau und Mini-Dialoge, Module 3–5 (Behörden, Einkaufen & Geld, Wohnen). Offen: Lückentext
 3. Feedback der Freundin einholen und Inhalte anpassen
 4. Restliche Module, Fortschritts-Export, weitere Sprachen
-5. **Wissensdatenbank „Deutschland verstehen“:** kurze Artikel in der Muttersprache darüber, was in Deutschland anders läuft als in vielen anderen Ländern (Behördenpost per Brief statt staatlicher App, Fristen, Anmeldung, Krankenkasse/Hausarzt, Rundfunkbeitrag, Mülltrennung, Sonntagsruhe, Verträge und Kündigungsfristen …), verknüpft mit den passenden Vokabeln aus dem Kurs
+5. ✅ **Wissensdatenbank (11 Artikel, wird erweitert) „Deutschland verstehen“:** kurze Artikel in der Muttersprache darüber, was in Deutschland anders läuft als in vielen anderen Ländern (Behördenpost per Brief statt staatlicher App, Fristen, Anmeldung, Krankenkasse/Hausarzt, Rundfunkbeitrag, Mülltrennung, Sonntagsruhe, Verträge und Kündigungsfristen …), verknüpft mit den passenden Vokabeln aus dem Kurs
 6. Store-App via Capacitor

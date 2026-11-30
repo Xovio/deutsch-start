@@ -42,6 +42,23 @@ export function Settings({ state, lang, update, go }: Props) {
         </section>
 
         <section className="card">
+          <h2>{t(lang, 'theme')}</h2>
+          <div className="segmented">
+            {(
+              [
+                ['system', '📱', 'themeSystem'],
+                ['light', '☀️', 'themeLight'],
+                ['dark', '🌙', 'themeDark'],
+              ] as const
+            ).map(([value, icon, key]) => (
+              <button key={value} className={state.theme === value ? 'active' : ''} onClick={() => update({ ...state, theme: value })}>
+                {icon} {t(lang, key)}
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <section className="card">
           <h2>{t(lang, 'speechRate')}</h2>
           <div className="segmented">
             <button className={!state.slowSpeech ? 'active' : ''} onClick={() => update({ ...state, slowSpeech: false })}>

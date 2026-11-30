@@ -50,6 +50,7 @@ export function ModuleView({ module, state, lang, go }: Props) {
                   <small className="muted">
                     {l.titleTr[lang]} · {l.items.length} {t(lang, 'words')}
                   </small>
+                  {l.dialog && <span className="dialog-tag">🎭 {t(lang, 'withDialog')}</span>}
                 </span>
                 <span className="chev">›</span>
               </button>

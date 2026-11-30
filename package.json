@@ -4,8 +4,9 @@
   "description": "",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "build": "node scripts/check-content.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check-content": "node scripts/check-content.mjs"
   },
   "keywords": [],
   "author": "",

@@ -1,0 +1,152 @@
+{
+  "id": "m3",
+  "icon": "🏛️",
+  "title": "Behörden",
+  "titleTr": { "uk": "Державні установи", "en": "Authorities & offices" },
+  "info": {
+    "title": { "uk": "Як працюють установи в Німеччині", "en": "How German authorities work" },
+    "paragraphs": [
+      {
+        "uk": "Після переїзду до нової квартири потрібно зареєструватися (Anmeldung) у Bürgeramt протягом 14 днів. Для цього потрібен паспорт і підтвердження від орендодавця (Wohnungsgeberbestätigung). Ви отримаєте довідку про реєстрацію (Meldebescheinigung) — вона потрібна майже всюди: для банку, Jobcenter, школи.",
+        "en": "After moving into a new home you must register (Anmeldung) at the Bürgeramt within 14 days. You need your passport and a confirmation from your landlord (Wohnungsgeberbestätigung). You get a registration certificate (Meldebescheinigung) — you will need it almost everywhere: bank, Jobcenter, school."
+      },
+      {
+        "uk": "Майже в усі установи потрібно записуватися заздалегідь (Termin) — часто онлайн на сайті міста. Без запису вас можуть не прийняти. Приходьте вчасно: пунктуальність тут дуже важлива.",
+        "en": "Almost every office requires an appointment (Termin) in advance — often booked online on the city’s website. Without one you may be turned away. Be on time: punctuality matters a lot here."
+      },
+      {
+        "uk": "Важливо: в Німеччині багато чого досі відбувається поштою, а не через додаток. Перевіряйте поштову скриньку щодня! Ваше ім’я має бути на поштовій скриньці, інакше листи можуть не дійти.",
+        "en": "Important: in Germany a lot still happens by post, not through an app. Check your mailbox every day! Your name must be on the mailbox, or letters may not arrive."
+      },
+      {
+        "uk": "Листи від установ часто містять строк (Frist). Якщо його пропустити, можна втратити гроші або права. Якщо лист незрозумілий — не ігноруйте його: попросіть допомоги в консультаційному центрі для мігрантів (Migrationsberatung), вона безкоштовна.",
+        "en": "Letters from authorities often contain a deadline (Frist). Missing it can cost you money or rights. If you don’t understand a letter, don’t ignore it: ask a migration advice centre (Migrationsberatung) for help — it’s free."
+      },
+      {
+        "uk": "Завжди робіть копії важливих документів і зберігайте всі листи в папці. На прийом беріть оригінали та копії.",
+        "en": "Always make copies of important documents and keep all letters in a folder. Bring originals and copies to appointments."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m3l1",
+      "title": "Ämter & Termine",
+      "titleTr": { "uk": "Установи і запис на прийом", "en": "Offices & appointments" },
+      "items": [
+        { "id": "m3l1-amt", "de": "das Amt", "tr": { "uk": "установа, відомство", "en": "the (government) office" } },
+        {
+          "id": "m3l1-buergeramt",
+          "de": "das Bürgeramt",
+          "tr": { "uk": "бюро обслуговування громадян", "en": "the citizens’ office" },
+          "note": { "uk": "Тут реєструють місце проживання (Anmeldung).", "en": "This is where you register your address (Anmeldung)." }
+        },
+        { "id": "m3l1-auslaenderbehoerde", "de": "die Ausländerbehörde", "tr": { "uk": "відомство у справах іноземців", "en": "the immigration office" } },
+        { "id": "m3l1-jobcenter", "de": "das Jobcenter", "tr": { "uk": "джобцентр (соцдопомога і пошук роботи)", "en": "the Jobcenter (benefits & job search)" } },
+        { "id": "m3l1-anmeldung", "de": "die Anmeldung", "tr": { "uk": "реєстрація місця проживання; реєстратура", "en": "registration (of address); reception desk" } },
+        { "id": "m3l1-termin", "de": "der Termin", "tr": { "uk": "запис, призначена зустріч", "en": "the appointment" } },
+        { "id": "m3l1-terminum", "de": "Ich habe einen Termin um zehn Uhr.", "tr": { "uk": "У мене запис на десяту годину.", "en": "I have an appointment at ten o’clock." } },
+        { "id": "m3l1-terminmachen", "de": "Wie kann ich einen Termin machen?", "tr": { "uk": "Як мені записатися на прийом?", "en": "How can I make an appointment?" } },
+        { "id": "m3l1-zimmer", "de": "Wo ist Zimmer zwölf?", "tr": { "uk": "Де кабінет дванадцять?", "en": "Where is room twelve?" } },
+        { "id": "m3l1-wartenummer", "de": "die Wartenummer", "tr": { "uk": "номерок в черзі", "en": "the queue ticket number" } },
+        { "id": "m3l1-zustaendig", "de": "Wer ist dafür zuständig?", "tr": { "uk": "Хто за це відповідає?", "en": "Who is responsible for this?" } }
+      ]
+    },
+    {
+      "id": "m3l2",
+      "title": "Dokumente",
+      "titleTr": { "uk": "Документи", "en": "Documents" },
+      "items": [
+        { "id": "m3l2-reisepass", "de": "der Reisepass", "tr": { "uk": "закордонний паспорт", "en": "the passport" } },
+        { "id": "m3l2-ausweis", "de": "der Ausweis", "tr": { "uk": "посвідчення особи", "en": "the ID card" } },
+        { "id": "m3l2-aufenthaltstitel", "de": "der Aufenthaltstitel", "tr": { "uk": "дозвіл на проживання", "en": "the residence permit" } },
+        { "id": "m3l2-meldebescheinigung", "de": "die Meldebescheinigung", "tr": { "uk": "довідка про реєстрацію", "en": "the registration certificate" } },
+        { "id": "m3l2-geburtsurkunde", "de": "die Geburtsurkunde", "tr": { "uk": "свідоцтво про народження", "en": "the birth certificate" } },
+        { "id": "m3l2-mietvertrag", "de": "der Mietvertrag", "tr": { "uk": "договір оренди", "en": "the rental contract" } },
+        { "id": "m3l2-kopie", "de": "die Kopie", "tr": { "uk": "копія", "en": "the copy" } },
+        { "id": "m3l2-original", "de": "das Original", "tr": { "uk": "оригінал", "en": "the original" } },
+        { "id": "m3l2-dabei", "de": "Ich habe alle Dokumente dabei.", "tr": { "uk": "У мене з собою всі документи.", "en": "I have all the documents with me." } },
+        { "id": "m3l2-fehlt", "de": "Welches Dokument fehlt noch?", "tr": { "uk": "Якого документа ще не вистачає?", "en": "Which document is still missing?" } }
+      ],
+      "dialog": {
+        "scene": { "uk": "Реєстрація в Bürgeramt", "en": "Registering at the Bürgeramt" },
+        "partner": "Mitarbeiterin",
+        "lines": [
+          { "who": "a", "de": "Guten Tag! Was kann ich für Sie tun?", "tr": { "uk": "Добрий день! Чим можу Вам допомогти?", "en": "Hello! What can I do for you?" } },
+          {
+            "who": "b",
+            "de": "Guten Tag! Ich möchte mich anmelden.",
+            "tr": { "uk": "Добрий день! Я хочу зареєструватися.", "en": "Hello! I would like to register." },
+            "wrong": ["Guten Tag! Ich möchte ein Brot.", "Tschüss! Ich habe Schmerzen."]
+          },
+          { "who": "a", "de": "Haben Sie einen Termin?", "tr": { "uk": "У Вас є запис?", "en": "Do you have an appointment?" } },
+          {
+            "who": "b",
+            "de": "Ja, um zehn Uhr.",
+            "tr": { "uk": "Так, на десяту.", "en": "Yes, at ten o’clock." },
+            "wrong": ["Ja, zehn Euro.", "Nein, danke."]
+          },
+          { "who": "a", "de": "Gut. Ihren Reisepass und die Wohnungsgeberbestätigung, bitte.", "tr": { "uk": "Добре. Ваш паспорт і підтвердження від орендодавця, будь ласка.", "en": "Good. Your passport and the landlord’s confirmation, please." } },
+          {
+            "who": "b",
+            "de": "Hier, bitte. Ich habe alle Dokumente dabei.",
+            "tr": { "uk": "Ось, будь ласка. У мене з собою всі документи.", "en": "Here you are. I have all the documents with me." },
+            "wrong": ["Hier, bitte. Ich habe Fieber.", "Ich weiß es nicht. Auf Wiedersehen!"]
+          },
+          { "who": "a", "de": "Danke. Hier ist Ihre Meldebescheinigung.", "tr": { "uk": "Дякую. Ось Ваша довідка про реєстрацію.", "en": "Thank you. Here is your registration certificate." } },
+          {
+            "who": "b",
+            "de": "Vielen Dank! Auf Wiedersehen!",
+            "tr": { "uk": "Щиро дякую! До побачення!", "en": "Thank you very much! Goodbye!" },
+            "wrong": ["Guten Morgen! Wie heißen Sie?", "Entschuldigung, ich bin krank."]
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3l3",
+      "title": "Formulare ausfüllen",
+      "titleTr": { "uk": "Заповнення бланків", "en": "Filling in forms" },
+      "items": [
+        { "id": "m3l3-formular", "de": "das Formular", "tr": { "uk": "бланк, анкета", "en": "the form" } },
+        { "id": "m3l3-vorname", "de": "der Vorname", "tr": { "uk": "ім’я", "en": "the first name" } },
+        { "id": "m3l3-nachname", "de": "der Nachname", "tr": { "uk": "прізвище", "en": "the surname" } },
+        { "id": "m3l3-geburtsdatum", "de": "das Geburtsdatum", "tr": { "uk": "дата народження", "en": "the date of birth" } },
+        { "id": "m3l3-geburtsort", "de": "der Geburtsort", "tr": { "uk": "місце народження", "en": "the place of birth" } },
+        { "id": "m3l3-staatsangehoerigkeit", "de": "die Staatsangehörigkeit", "tr": { "uk": "громадянство", "en": "the nationality" } },
+        { "id": "m3l3-familienstand", "de": "der Familienstand", "tr": { "uk": "сімейний стан", "en": "the marital status" } },
+        { "id": "m3l3-ledig", "de": "ledig", "tr": { "uk": "неодружений / незаміжня", "en": "single" } },
+        { "id": "m3l3-verheiratet", "de": "verheiratet", "tr": { "uk": "одружений / заміжня", "en": "married" } },
+        { "id": "m3l3-unterschrift", "de": "die Unterschrift", "tr": { "uk": "підпис", "en": "the signature" } },
+        { "id": "m3l3-unterschreiben", "de": "Bitte unterschreiben Sie hier.", "tr": { "uk": "Будь ласка, підпишіть тут.", "en": "Please sign here." } }
+      ]
+    },
+    {
+      "id": "m3l4",
+      "title": "Briefe vom Amt",
+      "titleTr": { "uk": "Листи від установ", "en": "Letters from authorities" },
+      "items": [
+        { "id": "m3l4-brief", "de": "der Brief", "tr": { "uk": "лист", "en": "the letter" } },
+        { "id": "m3l4-briefkasten", "de": "der Briefkasten", "tr": { "uk": "поштова скринька", "en": "the mailbox" } },
+        {
+          "id": "m3l4-frist",
+          "de": "die Frist",
+          "tr": { "uk": "строк, кінцевий термін", "en": "the deadline" },
+          "note": { "uk": "Дуже важливе слово в листах! Пропущений строк може мати наслідки.", "en": "A very important word in letters! Missing a deadline can have consequences." }
+        },
+        { "id": "m3l4-bescheid", "de": "der Bescheid", "tr": { "uk": "офіційне рішення (листом)", "en": "the official decision (letter)" } },
+        { "id": "m3l4-antrag", "de": "der Antrag", "tr": { "uk": "заява", "en": "the application" } },
+        {
+          "id": "m3l4-widerspruch",
+          "de": "der Widerspruch",
+          "tr": { "uk": "заперечення, оскарження", "en": "the objection, appeal" },
+          "note": { "uk": "Якщо Ви не згодні з рішенням, можна подати Widerspruch — зазвичай протягом одного місяця.", "en": "If you disagree with a decision you can file a Widerspruch — usually within one month." }
+        },
+        { "id": "m3l4-mitbringen", "de": "Bitte bringen Sie Ihren Pass mit.", "tr": { "uk": "Будь ласка, принесіть свій паспорт.", "en": "Please bring your passport." } },
+        { "id": "m3l4-verstanden", "de": "Ich habe den Brief nicht verstanden.", "tr": { "uk": "Я не зрозумів / не зрозуміла цей лист.", "en": "I didn’t understand the letter." } },
+        { "id": "m3l4-wasmuss", "de": "Was muss ich jetzt tun?", "tr": { "uk": "Що мені тепер робити?", "en": "What do I have to do now?" } },
+        { "id": "m3l4-biswann", "de": "Bis wann muss ich antworten?", "tr": { "uk": "До якого часу мені потрібно відповісти?", "en": "By when do I have to reply?" } }
+      ]
+    }
+  ]
+}

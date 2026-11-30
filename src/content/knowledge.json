@@ -1,0 +1,341 @@
+{
+  "asOf": "2026-11",
+  "categories": [
+    { "id": "amt", "title": { "uk": "Установи та пошта", "en": "Authorities & post" } },
+    { "id": "gesundheit", "title": { "uk": "Здоров’я", "en": "Health" } },
+    { "id": "geld", "title": { "uk": "Гроші та договори", "en": "Money & contracts" } },
+    { "id": "alltag", "title": { "uk": "Повсякденне життя", "en": "Everyday life" } }
+  ],
+  "articles": [
+    {
+      "id": "k-post",
+      "icon": "✉️",
+      "category": "amt",
+      "title": { "uk": "Листи замість додатків", "en": "Letters instead of apps" },
+      "summary": {
+        "uk": "У Німеччині більшість офіційних справ досі відбувається паперовими листами. Пропущений лист може коштувати грошей.",
+        "en": "In Germany most official matters still happen through paper letters. A missed letter can cost you money."
+      },
+      "paragraphs": [
+        {
+          "uk": "У багатьох країнах держпослуги давно працюють через один державний додаток. У Німеччині все інакше: Jobcenter, відомство у справах іноземців, лікарняна каса, податкова та багато інших надсилають важливі рішення звичайною поштою.",
+          "en": "In many countries public services have long run through a single government app. Germany is different: the Jobcenter, immigration office, health insurance, tax office and many others send important decisions by regular post."
+        },
+        {
+          "uk": "У листах часто є строк (Frist) — наприклад, «innerhalb von zwei Wochen» (протягом двох тижнів) або конкретна дата. Строк зазвичай рахується від дня отримання листа. Якщо його пропустити, виплати можуть зупинити, або рішення стане остаточним.",
+          "en": "Letters often contain a deadline (Frist) — e.g. “innerhalb von zwei Wochen” (within two weeks) or a specific date. It usually counts from the day you receive the letter. If you miss it, payments may be stopped or a decision becomes final."
+        },
+        {
+          "uk": "Відповідати теж часто потрібно письмово — листом, факсом або через онлайн-формуляр установи. Телефонна розмова сама по собі зазвичай не вважається офіційною відповіддю.",
+          "en": "Replies often have to be in writing too — by letter, fax or the authority’s online form. A phone call on its own usually doesn’t count as an official reply."
+        }
+      ],
+      "tips": [
+        { "uk": "Напишіть своє ім’я на поштовій скриньці та дверному дзвінку — інакше пошта може не дійти.", "en": "Put your name on the mailbox and doorbell — otherwise post may not be delivered." },
+        { "uk": "Перевіряйте скриньку щодня, також перед від’їздом і після повернення.", "en": "Check the mailbox every day, also before and after trips." },
+        { "uk": "Зберігайте всі листи в папці, записуйте дату отримання на конверті.", "en": "Keep all letters in a folder and write the date you received them on the envelope." },
+        { "uk": "Не розумієте лист? Не ігноруйте його — безкоштовно допоможе Migrationsberatung або Jugendmigrationsdienst (до 27 років).", "en": "Don’t understand a letter? Don’t ignore it — Migrationsberatung or Jugendmigrationsdienst (under 27) help for free." }
+      ],
+      "words": ["m3l4-brief", "m3l4-briefkasten", "m3l4-frist", "m3l4-bescheid", "m3l4-widerspruch", "m3l4-verstanden"],
+      "sources": [{ "label": "Handbook Germany", "url": "https://handbookgermany.de" }]
+    },
+    {
+      "id": "k-anmeldung",
+      "icon": "🏠",
+      "category": "amt",
+      "title": { "uk": "Реєстрація місця проживання", "en": "Registering your address" },
+      "summary": {
+        "uk": "Хто переїжджає до нової квартири, мусить зареєструватися протягом 14 днів. Без цього майже нічого не працює.",
+        "en": "Anyone moving into a new home must register within 14 days. Almost nothing works without it."
+      },
+      "paragraphs": [
+        {
+          "uk": "Реєстрація (Anmeldung) робиться в Bürgeramt (у деяких містах — Bürgerbüro або Einwohnermeldeamt). Потрібні: паспорт або інший документ, підтвердження від орендодавця (Wohnungsgeberbestätigung) і часто заповнений бланк.",
+          "en": "Registration (Anmeldung) is done at the Bürgeramt (in some cities: Bürgerbüro or Einwohnermeldeamt). You need your passport or other ID, the landlord’s confirmation (Wohnungsgeberbestätigung) and often a completed form."
+        },
+        {
+          "uk": "Ви отримаєте довідку про реєстрацію (Meldebescheinigung). Її просять банк, Jobcenter, школа, лікарняна каса. Після першої реєстрації податковий ідентифікаційний номер (Steuer-ID) приходить поштою автоматично — він потрібен для роботи.",
+          "en": "You receive a registration certificate (Meldebescheinigung). Banks, the Jobcenter, schools and health insurers ask for it. After your first registration your tax ID (Steuer-ID) arrives by post automatically — you need it to work."
+        },
+        {
+          "uk": "При кожному переїзді треба зареєструватися знову за новою адресою. Виїжджаючи з Німеччини назовсім — виписатися (Abmeldung).",
+          "en": "Every time you move you must register again at the new address. When leaving Germany for good, deregister (Abmeldung)."
+        }
+      ],
+      "tips": [
+        { "uk": "Запишіться на прийом онлайн одразу після підписання договору оренди — вільних дат буває мало.", "en": "Book the appointment online right after signing the lease — free slots can be scarce." },
+        { "uk": "Попросіть у орендодавця Wohnungsgeberbestätigung — він зобов’язаний її видати.", "en": "Ask your landlord for the Wohnungsgeberbestätigung — they are required to provide it." },
+        { "uk": "Зробіть кілька копій Meldebescheinigung.", "en": "Make several copies of the Meldebescheinigung." }
+      ],
+      "words": ["m3l1-anmeldung", "m3l1-buergeramt", "m3l2-meldebescheinigung", "m3l1-termin", "m3l2-reisepass"]
+    },
+    {
+      "id": "k-termine",
+      "icon": "📅",
+      "category": "amt",
+      "title": { "uk": "Без запису ніяк", "en": "Nothing without an appointment" },
+      "summary": {
+        "uk": "До установ і лікарів зазвичай ходять лише за записом (Termin). Пунктуальність дуже важлива.",
+        "en": "You usually visit offices and doctors only with an appointment (Termin). Punctuality matters a lot."
+      },
+      "paragraphs": [
+        {
+          "uk": "Записатися можна онлайн на сайті міста чи практики, телефоном або іноді через спеціальні сервіси. Без запису Вас можуть не прийняти навіть у відкритий час.",
+          "en": "You can book online on the city’s or practice’s website, by phone or sometimes through booking services. Without an appointment you may be turned away even during opening hours."
+        },
+        {
+          "uk": "Приходьте на 5–10 хвилин раніше. Якщо запізнюєтеся — зателефонуйте. Якщо не можете прийти — скасуйте запис: деякі лікарі можуть вимагати плату за пропущений прийом.",
+          "en": "Arrive 5–10 minutes early. If you’re running late, call. If you can’t come, cancel: some doctors may charge for missed appointments."
+        }
+      ],
+      "tips": [
+        { "uk": "Записуйте всі прийоми в календар у телефоні разом з адресою і номером кабінету.", "en": "Put all appointments in your phone calendar with the address and room number." },
+        { "uk": "Беріть на прийом усі документи — оригінали та копії.", "en": "Bring all documents to the appointment — originals and copies." },
+        { "uk": "Якщо мова — проблема, запитайте, чи можна прийти з перекладачем.", "en": "If language is a problem, ask whether you may bring an interpreter." }
+      ],
+      "words": ["m3l1-termin", "m3l1-terminmachen", "m3l1-terminum", "m3l1-wartenummer", "m2l4-termin"]
+    },
+    {
+      "id": "k-rundfunk",
+      "icon": "📺",
+      "category": "amt",
+      "title": { "uk": "Рундфункбайтраг — внесок за ТБ і радіо", "en": "Rundfunkbeitrag — the broadcasting fee" },
+      "summary": {
+        "uk": "Кожне домогосподарство платить внесок за суспільне ТБ і радіо — незалежно від того, чи є телевізор.",
+        "en": "Every household pays a fee for public TV and radio — whether or not you own a TV."
+      },
+      "paragraphs": [
+        {
+          "uk": "Після реєстрації за адресою Вам надійде лист від «ARD ZDF Deutschlandradio Beitragsservice». Внесок платиться один раз на квартиру, а не на кожну людину. Сума — близько 18 євро на місяць (перевіряйте актуальну на офіційному сайті).",
+          "en": "After registering your address you’ll get a letter from “ARD ZDF Deutschlandradio Beitragsservice”. The fee is paid once per flat, not per person. It’s about 18 euros per month (check the current amount on the official site)."
+        },
+        {
+          "uk": "Хто отримує певні соціальні виплати (наприклад, від Jobcenter або соцвідомства), може подати заяву на звільнення від внеску. Звільнення не діє автоматично — потрібна заява з підтвердженням.",
+          "en": "People receiving certain social benefits (e.g. from the Jobcenter or social welfare office) can apply for an exemption. It isn’t automatic — you need to apply with proof."
+        },
+        {
+          "uk": "Це не шахрайство, а законний внесок. Ігнорувати листи не варто: борг зростає і може бути стягнутий примусово.",
+          "en": "This isn’t a scam but a legal fee. Don’t ignore the letters: the debt grows and can be collected by force."
+        }
+      ],
+      "tips": [
+        { "uk": "Якщо Ви живете з кимось, хто вже платить, повідомте його номер внеску (Beitragsnummer).", "en": "If you live with someone who already pays, give their contribution number (Beitragsnummer)." },
+        { "uk": "Отримуєте соцвиплати? Подайте заяву на звільнення одразу.", "en": "Receiving benefits? Apply for an exemption right away." }
+      ],
+      "words": ["m3l4-brief", "m3l4-antrag", "m3l4-biswann"],
+      "sources": [{ "label": "rundfunkbeitrag.de", "url": "https://www.rundfunkbeitrag.de" }]
+    },
+    {
+      "id": "k-gesundheit",
+      "icon": "🩺",
+      "category": "gesundheit",
+      "title": { "uk": "Лікарняна каса і сімейний лікар", "en": "Health insurance and family doctor" },
+      "summary": {
+        "uk": "Медичне страхування в Німеччині обов’язкове. Першим кроком зазвичай є сімейний лікар.",
+        "en": "Health insurance is mandatory in Germany. The first step is usually a family doctor."
+      },
+      "paragraphs": [
+        {
+          "uk": "Ви застраховані в лікарняній касі (Krankenkasse) і отримуєте картку (Gesundheitskarte). Її показують на кожному прийомі. Більшість лікування для застрахованих безкоштовне, за ліки за рецептом зазвичай доплачують невелику суму.",
+          "en": "You are insured with a health insurance fund (Krankenkasse) and get a card (Gesundheitskarte). Show it at every appointment. Most treatment is free for insured people; for prescription medicine you usually pay a small co-payment."
+        },
+        {
+          "uk": "Спочатку йдуть до сімейного лікаря (Hausarzt). Він лікує сам або дає направлення (Überweisung) до спеціаліста. Записи до спеціалістів можуть бути через кілька тижнів — це нормально.",
+          "en": "First you see a family doctor (Hausarzt), who treats you or gives a referral (Überweisung) to a specialist. Specialist appointments can be weeks away — that’s normal."
+        },
+        {
+          "uk": "Вночі та у вихідні: 116 117 — черговий лікар. При загрозі життю — 112. До лікарняного приймального відділення (Notaufnahme) — лише в справді невідкладних випадках.",
+          "en": "At night and on weekends: 116 117 for the on-call doctor. If life is at risk: 112. Go to the hospital emergency room (Notaufnahme) only in real emergencies."
+        },
+        {
+          "uk": "Якщо Ви хворієте і не можете працювати чи йти на курс, лікар видає лікарняний (Krankmeldung). Повідомте роботодавця, курс або Jobcenter якнайшвидше — в перший день хвороби.",
+          "en": "If you’re sick and can’t work or attend your course, the doctor issues a sick note (Krankmeldung). Inform your employer, course or Jobcenter as soon as possible — on the first day of illness."
+        }
+      ],
+      "tips": [
+        { "uk": "Знайдіть сімейного лікаря одразу, поки Ви здорові — багато практик не приймають нових пацієнтів.", "en": "Find a family doctor right away while you’re healthy — many practices don’t accept new patients." },
+        { "uk": "Пошук лікаря і запис: 116117.de або застосунок 116117.", "en": "Finding a doctor and booking: 116117.de or the 116117 app." },
+        { "uk": "Нічна чергова аптека вказана на дверях кожної аптеки.", "en": "The night-duty pharmacy is posted on every pharmacy door." }
+      ],
+      "words": ["m2l4-karte", "m2l4-termin", "m2l4-ueberweisung", "m2l4-krankmeldung", "m2l4-apotheke", "m2l4-rezept"],
+      "sources": [{ "label": "116117.de", "url": "https://www.116117.de" }]
+    },
+    {
+      "id": "k-konto",
+      "icon": "💶",
+      "category": "geld",
+      "title": { "uk": "Готівка, картка і банківський рахунок", "en": "Cash, cards and bank accounts" },
+      "summary": {
+        "uk": "Готівка в Німеччині досі дуже поширена. Банківський рахунок потрібен для зарплати, оренди та виплат.",
+        "en": "Cash is still very common in Germany. You need a bank account for wages, rent and benefits."
+      },
+      "paragraphs": [
+        {
+          "uk": "Хоча оплата карткою поширюється, у пекарнях, на ринках, у маленьких кафе часто приймають лише готівку («Nur Barzahlung»). Завжди майте трохи готівки.",
+          "en": "Card payments are spreading, but bakeries, markets and small cafés often take cash only (“Nur Barzahlung”). Always carry some cash."
+        },
+        {
+          "uk": "Кожна людина в ЄС, у тому числі біженці, має право на базовий рахунок (Basiskonto). Банк не може відмовити лише через відсутність доходу чи постійного дозволу на проживання.",
+          "en": "Everyone in the EU, including refugees, has the right to a basic account (Basiskonto). A bank can’t refuse just because you have no income or permanent residence permit."
+        },
+        {
+          "uk": "Оренду та рахунки часто платять банківським переказом або автоматичним списанням (Lastschrift / SEPA-Lastschrift). Тому важливо мати на рахунку достатньо грошей у день списання.",
+          "en": "Rent and bills are often paid by bank transfer or direct debit (Lastschrift / SEPA-Lastschrift). So make sure enough money is in your account on the debit day."
+        }
+      ],
+      "tips": [
+        { "uk": "Порівнюйте рахунки: деякі банки беруть щомісячну плату.", "en": "Compare accounts: some banks charge a monthly fee." },
+        { "uk": "Ніколи не повідомляйте PIN або TAN-код телефоном чи в листі — банк ніколи їх не запитує.", "en": "Never share your PIN or TAN code by phone or email — the bank never asks for them." }
+      ],
+      "words": ["m4l2-bar", "m4l2-karte", "m4l2-kasse", "m4l2-kostet"]
+    },
+    {
+      "id": "k-schufa",
+      "icon": "📊",
+      "category": "geld",
+      "title": { "uk": "SCHUFA — кредитна історія", "en": "SCHUFA — your credit record" },
+      "summary": {
+        "uk": "SCHUFA збирає дані про те, чи вчасно люди платять. Орендодавці часто просять довідку SCHUFA.",
+        "en": "SCHUFA collects data on whether people pay on time. Landlords often ask for a SCHUFA report."
+      },
+      "paragraphs": [
+        {
+          "uk": "SCHUFA — це приватне кредитне бюро. Банки, мобільні оператори та інші компанії повідомляють туди про договори і неоплачені рахунки. На основі цього рахується оцінка платоспроможності.",
+          "en": "SCHUFA is a private credit agency. Banks, mobile providers and other companies report contracts and unpaid bills to it. A creditworthiness score is calculated from this."
+        },
+        {
+          "uk": "Нові люди в Німеччині ще не мають історії — це нормально і не є негативом. Негативні записи з’являються, наприклад, коли рахунки не оплачені після нагадувань.",
+          "en": "Newcomers have no history yet — that’s normal and not negative. Negative entries appear e.g. when bills remain unpaid after reminders."
+        },
+        {
+          "uk": "Ви маєте право безкоштовно отримати копію своїх даних (kostenlose Datenkopie nach Art. 15 DSGVO). Платні «SCHUFA-Auskunft»-пропозиції на сайтах не обов’язкові.",
+          "en": "You have the right to a free copy of your data (kostenlose Datenkopie nach Art. 15 DSGVO). Paid “SCHUFA-Auskunft” offers online are not required."
+        }
+      ],
+      "tips": [
+        { "uk": "Оплачуйте рахунки вчасно і реагуйте на нагадування (Mahnung).", "en": "Pay bills on time and respond to reminders (Mahnung)." },
+        { "uk": "Не підписуйте договорів, яких не розумієте.", "en": "Don’t sign contracts you don’t understand." }
+      ],
+      "words": ["m3l4-brief", "m3l4-frist"],
+      "sources": [{ "label": "meineschufa.de", "url": "https://www.meineschufa.de" }]
+    },
+    {
+      "id": "k-vertraege",
+      "icon": "📝",
+      "category": "geld",
+      "title": { "uk": "Договори і їх розірвання", "en": "Contracts and cancelling them" },
+      "summary": {
+        "uk": "Договори на телефон, інтернет або спортзал часто укладають на довгий строк. Розірвати їх треба самостійно.",
+        "en": "Contracts for phone, internet or gyms often run for a long time. You have to cancel them yourself."
+      },
+      "paragraphs": [
+        {
+          "uk": "Мінімальний строк договору часто становить до 24 місяців. Після цього договір продовжується автоматично, але тепер його можна розірвати з попередженням за один місяць.",
+          "en": "The minimum term is often up to 24 months. After that the contract renews automatically, but can then be cancelled with one month’s notice."
+        },
+        {
+          "uk": "Розірвання (Kündigung) робиться письмово або через кнопку «Verträge hier kündigen» на сайті компанії. Обов’язково збережіть підтвердження.",
+          "en": "Cancellation (Kündigung) is done in writing or via the “Verträge hier kündigen” button on the company’s website. Always keep the confirmation."
+        },
+        {
+          "uk": "Договори, укладені онлайн, телефоном або біля дверей, зазвичай можна відкликати протягом 14 днів без пояснень (Widerruf).",
+          "en": "Contracts made online, by phone or at your door can usually be withdrawn within 14 days without giving a reason (Widerruf)."
+        }
+      ],
+      "tips": [
+        { "uk": "Не підписуйте нічого біля дверей чи на вулиці одразу — візьміть час подумати.", "en": "Don’t sign anything at the door or on the street right away — take time to think." },
+        { "uk": "Записуйте, коли закінчується мінімальний строк кожного договору.", "en": "Note when each contract’s minimum term ends." },
+        { "uk": "Консультацію (часто безкоштовно або недорого) дає Verbraucherzentrale — центр захисту споживачів.", "en": "The Verbraucherzentrale (consumer advice centre) offers advice, often free or low-cost." }
+      ],
+      "words": ["m3l2-mietvertrag", "m3l3-unterschrift", "m3l3-unterschreiben", "m3l4-frist"],
+      "sources": [{ "label": "verbraucherzentrale.de", "url": "https://www.verbraucherzentrale.de" }]
+    },
+    {
+      "id": "k-sonntag",
+      "icon": "🔕",
+      "category": "alltag",
+      "title": { "uk": "Неділя і свята — день тиші", "en": "Sundays and holidays — days of rest" },
+      "summary": {
+        "uk": "У неділю та на свята магазини зачинені, а сусіди очікують тиші.",
+        "en": "On Sundays and holidays shops are closed and neighbours expect quiet."
+      },
+      "paragraphs": [
+        {
+          "uk": "Майже всі магазини в неділю зачинені. Відкриті деякі пекарні, магазини на вокзалах, в аеропортах і на заправках. Робіть покупки в суботу.",
+          "en": "Almost all shops are closed on Sundays. Some bakeries and shops at stations, airports and petrol stations are open. Do your shopping on Saturday."
+        },
+        {
+          "uk": "Неділя вважається днем відпочинку: не свердлять, не косять траву, не викидають скло в контейнери. Те саме стосується нічної тиші, зазвичай з 22:00 до 6:00.",
+          "en": "Sunday is a day of rest: no drilling, no lawn mowing, no throwing glass into containers. The same applies to night quiet, usually 10 pm to 6 am."
+        },
+        {
+          "uk": "Державні свята в різних федеральних землях різні. Напередодні свят у магазинах буває дуже багато людей.",
+          "en": "Public holidays differ between federal states. Shops get very busy the day before a holiday."
+        }
+      ],
+      "tips": [
+        { "uk": "Перевіряйте свята своєї землі заздалегідь.", "en": "Check your state’s holidays in advance." },
+        { "uk": "Ліки в неділю — у черговій аптеці (Notdienst-Apotheke).", "en": "Medicine on Sundays — at the emergency pharmacy (Notdienst-Apotheke)." }
+      ],
+      "words": ["m4l3-sonntag", "m4l3-geschlossen", "m4l3-geoeffnet", "m4l3-oeffnungszeiten", "m5l3-ruhezeit"]
+    },
+    {
+      "id": "k-muell",
+      "icon": "♻️",
+      "category": "alltag",
+      "title": { "uk": "Сортування сміття і застава за пляшки", "en": "Sorting waste and bottle deposits" },
+      "summary": {
+        "uk": "Сміття в Німеччині сортують ретельно. За багато пляшок і банок платиться застава, яку повертають.",
+        "en": "Waste in Germany is carefully sorted. Many bottles and cans carry a deposit that you get back."
+      },
+      "paragraphs": [
+        {
+          "uk": "Зазвичай є кілька баків: упаковка (жовтий бак або мішок), папір (синій), харчові відходи (коричневий) і решта (сірий або чорний). Скло несуть до вуличних контейнерів за кольором. Правила і кольори можуть залежати від міста.",
+          "en": "There are usually several bins: packaging (yellow bin or bag), paper (blue), organic waste (brown) and general waste (grey or black). Glass goes to street containers by colour. Rules and colours depend on the city."
+        },
+        {
+          "uk": "Позначка застави (Pfand) — на етикетці. Порожні пляшки та банки повертають у будь-який магазин, що продає такий тип тари, — зазвичай в автомат. Чек зараховується на касі.",
+          "en": "The deposit (Pfand) symbol is on the label. Return empty bottles and cans to any shop selling that type — usually into a machine. The receipt is credited at the till."
+        },
+        {
+          "uk": "Великі речі (меблі) не можна просто залишити на вулиці — для цього є вивіз великогабаритного сміття (Sperrmüll), який замовляють у міста.",
+          "en": "Large items (furniture) can’t simply be left on the street — book a bulky-waste collection (Sperrmüll) from the city."
+        }
+      ],
+      "tips": [
+        { "uk": "Запитайте сусідів або домоуправителя, які баки де стоять.", "en": "Ask neighbours or the caretaker which bins are where." },
+        { "uk": "Багато міст мають додаток або календар вивозу сміття.", "en": "Many cities have an app or calendar for waste collection." }
+      ],
+      "words": ["m5l3-muell", "m5l3-muelltonne", "m5l3-restmuell", "m5l3-biomuell", "m5l3-altpapier", "m5l3-gelbersack", "m5l3-altglas", "m4l3-pfand"]
+    },
+    {
+      "id": "k-umgang",
+      "icon": "🤝",
+      "category": "alltag",
+      "title": { "uk": "Як спілкуються німці", "en": "How Germans communicate" },
+      "summary": {
+        "uk": "Ввічливо, але прямо. «Sie» для незнайомих, пунктуальність і чіткі домовленості.",
+        "en": "Polite but direct. “Sie” for strangers, punctuality and clear agreements."
+      },
+      "paragraphs": [
+        {
+          "uk": "Німці часто говорять прямо, без довгих вступів. Це не грубість, а звичка. Так само Ви можете прямо сказати, що не розумієте, або попросити повторити.",
+          "en": "Germans often speak directly without long introductions. It’s not rudeness, just habit. Likewise, you can say directly that you don’t understand or ask someone to repeat."
+        },
+        {
+          "uk": "З незнайомими, в установах і на роботі кажуть «Sie» і звертаються «Frau …» / «Herr …» з прізвищем. На «du» переходять, коли це запропонують.",
+          "en": "With strangers, at offices and at work people say “Sie” and use “Frau …” / “Herr …” with the surname. Switch to “du” when it’s offered."
+        },
+        {
+          "uk": "Домовленості сприймають серйозно: якщо сказали «Ich rufe Sie an» — чекають дзвінка. Якщо плани змінились — краще повідомити.",
+          "en": "Agreements are taken seriously: if you say “Ich rufe Sie an”, a call is expected. If plans change, let people know."
+        }
+      ],
+      "tips": [
+        { "uk": "Вітайтеся при вході в маленький магазин чи приймальню: «Guten Tag!».", "en": "Say hello when entering a small shop or waiting room: “Guten Tag!”." },
+        { "uk": "Не бійтеся казати «Bitte langsam» — це нормально.", "en": "Don’t be afraid to say “Bitte langsam” — it’s normal." }
+      ],
+      "words": ["m1l1-tag", "m1l2-wieheissen", "m1l2-freut", "m1l3-langsam", "m1l3-wiederholen"]
+    }
+  ]
+}

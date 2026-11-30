@@ -1,10 +1,15 @@
-import type { HelpContent, Item, Lesson, Module } from './types';
+import type { HelpContent, Item, KnowledgeContent, Lesson, Module } from './types';
 import m1 from './m1.json';
 import m2 from './m2.json';
+import m3 from './m3.json';
+import m4 from './m4.json';
+import m5 from './m5.json';
 import helpJson from './help.json';
+import knowledgeJson from './knowledge.json';
 
-export const modules: Module[] = [m1, m2];
+export const modules: Module[] = [m1, m2, m3, m4, m5] as Module[];
 export const help: HelpContent = helpJson;
+export const knowledge: KnowledgeContent = knowledgeJson;
 
 const itemIndex = new Map<string, { item: Item; lesson: Lesson; module: Module }>();
 for (const module of modules) {

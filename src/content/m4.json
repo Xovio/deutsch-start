@@ -1,0 +1,126 @@
+{
+  "id": "m4",
+  "icon": "🛒",
+  "title": "Einkaufen & Geld",
+  "titleTr": { "uk": "Покупки і гроші", "en": "Shopping & money" },
+  "info": {
+    "title": { "uk": "Покупки в Німеччині", "en": "Shopping in Germany" },
+    "paragraphs": [
+      {
+        "uk": "У неділю та у святкові дні майже всі магазини зачинені. Працюють лише деякі пекарні, магазини на вокзалах і заправках. Плануйте покупки на суботу.",
+        "en": "On Sundays and public holidays almost all shops are closed. Only some bakeries and shops at train stations and petrol stations are open. Plan your shopping for Saturday."
+      },
+      {
+        "uk": "Застава (Pfand): за багато пляшок і банок Ви платите заставу — зазвичай 25 центів за пластикову пляшку чи банку. Порожню тару можна здати в автомат (Pfandautomat) у супермаркеті й отримати чек, який зараховується на касі.",
+        "en": "Deposit (Pfand): many bottles and cans carry a deposit — usually 25 cents for a plastic bottle or can. Return empties to the machine (Pfandautomat) in the supermarket and get a receipt you can redeem at the till."
+      },
+      {
+        "uk": "Пакети платні — беріть із собою власну сумку. На касі все відбувається швидко: зазвичай покупки складають самі й одразу.",
+        "en": "Bags cost money — bring your own. Checkout is fast: you usually pack your shopping yourself, right away."
+      },
+      {
+        "uk": "Готівка в Німеччині досі дуже поширена. У деяких маленьких магазинах, кафе чи на ринку можна платити лише готівкою («Nur Barzahlung»). Майте із собою трохи готівки.",
+        "en": "Cash is still very common in Germany. Some small shops, cafés and markets only accept cash (“Nur Barzahlung”). Carry some cash with you."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m4l1",
+      "title": "Im Supermarkt",
+      "titleTr": { "uk": "У супермаркеті", "en": "At the supermarket" },
+      "items": [
+        { "id": "m4l1-brot", "de": "das Brot", "tr": { "uk": "хліб", "en": "the bread" } },
+        { "id": "m4l1-milch", "de": "die Milch", "tr": { "uk": "молоко", "en": "the milk" } },
+        { "id": "m4l1-wasser", "de": "das Wasser", "tr": { "uk": "вода", "en": "the water" } },
+        { "id": "m4l1-eier", "de": "die Eier", "tr": { "uk": "яйця", "en": "the eggs" } },
+        { "id": "m4l1-kaese", "de": "der Käse", "tr": { "uk": "сир (твердий)", "en": "the cheese" } },
+        { "id": "m4l1-fleisch", "de": "das Fleisch", "tr": { "uk": "м’ясо", "en": "the meat" } },
+        { "id": "m4l1-obst", "de": "das Obst", "tr": { "uk": "фрукти", "en": "the fruit" } },
+        { "id": "m4l1-gemuese", "de": "das Gemüse", "tr": { "uk": "овочі", "en": "the vegetables" } },
+        { "id": "m4l1-kartoffeln", "de": "die Kartoffeln", "tr": { "uk": "картопля", "en": "the potatoes" } },
+        {
+          "id": "m4l1-quark",
+          "de": "der Quark",
+          "tr": { "uk": "кисломолочний сир", "en": "the quark (curd cheese)" },
+          "note": { "uk": "Якщо шукаєте сир для сирників — це Quark.", "en": "If you’re looking for curd cheese — it’s called Quark." }
+        },
+        { "id": "m4l1-wofinde", "de": "Wo finde ich den Reis?", "tr": { "uk": "Де я можу знайти рис?", "en": "Where can I find the rice?" } }
+      ]
+    },
+    {
+      "id": "m4l2",
+      "title": "Preise & Bezahlen",
+      "titleTr": { "uk": "Ціни й оплата", "en": "Prices & paying" },
+      "items": [
+        { "id": "m4l2-kostet", "de": "Was kostet das?", "tr": { "uk": "Скільки це коштує?", "en": "How much does this cost?" } },
+        {
+          "id": "m4l2-preis",
+          "de": "Das kostet drei Euro fünfzig.",
+          "tr": { "uk": "Це коштує три євро п’ятдесят.", "en": "That costs three euros fifty." },
+          "note": { "uk": "Пишуть «3,50 €» — з комою, а не з крапкою.", "en": "Written as “3,50 €” — with a comma, not a dot." }
+        },
+        { "id": "m4l2-kasse", "de": "die Kasse", "tr": { "uk": "каса", "en": "the checkout, till" } },
+        { "id": "m4l2-karte", "de": "Kann ich mit Karte bezahlen?", "tr": { "uk": "Можна заплатити карткою?", "en": "Can I pay by card?" } },
+        { "id": "m4l2-bar", "de": "Ich bezahle bar.", "tr": { "uk": "Я заплачу готівкою.", "en": "I’ll pay cash." } },
+        { "id": "m4l2-bon", "de": "der Kassenbon", "tr": { "uk": "касовий чек", "en": "the receipt" } },
+        { "id": "m4l2-tuete", "de": "Brauchen Sie eine Tüte?", "tr": { "uk": "Вам потрібен пакет?", "en": "Do you need a bag?" } },
+        { "id": "m4l2-neindanke", "de": "Nein, danke. Ich habe eine Tasche.", "tr": { "uk": "Ні, дякую. У мене є сумка.", "en": "No, thanks. I have a bag." } },
+        { "id": "m4l2-teuer", "de": "teuer", "tr": { "uk": "дорогий", "en": "expensive" } },
+        { "id": "m4l2-billig", "de": "billig", "tr": { "uk": "дешевий", "en": "cheap" } },
+        { "id": "m4l2-angebot", "de": "das Angebot", "tr": { "uk": "акція, спецпропозиція", "en": "the special offer" } }
+      ],
+      "dialog": {
+        "scene": { "uk": "На касі в супермаркеті", "en": "At the supermarket checkout" },
+        "partner": "Kassierer",
+        "lines": [
+          { "who": "a", "de": "Hallo! Sammeln Sie Punkte?", "tr": { "uk": "Привіт! Ви збираєте бонусні бали?", "en": "Hi! Do you collect points?" } },
+          {
+            "who": "b",
+            "de": "Nein, danke.",
+            "tr": { "uk": "Ні, дякую.", "en": "No, thanks." },
+            "wrong": ["Ja, ich habe Fieber.", "Ich wohne in Berlin."]
+          },
+          { "who": "a", "de": "Das macht zwölf Euro achtzig.", "tr": { "uk": "З Вас дванадцять євро вісімдесят.", "en": "That’s twelve euros eighty." } },
+          {
+            "who": "b",
+            "de": "Kann ich mit Karte bezahlen?",
+            "tr": { "uk": "Можна заплатити карткою?", "en": "Can I pay by card?" },
+            "wrong": ["Wo ist Zimmer zwölf?", "Wie heißen Sie?"]
+          },
+          { "who": "a", "de": "Ja, natürlich. Brauchen Sie den Kassenbon?", "tr": { "uk": "Так, звичайно. Вам потрібен чек?", "en": "Yes, of course. Do you need the receipt?" } },
+          {
+            "who": "b",
+            "de": "Ja, bitte.",
+            "tr": { "uk": "Так, будь ласка.", "en": "Yes, please." },
+            "wrong": ["Guten Abend!", "Ich bin verletzt."]
+          },
+          { "who": "a", "de": "Bitte schön. Schönen Tag noch!", "tr": { "uk": "Прошу. Гарного дня!", "en": "Here you go. Have a nice day!" } },
+          {
+            "who": "b",
+            "de": "Danke, Ihnen auch! Tschüss!",
+            "tr": { "uk": "Дякую, і Вам! До побачення!", "en": "Thanks, you too! Bye!" },
+            "wrong": ["Danke, ich verstehe nicht.", "Hilfe! Es brennt!"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4l3",
+      "title": "Pfand & Öffnungszeiten",
+      "titleTr": { "uk": "Застава і години роботи", "en": "Deposit & opening hours" },
+      "items": [
+        { "id": "m4l3-pfand", "de": "das Pfand", "tr": { "uk": "застава (за пляшки)", "en": "the deposit (on bottles)" } },
+        { "id": "m4l3-flasche", "de": "die Flasche", "tr": { "uk": "пляшка", "en": "the bottle" } },
+        { "id": "m4l3-automat", "de": "der Pfandautomat", "tr": { "uk": "автомат для прийому тари", "en": "the bottle return machine" } },
+        { "id": "m4l3-geoeffnet", "de": "geöffnet", "tr": { "uk": "відчинено", "en": "open" } },
+        { "id": "m4l3-geschlossen", "de": "geschlossen", "tr": { "uk": "зачинено", "en": "closed" } },
+        { "id": "m4l3-oeffnungszeiten", "de": "die Öffnungszeiten", "tr": { "uk": "години роботи", "en": "the opening hours" } },
+        { "id": "m4l3-wannauf", "de": "Wann haben Sie geöffnet?", "tr": { "uk": "Коли Ви працюєте?", "en": "When are you open?" } },
+        { "id": "m4l3-sonntag", "de": "Am Sonntag ist alles geschlossen.", "tr": { "uk": "У неділю все зачинено.", "en": "On Sunday everything is closed." } },
+        { "id": "m4l3-habensie", "de": "Haben Sie auch kleinere Größen?", "tr": { "uk": "У Вас є менші розміри?", "en": "Do you also have smaller sizes?" } },
+        { "id": "m4l3-umtauschen", "de": "Kann ich das umtauschen?", "tr": { "uk": "Можна це обміняти?", "en": "Can I exchange this?" } }
+      ]
+    }
+  ]
+}
