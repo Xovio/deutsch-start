@@ -282,6 +282,13 @@ const strings = {
     en: 'You can copy it and adapt it to your situation: date, name, reason.',
   },
   writingCopy: { uk: 'Скопіювати або поділитися', en: 'Copy or share' },
+
+  // --- Paket 8 (2026-12-01): Buchstaben & Laute. uk: NOCH NICHT GEGENGELESEN ---
+  optionalModule: { uk: 'За бажанням', en: 'Optional' },
+  alphabetHint: {
+    uk: 'Ще не впевнено читаєте латиницю? Почніть із літер і звуків.',
+    en: 'Not confident with the Latin alphabet yet? Start with letters and sounds.',
+  },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

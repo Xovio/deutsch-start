@@ -50,6 +50,11 @@ for (const file of files) {
       if (!it.de?.trim()) err(`${lw} ${it.id}`, 'missing German text');
       checkTr(`${lw} ${it.id}`, it.tr);
       if (it.note) checkTr(`${lw} ${it.id} note`, it.note);
+      if (it.pair) {
+        const partner = l.items.find((x) => x.id === it.pair);
+        if (!partner) err(`${lw} ${it.id}`, `pair "${it.pair}" must be an item of the same lesson`);
+        else if (partner.pair !== it.id) err(`${lw} ${it.id}`, `pair must be mutual ("${it.pair}" should point back)`);
+      }
     }
     if (l.dialog) {
       const d = l.dialog;

@@ -4,9 +4,10 @@
 ## Zweck
 Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und Sätzen, einem „Gut zu wissen“-Abschnitt und optional einem Dialog. Reihenfolge = Priorität im Alltag Neuankommender.
 
-## Aktueller Inhalt (320 Einträge)
+## Aktueller Inhalt (351 Einträge)
 | # | Modul | Datei | Lektionen | Dialog in |
 |---|---|---|---|---|
+| – | 🔤 Buchstaben & Laute (optional) | `m0.json` | Gleich aussehen, anders klingen · Typisch deutsche Laute · Lang oder kurz? (Minimalpaare) | – |
 | 1 | 👋 Erste Schritte | `m1.json` | Hallo & Tschüss · Sich vorstellen · Ich verstehe nicht · Zahlen 0–12 · Zahlen bis 100 | m1l2 (Sprachkurs) |
 | 2 | 🩺 Notfall & Gesundheit | `m2.json` | Notfall · Der Körper · Schmerzen & Symptome · Beim Arzt & in der Apotheke | m2l4 (Arzt anrufen) |
 | 3 | 🏛️ Behörden | `m3.json` | Ämter & Termine · Dokumente · Formulare ausfüllen · Briefe vom Amt | m3l2 (Bürgeramt) |
@@ -22,7 +23,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - Datenmodell in `src/content/types.ts`: `Module` → `Lesson` → `Item` (`id`, `de`, `tr.{uk,en}`, optional `note`), `Lesson.dialog` optional, `Lesson.canDo` und `Lesson.mission` Pflicht (siehe [Fortschritt](../fortschritt/README.md)).
 - Modulansicht: Button „Spickzettel teilen“ (alle Sätze + Dialoge als Text).
 - `src/content/index.ts` lädt alle Module (Reihenfolge = Anzeige), baut einen Index `findItem / findLesson / findModule`.
-- Startseite schlägt per „Weiterlernen“-Karte die erste nicht abgeschlossene Lektion in Kursreihenfolge vor.
+- Startseite schlägt per „Weiterlernen“-Karte die erste nicht abgeschlossene Lektion in Kursreihenfolge vor. **Optionale Module** (`"optional": true`, derzeit nur m0) werden dabei übersprungen, stehen ohne Nummer mit Schild „Optional“ in der Liste, und neue Nutzer:innen sehen unter der Startkarte einen Link dorthin.
 - Eine Lektion gilt als abgeschlossen, wenn sie einmal durchgespielt wurde (`completedLessons`). Ihre Wörter kommen dann in die [Wiederholung](../wiederholung/README.md).
 
 ## Dateien
@@ -37,6 +38,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 **Regeln für Einträge:**
 - IDs: `m<Modul>l<Lektion>-<kurzname>`, z. B. `m3l2-reisepass`. **Nie umbenennen**, sonst geht Fortschritt verloren.
 - Nomen immer mit Artikel (`der Brief`). Höflich mit „Sie“.
+- **Minimalpaare:** `pair` zeigt auf den Partner in derselben Lektion (gegenseitig, sonst Fehler in der Inhaltsprüfung). Der Partner steht dann immer unter den Antwortoptionen, und Hörübungen kommen für solche Einträge häufiger (`exercises.ts`).
 - 8–12 Einträge pro Lektion, mindestens 4 (für Multiple-Choice-Ablenker).
 - Sätze ohne „…“ mit ≥ 3 Wörtern werden automatisch auch als „Satz bauen“ abgefragt. Platzhalter „…“ nur, wo die Lernende selbst etwas einsetzt.
 - `note` für Grammatik-/Kulturhinweise, kurz halten.
@@ -55,6 +57,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 2026-11-30: Module 1–2 (MVP), danach Module 3–5 mit Dialogen.
 - 2026-11-30: Kontrastive Grammatikhinweise, Trauma-Check der Inhalte (Recherche-Empfehlungen 6 + 7).
 - 2026-12-01: „Ich kann …“-Satz für jede der 19 Lektionen (Recherche-Empfehlung 8).
+- 2026-12-01: Optionales Einstiegsmodul m0 „Buchstaben & Laute“ mit Minimalpaaren zur Vokallänge, 31 Einträge (Recherche-Empfehlung 12).
 - 2026-12-01: Module 8 (Jobcenter & Ausländerbehörde), 9 (Arbeit & Anerkennung), 10 (Nachbarn & Small Talk), 70 neue Einträge, 3 Dialoge (Recherche-Empfehlung 10, Runde 2).
 - 2026-12-01: Module 6 (Kita & Schule) und 7 (Kinderarzt), 51 neue Einträge, 3 Dialoge (Recherche-Empfehlung 10, Runde 1).
 - 2026-12-01: Mini-Mission für jede Lektion, Spickzettel pro Modul (Recherche-Empfehlung 13).

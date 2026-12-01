@@ -34,6 +34,7 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-01 | `src/content/m6.json`, `m7.json` | alle ukrainischen Texte (Einträge, Hinweise, Dialoge, „Gut zu wissen“, canDo, mission) |
 | 2026-12-01 | `src/content/help.json` | Gruppe `h-kind` (h40–h45) |
 | 2026-12-01 | `src/content/m8.json`, `m9.json`, `m10.json` | alle ukrainischen Texte |
+| 2026-12-01 | `src/content/m0.json`, `src/i18n.ts` Block „Paket 8“ | alle ukrainischen Texte (besonders die Ausspracheregeln prüfen) |
 | 2026-12-01 | `src/i18n.ts`, Block „Paket 6“ | alle `letter*`, `writing*`, `tryOther` |
 | 2026-12-01 | `src/content/letters.json`, `writing.json` | alle ukrainischen Texte |
 | 2026-12-01 | `index.html` | `description`, `og:description`, `og:image:alt` (ukrainischer Teil) |

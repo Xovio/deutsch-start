@@ -1,5 +1,5 @@
 # Übungen
-**Stand:** 2026-11-30 · **Status:** live
+**Stand:** 2026-12-01 · **Status:** live
 
 ## Zweck
 Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind ohne Strafe, falsche Antworten kommen später in anderer Form noch einmal.
@@ -18,7 +18,7 @@ Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind o
 ## Wie es funktioniert
 - `src/exercises.ts` → `buildLessonQueue`: je 3 Einträge `intro` und dann `mc-de`, danach eine gemischte Runde über alle Einträge (zufällige Art außer `mc-de`), zum Schluss der Dialog.
 - `buildReviewQueue`: jeder fällige Eintrag einmal. Ab Box 3 immer produktiv (`speak` oder `build`), sonst zufällige Art.
-- Ablenker (`buildOptions`): andere Einträge aus dem Pool mit verschiedenem Deutsch **und** verschiedener Übersetzung. Pool: in Lektionen die Lektion selbst, in der Wiederholung nur bereits gelernte Wörter.
+- Ablenker (`buildOptions`): andere Einträge aus dem Pool mit verschiedenem Deutsch **und** verschiedener Übersetzung. Hat ein Eintrag einen Minimalpaar-Partner (`pair`), ist dieser immer eine der Optionen; `randomKind` wählt für solche Einträge häufiger `listen`. Pool: in Lektionen die Lektion selbst, in der Wiederholung nur bereits gelernte Wörter.
 - `src/screens/Session.tsx` steuert den Ablauf. Falsche Antwort → derselbe Eintrag wird in anderer Übungsart neu eingereiht, **vor** einem abschließenden Dialog. Bewertet wird nur der erste Versuch (`firstTry`: `grade` = right/almost/wrong + `productive`), das fließt in die [Wiederholung](../wiederholung/README.md). `build` und `speak` gelten als *produktiv* (`isProductive`). Sprechen wird nach der Selbstbewertung ohne Rot/Grün-Banner direkt weitergeschaltet.
 - Satzbau: `BuildExercise.tsx`, Satzzeichen am Ende bleiben fest, Vergleich wortgenau (Groß-/Kleinschreibung zählt).
 
@@ -40,3 +40,4 @@ Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind o
 ## Verlauf
 - 2026-11-30: intro/mc/listen (MVP), danach build + dialog. Bugfixes: veralteter Zustand bei schnellem Tippen, Wiederholungen hinter dem Dialog.
 - 2026-11-30: `speak` (Sprechen mit Selbstbewertung) und dreistufige Bewertung, umgesetzt nach [Recherche](../../research/2026-11-recherche-bericht.md) Empfehlung 1.
+- 2026-12-01: Minimalpaare (`Item.pair`) für das Modul „Buchstaben & Laute“ (Recherche-Empfehlung 12).

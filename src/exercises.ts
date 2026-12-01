@@ -40,6 +40,13 @@ function buildOptions(item: Item, pool: Item[], lang: Lang): Item[] {
   const seenDe = new Set([item.de]);
   const seenTr = new Set([item.tr[lang]]);
   const distractors: Item[] = [];
+  // Minimal pairs (Staat/Stadt): the partner is always one of the options – that's the point.
+  const partner = item.pair ? pool.find((p) => p.id === item.pair) : undefined;
+  if (partner) {
+    seenDe.add(partner.de);
+    seenTr.add(partner.tr[lang]);
+    distractors.push(partner);
+  }
   for (const cand of shuffle(pool)) {
     if (distractors.length === 3) break;
     if (seenDe.has(cand.de) || seenTr.has(cand.tr[lang])) continue;
@@ -65,6 +72,7 @@ export function quiz(item: Item, pool: Item[], lang: Lang, kind: QuizKind): Exer
 export function randomKind(item: Item, canListen: boolean, exclude?: QuizKind): QuizKind {
   const kinds: QuizKind[] = ['mc-de', 'mc-tr', 'speak'];
   if (canListen) kinds.push('listen');
+  if (canListen && item.pair) kinds.push('listen', 'listen'); // minimal pairs are a listening drill
   if (canBuild(item)) kinds.push('build', 'build'); // weighted: production practice is valuable
   const allowed = kinds.filter((k) => k !== exclude);
   return allowed[Math.floor(Math.random() * allowed.length)];

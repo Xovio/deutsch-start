@@ -20,7 +20,7 @@ interface Props {
  */
 export function CanDoList({ state, lang, update, go }: Props) {
   const reached = canDos.filter((c) => state.completedLessons.includes(c.lesson.id));
-  const upcoming = canDos.filter((c) => !state.completedLessons.includes(c.lesson.id)).slice(0, 3);
+  const upcoming = canDos.filter((c) => !c.module.optional && !state.completedLessons.includes(c.lesson.id)).slice(0, 3);
 
   const toggleUsed = (id: string) => {
     const used = state.usedInLife.includes(id) ? state.usedInLife.filter((x) => x !== id) : [...state.usedInLife, id];

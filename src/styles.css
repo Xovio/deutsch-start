@@ -439,3 +439,7 @@ button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
 .email-line { margin: 0 0 10px; white-space: pre-line; }
 .email-line.placeholder { color: var(--muted); }
 .writing-option { white-space: pre-line; text-align: left; }
+
+/* Optionales Einstiegsmodul */
+.optional-tag { display: inline-block; padding: 1px 8px; margin-right: 4px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); font-size: 0.8rem; color: var(--text); }
+.link-hint { display: block; width: 100%; min-height: 44px; margin: -4px 0 12px; padding: 8px 4px; border: none; background: none; color: var(--primary); font: inherit; font-size: 0.95rem; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }

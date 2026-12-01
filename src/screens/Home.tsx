@@ -19,6 +19,7 @@ interface Props {
 /** The first lesson (in course order) that hasn't been completed yet. */
 function nextLesson(state: AppState) {
   for (const module of modules) {
+    if (module.optional) continue; // optional modules (alphabet) are offered, never pushed
     const lesson = module.lessons.find((l) => !state.completedLessons.includes(l.id));
     if (lesson) return { module, lesson };
   }
@@ -70,6 +71,11 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
           <section className="card">
             <p>🎉 {t(lang, 'allDone')}</p>
           </section>
+        )}
+        {fresh && modules[0]?.optional && (
+          <button className="link-hint" onClick={() => go(`/module/${modules[0].id}`)}>
+            <span aria-hidden>{modules[0].icon}</span> {t(lang, 'alphabetHint')} ›
+          </button>
         )}
 
         {(state.daysWithGerman > 0 || state.completedLessons.length > 0) && (
@@ -173,7 +179,8 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
 
         <h2 className="section-title">{t(lang, 'modules')}</h2>
         <div className="module-list">
-          {modules.map((m, i) => {
+          {modules.map((m) => {
+            const num = modules.filter((x) => !x.optional).indexOf(m) + 1;
             const items = m.lessons.flatMap((l) => l.items);
             const learned = items.filter((it) => (state.cards[it.id]?.box ?? 0) >= LEARNED_BOX).length;
             const lessonsDone = m.lessons.filter((l) => state.completedLessons.includes(l.id)).length;
@@ -185,7 +192,7 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
                 </span>
                 <span className="module-text">
                   <small className="muted">
-                    {i + 1}. {m.titleTr[lang]}
+                    {m.optional ? <span className="optional-tag">{t(lang, 'optionalModule')}</span> : `${num}.`} {m.titleTr[lang]}
                   </small>
                   <strong lang="de">{m.title}</strong>
                   <small className="muted">

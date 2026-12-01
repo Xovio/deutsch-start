@@ -1,4 +1,5 @@
 import type { ArticleContent, HelpContent, Item, KnowledgeContent, LetterContent, Lesson, Module, WritingTask } from './types';
+import m0 from './m0.json';
 import m1 from './m1.json';
 import m2 from './m2.json';
 import m3 from './m3.json';
@@ -15,7 +16,7 @@ import articlesJson from './articles.json';
 import lettersJson from './letters.json';
 import writingJson from './writing.json';
 
-export const modules: Module[] = [m1, m2, m3, m4, m5, m6, m7, m8, m9, m10] as Module[];
+export const modules: Module[] = [m0, m1, m2, m3, m4, m5, m6, m7, m8, m9, m10] as Module[];
 export const help: HelpContent = helpJson;
 export const knowledge: KnowledgeContent = knowledgeJson;
 export const articleContent = articlesJson as ArticleContent;

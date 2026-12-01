@@ -1,0 +1,492 @@
+{
+  "id": "m0",
+  "icon": "🔤",
+  "optional": true,
+  "title": "Buchstaben & Laute",
+  "titleTr": {
+    "uk": "Латиниця і німецькі звуки",
+    "en": "Letters & sounds"
+  },
+  "info": {
+    "title": {
+      "uk": "Як читати німецькою",
+      "en": "How to read German"
+    },
+    "paragraphs": [
+      {
+        "uk": "Німецьку пишуть латиницею. Деякі літери схожі на кириличні, але звучать інакше: P — це «п» (не «р»), H — «х» (не «н»), B — «б» (не «в»), C — «к» або «ц» (не «с»), x — «кс» (не «х»), y — як «ю/і» (не «у»).",
+        "en": "German is written in the Latin alphabet. Some letters look like Cyrillic ones but sound different: P is “p” (not “r”), H is “h” (not “n”), B is “b” (not “v”), C is “k” or “ts” (not “s”), x is “ks” (not “kh”), y is like “ü” (not “u”)."
+      },
+      {
+        "uk": "Типові поєднання: sch = ш, ch = х (після a, o, u) або м’який звук (після e, i), ei = ай, ie = довге і, eu/äu = ой, z = ц, ß = сс, w = в, v = зазвичай ф, j = й.",
+        "en": "Typical combinations: sch = sh, ch = a throaty “kh” (after a, o, u) or a soft sound (after e, i), ei = “eye”, ie = long “ee”, eu/äu = “oy”, z = “ts”, ß = “ss”, w = “v”, v = usually “f”, j = “y”."
+      },
+      {
+        "uk": "Довжина голосного змінює значення: Staat (держава) — Stadt (місто). Подвійна приголосна після голосного зазвичай означає короткий звук (Bett), а h або ie — довгий (Uhr, Liebe).",
+        "en": "Vowel length changes meaning: Staat (state) — Stadt (city). A double consonant after a vowel usually means a short sound (Bett); h or ie means a long one (Uhr, Liebe)."
+      },
+      {
+        "uk": "Цей модуль необов’язковий. Якщо ви вже впевнено читаєте латиницею, можна одразу почати з «Перших кроків».",
+        "en": "This module is optional. If you already read the Latin alphabet confidently, you can start right away with “First steps”."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m0l1",
+      "title": "Gleich aussehen, anders klingen",
+      "titleTr": {
+        "uk": "Схожі на вигляд, інші на звук",
+        "en": "Look alike, sound different"
+      },
+      "canDo": {
+        "id": "cando-m0l1",
+        "de": "Ich kann lateinische Buchstaben lesen, die wie kyrillische aussehen.",
+        "tr": {
+          "uk": "Я можу читати латинські літери, схожі на кириличні.",
+          "en": "I can read Latin letters that look like Cyrillic ones."
+        }
+      },
+      "mission": {
+        "id": "mission-m0l1",
+        "de": "die Post",
+        "tr": {
+          "uk": "Знайдіть на вулиці три вивіски з літерами P, H або B і прочитайте їх уголос.",
+          "en": "Find three street signs with the letters P, H or B and read them out loud."
+        }
+      },
+      "items": [
+        {
+          "id": "m0l1-post",
+          "de": "die Post",
+          "tr": {
+            "uk": "пошта",
+            "en": "the post office"
+          },
+          "note": {
+            "uk": "P = «п», а не «р».",
+            "en": "P sounds like “p”, not like Cyrillic “р”."
+          }
+        },
+        {
+          "id": "m0l1-haus",
+          "de": "das Haus",
+          "tr": {
+            "uk": "будинок",
+            "en": "the house"
+          },
+          "note": {
+            "uk": "H = легкий видих «х», а не «н».",
+            "en": "H is a light breathed “h”, not Cyrillic “н”."
+          }
+        },
+        {
+          "id": "m0l1-bus",
+          "de": "der Bus",
+          "tr": {
+            "uk": "автобус",
+            "en": "the bus"
+          },
+          "note": {
+            "uk": "B = «б», а не «в». u = «у».",
+            "en": "B is “b”, not Cyrillic “в”. u sounds like “oo”."
+          }
+        },
+        {
+          "id": "m0l1-bank",
+          "de": "die Bank",
+          "tr": {
+            "uk": "банк; лавка",
+            "en": "the bank; the bench"
+          },
+          "note": {
+            "uk": "n = «н», хоч і схоже на «п».",
+            "en": "n is “n”, even though it looks like Cyrillic “п”."
+          }
+        },
+        {
+          "id": "m0l1-hand",
+          "de": "die Hand",
+          "tr": {
+            "uk": "рука (кисть)",
+            "en": "the hand"
+          }
+        },
+        {
+          "id": "m0l1-park",
+          "de": "der Park",
+          "tr": {
+            "uk": "парк",
+            "en": "the park"
+          },
+          "note": {
+            "uk": "P = «п», r = «р».",
+            "en": "P is “p”, r is “r”."
+          }
+        },
+        {
+          "id": "m0l1-cafe",
+          "de": "das Café",
+          "tr": {
+            "uk": "кафе",
+            "en": "the café"
+          },
+          "note": {
+            "uk": "C перед a, o, u = «к».",
+            "en": "C before a, o, u sounds like “k”."
+          }
+        },
+        {
+          "id": "m0l1-uhr",
+          "de": "die Uhr",
+          "tr": {
+            "uk": "годинник",
+            "en": "the clock, watch"
+          },
+          "note": {
+            "uk": "h після голосного не вимовляють — воно робить звук довгим: «у-ур».",
+            "en": "h after a vowel is silent — it makes the vowel long: “oo-r”."
+          }
+        },
+        {
+          "id": "m0l1-taxi",
+          "de": "das Taxi",
+          "tr": {
+            "uk": "таксі",
+            "en": "the taxi"
+          },
+          "note": {
+            "uk": "x = «кс», а не «х».",
+            "en": "x is “ks”, not Cyrillic “х”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m0l2",
+      "title": "Typisch deutsche Laute",
+      "titleTr": {
+        "uk": "Типові німецькі звуки",
+        "en": "Typical German sounds"
+      },
+      "canDo": {
+        "id": "cando-m0l2",
+        "de": "Ich kann typische deutsche Laute wie sch, ch, ei und ü aussprechen.",
+        "tr": {
+          "uk": "Я можу вимовляти типові німецькі звуки: sch, ch, ei, ü.",
+          "en": "I can pronounce typical German sounds like sch, ch, ei and ü."
+        }
+      },
+      "mission": {
+        "id": "mission-m0l2",
+        "de": "die Straße",
+        "tr": {
+          "uk": "Прочитайте вголос назву своєї вулиці. Чи є в ній ß, sch, ei або ü?",
+          "en": "Read the name of your street out loud. Does it have ß, sch, ei or ü?"
+        }
+      },
+      "items": [
+        {
+          "id": "m0l2-fisch",
+          "de": "der Fisch",
+          "tr": {
+            "uk": "риба",
+            "en": "the fish"
+          },
+          "note": {
+            "uk": "sch = «ш».",
+            "en": "sch sounds like “sh”."
+          }
+        },
+        {
+          "id": "m0l2-buch",
+          "de": "das Buch",
+          "tr": {
+            "uk": "книга",
+            "en": "the book"
+          },
+          "note": {
+            "uk": "ch після a, o, u — тверде «х», як у слові «хата».",
+            "en": "ch after a, o, u is a throaty sound, like Scottish “loch”."
+          }
+        },
+        {
+          "id": "m0l2-ich",
+          "de": "ich",
+          "tr": {
+            "uk": "я",
+            "en": "I"
+          },
+          "note": {
+            "uk": "ch після e, i — м’який звук, ніби «хь». Спробуйте сказати «хі» пошепки.",
+            "en": "ch after e, i is a soft sound, like a whispered “hy” in “huge”."
+          }
+        },
+        {
+          "id": "m0l2-ei",
+          "de": "das Ei",
+          "tr": {
+            "uk": "яйце",
+            "en": "the egg"
+          },
+          "note": {
+            "uk": "ei = «ай». Множина: die Eier.",
+            "en": "ei sounds like “eye”. Plural: die Eier."
+          }
+        },
+        {
+          "id": "m0l2-liebe",
+          "de": "die Liebe",
+          "tr": {
+            "uk": "любов",
+            "en": "love"
+          },
+          "note": {
+            "uk": "ie = довге «і».",
+            "en": "ie is a long “ee”."
+          }
+        },
+        {
+          "id": "m0l2-heute",
+          "de": "heute",
+          "tr": {
+            "uk": "сьогодні",
+            "en": "today"
+          },
+          "note": {
+            "uk": "eu = «ой».",
+            "en": "eu sounds like “oy”."
+          }
+        },
+        {
+          "id": "m0l2-zeit",
+          "de": "die Zeit",
+          "tr": {
+            "uk": "час",
+            "en": "the time"
+          },
+          "note": {
+            "uk": "z = «ц», ei = «ай»: «цайт».",
+            "en": "z is “ts”, ei is “eye”: “tsite”."
+          }
+        },
+        {
+          "id": "m0l2-strasse",
+          "de": "die Straße",
+          "tr": {
+            "uk": "вулиця",
+            "en": "the street"
+          },
+          "note": {
+            "uk": "ß = «сс». st на початку слова звучить як «шт».",
+            "en": "ß is “ss”. st at the start of a word sounds like “sht”."
+          }
+        },
+        {
+          "id": "m0l2-schoen",
+          "de": "schön",
+          "tr": {
+            "uk": "гарний",
+            "en": "beautiful, nice"
+          },
+          "note": {
+            "uk": "ö: губи як для «о», а кажете «е».",
+            "en": "ö: round your lips for “o” and say “e”."
+          }
+        },
+        {
+          "id": "m0l2-muede",
+          "de": "müde",
+          "tr": {
+            "uk": "втомлений",
+            "en": "tired"
+          },
+          "note": {
+            "uk": "ü: губи як для «у», а кажете «і».",
+            "en": "ü: round your lips for “oo” and say “ee”."
+          }
+        },
+        {
+          "id": "m0l2-woche",
+          "de": "die Woche",
+          "tr": {
+            "uk": "тиждень",
+            "en": "the week"
+          },
+          "note": {
+            "uk": "w = «в».",
+            "en": "w sounds like “v”."
+          }
+        },
+        {
+          "id": "m0l2-vater",
+          "de": "der Vater",
+          "tr": {
+            "uk": "батько",
+            "en": "the father"
+          },
+          "note": {
+            "uk": "v у більшості слів = «ф».",
+            "en": "v sounds like “f” in most words."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m0l3",
+      "title": "Lang oder kurz?",
+      "titleTr": {
+        "uk": "Довгий чи короткий?",
+        "en": "Long or short?"
+      },
+      "canDo": {
+        "id": "cando-m0l3",
+        "de": "Ich kann lange und kurze Vokale hören und unterscheiden.",
+        "tr": {
+          "uk": "Я можу почути і розрізнити довгі й короткі голосні.",
+          "en": "I can hear and tell apart long and short vowels."
+        }
+      },
+      "mission": {
+        "id": "mission-m0l3",
+        "de": "das Bett",
+        "tr": {
+          "uk": "Послухайте пари повільно (🐢) і повторіть уголос: Staat — Stadt, Beet — Bett, fühlen — füllen.",
+          "en": "Listen to the pairs slowly (🐢) and repeat them out loud: Staat — Stadt, Beet — Bett, fühlen — füllen."
+        }
+      },
+      "items": [
+        {
+          "id": "m0l3-staat",
+          "de": "der Staat",
+          "tr": {
+            "uk": "держава",
+            "en": "the state"
+          },
+          "note": {
+            "uk": "Довге «а-а». Пара: die Stadt (коротке).",
+            "en": "Long “aa”. Pair: die Stadt (short)."
+          },
+          "pair": "m0l3-stadt"
+        },
+        {
+          "id": "m0l3-stadt",
+          "de": "die Stadt",
+          "tr": {
+            "uk": "місто",
+            "en": "the city, town"
+          },
+          "note": {
+            "uk": "Коротке «а». Пара: der Staat (довге).",
+            "en": "Short “a”. Pair: der Staat (long)."
+          },
+          "pair": "m0l3-staat"
+        },
+        {
+          "id": "m0l3-beet",
+          "de": "das Beet",
+          "tr": {
+            "uk": "грядка",
+            "en": "the flower bed"
+          },
+          "note": {
+            "uk": "Довге «е-е». Пара: das Bett.",
+            "en": "Long “ee”. Pair: das Bett."
+          },
+          "pair": "m0l3-bett"
+        },
+        {
+          "id": "m0l3-bett",
+          "de": "das Bett",
+          "tr": {
+            "uk": "ліжко",
+            "en": "the bed"
+          },
+          "note": {
+            "uk": "Коротке «е» — після нього подвійне tt.",
+            "en": "Short “e” — followed by double tt."
+          },
+          "pair": "m0l3-beet"
+        },
+        {
+          "id": "m0l3-ofen",
+          "de": "der Ofen",
+          "tr": {
+            "uk": "піч, духовка",
+            "en": "the oven"
+          },
+          "note": {
+            "uk": "Довге «о».",
+            "en": "Long “o”."
+          },
+          "pair": "m0l3-offen"
+        },
+        {
+          "id": "m0l3-offen",
+          "de": "offen",
+          "tr": {
+            "uk": "відкритий",
+            "en": "open"
+          },
+          "note": {
+            "uk": "Коротке «о» — подвійне ff.",
+            "en": "Short “o” — double ff."
+          },
+          "pair": "m0l3-ofen"
+        },
+        {
+          "id": "m0l3-bieten",
+          "de": "bieten",
+          "tr": {
+            "uk": "пропонувати",
+            "en": "to offer"
+          },
+          "note": {
+            "uk": "ie = довге «і».",
+            "en": "ie is a long “ee”."
+          },
+          "pair": "m0l3-bitten"
+        },
+        {
+          "id": "m0l3-bitten",
+          "de": "bitten",
+          "tr": {
+            "uk": "просити",
+            "en": "to ask (for)"
+          },
+          "note": {
+            "uk": "Коротке «і» — подвійне tt.",
+            "en": "Short “i” — double tt."
+          },
+          "pair": "m0l3-bieten"
+        },
+        {
+          "id": "m0l3-fuehlen",
+          "de": "fühlen",
+          "tr": {
+            "uk": "відчувати",
+            "en": "to feel"
+          },
+          "note": {
+            "uk": "üh = довге «ü».",
+            "en": "üh is a long “ü”."
+          },
+          "pair": "m0l3-fuellen"
+        },
+        {
+          "id": "m0l3-fuellen",
+          "de": "füllen",
+          "tr": {
+            "uk": "наповнювати",
+            "en": "to fill"
+          },
+          "note": {
+            "uk": "Коротке «ü» — подвійне ll.",
+            "en": "Short “ü” — double ll."
+          },
+          "pair": "m0l3-fuehlen"
+        }
+      ]
+    }
+  ]
+}

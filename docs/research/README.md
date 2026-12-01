@@ -28,7 +28,7 @@ Grundlagen, auf die sich Design- und Inhaltsentscheidungen stützen. Neue Featur
 | 9 | Wenn-dann-Plan, Erinnerung ohne Server | ✅ 2026-12-01 (siehe Wenn-dann-Plan): standardmäßig aus, .ics für den eigenen Kalender. Offen: Test auf echten Handys |
 | 10 | Neue Szenarien nach Bedarf | ✅ 2026-12-01: Kita & Schule, Kinderarzt, Jobcenter & Ausländerbehörde, Arbeit & Anerkennung, Nachbarn & Small Talk (+ Sofort-Hilfe „Kind krank“). Offen: Satzbausteine mit Slot-Variation als Übungsart |
 | 11 | „Brief verstehen“ und DTZ-nahe Formate | ✅ 2026-12-01 (siehe Brief verstehen & E-Mail schreiben): 3 Musterbriefe, 3 E-Mail-Aufgaben. Dialog „gemeinsam planen“ in m10l2 |
-| 12 | Mittelfristig | offen |
+| 12 | Optionaler Einstieg „Lateinische Schrift & deutsche Laute“ | ✅ 2026-12-01 (siehe Kurs, Übungen): Modul m0, verwechselbare Buchstaben, sch/ch/ei/ie/ü/ß, Minimalpaare zur Vokallänge im Hören-Übungstyp |
 | 13 | Mini-Missionen und Offline-Teilen | ✅ 2026-12-01 (siehe Fortschritt): Mission pro Lektion, Liste teilen, Spickzettel mit Dialog-Skript fürs Rollenspiel mit echter Person |
 | 14 | Verbreitung über Messenger und Kurse | 🟡 2026-12-01 technisch umgesetzt: Link-Vorschau, Messenger-Hinweis, „Offline bereit“, App teilen (siehe PWA & Deployment). Offen: Test auf echten Handys, Angebot in Kursen, A1/A2-Kennzeichnung |
 | 15–20 | Später | offen |

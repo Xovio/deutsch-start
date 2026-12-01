@@ -11,6 +11,8 @@ export interface Item {
   tr: Tr;
   /** Optional short hint shown after answering (grammar, usage, culture). */
   note?: Tr;
+  /** Minimal-pair partner (id in the same lesson), always offered as an option, e.g. Staat ↔ Stadt. */
+  pair?: string;
 }
 
 /**
@@ -67,6 +69,8 @@ export interface Lesson {
 export interface Module {
   id: string;
   icon: string;
+  /** Optional module (e.g. alphabet & sounds): not suggested as "next lesson", marked in the list. */
+  optional?: boolean;
   title: string; // German title
   titleTr: Tr;
   /** "Gut zu wissen": background info in the learner's language. */
