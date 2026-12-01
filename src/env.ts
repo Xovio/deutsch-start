@@ -55,18 +55,33 @@ export function useOfflineReady(): boolean {
   return ready;
 }
 
-/** Shares the app link via the system share sheet, or copies it as a fallback. */
-export async function shareApp(title: string, text: string): Promise<'shared' | 'copied' | 'failed'> {
+export type ShareResult = 'shared' | 'copied' | 'failed';
+
+/**
+ * Opens the system share sheet (Telegram, WhatsApp, mail …). Nothing goes through a server of ours.
+ * Without share support the content is copied; `fallback` is what gets copied (defaults to the text).
+ */
+async function share(data: ShareData, fallback: string): Promise<ShareResult> {
   if (navigator.share) {
     try {
-      await navigator.share({ title, text, url: APP_URL });
+      await navigator.share(data);
       return 'shared';
     } catch (e) {
       // User closed the share sheet: nothing to report.
       if (e instanceof DOMException && e.name === 'AbortError') return 'shared';
     }
   }
-  return (await copyText(APP_URL)) ? 'copied' : 'failed';
+  return (await copyText(fallback)) ? 'copied' : 'failed';
+}
+
+/** Shares the app link, or copies it as a fallback. */
+export function shareApp(title: string, text: string): Promise<ShareResult> {
+  return share({ title, text, url: APP_URL }, APP_URL);
+}
+
+/** Shares a plain text (can-do list, cheat sheet), or copies it as a fallback. */
+export function shareText(title: string, text: string): Promise<ShareResult> {
+  return share({ title, text }, text);
 }
 
 /** Copies text; falls back to a hidden textarea where the Clipboard API is blocked (common in in-app browsers). */

@@ -25,6 +25,7 @@ Grundlagen, auf die sich Design- und Inhaltsentscheidungen stützen. Neue Featur
 | 6 | Kontrastive Hinweise | ✅ 3 Hinweise + Artikelfarben (Nebensatz folgt mit passenden Inhalten) |
 | 7 | Trauma-sensibler Inhalts-Check | ✅ 2026-11-30 |
 | 8 | Can-do-Meilensteine, Tage mit Deutsch | ✅ 2026-12-01 (siehe Fortschritt). „Im echten Leben benutzt“ umgesetzt, Wirkung mit Testnutzerin prüfen |
-| 9–13 | Mittelfristig | offen |
+| 9–12 | Mittelfristig | offen |
+| 13 | Mini-Missionen und Offline-Teilen | ✅ 2026-12-01 (siehe Fortschritt): Mission pro Lektion, Liste teilen, Spickzettel mit Dialog-Skript fürs Rollenspiel mit echter Person |
 | 14 | Verbreitung über Messenger und Kurse | 🟡 2026-12-01 technisch umgesetzt: Link-Vorschau, Messenger-Hinweis, „Offline bereit“, App teilen (siehe PWA & Deployment). Offen: Test auf echten Handys, Angebot in Kursen, A1/A2-Kennzeichnung |
 | 15–20 | Später | offen |

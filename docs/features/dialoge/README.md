@@ -1,5 +1,5 @@
 # Dialoge (Rollenspiele)
-**Stand:** 2026-11-30 · **Status:** live
+**Stand:** 2026-12-01 · **Status:** live
 
 ## Zweck
 Gelernte Sätze in einer echten Gesprächssituation anwenden (Bürgeramt, Arzt anrufen, Kasse …). Die Lernende spielt eine Rolle und wählt passende Antworten.
@@ -10,6 +10,7 @@ Gelernte Sätze in einer echten Gesprächssituation anwenden (Bürgeramt, Arzt a
 - `who: "b"` = Lernende: Sie sieht die Bedeutung in ihrer Sprache und wählt zwischen der richtigen deutschen Zeile und den `wrong`-Alternativen. Falsche Wahl wird rot markiert, sie darf erneut wählen.
 - Dialoge gehen nicht in die Bewertung/Wiederholung ein.
 - Der Hinweis bittet, die eigenen Zeilen laut auszusprechen (Sprechen üben ohne Spracherkennung).
+- **Mit einer echten Person spielen:** Die Mini-Mission der Dialog-Lektion schlägt das vor. Das Skript mit Rollen steht im Spickzettel des Moduls (Modulansicht → „Spickzettel teilen“).
 
 ## Vorhandene Dialoge
 m1l2 Sprachkurs-Vorstellung · m2l4 Arzttermin am Telefon · m3l2 Anmeldung im Bürgeramt · m4l2 Supermarktkasse · m5l2 Hausmeister wegen Heizung
@@ -28,3 +29,7 @@ m1l2 Sprachkurs-Vorstellung · m2l4 Arzttermin am Telefon · m3l2 Anmeldung im B
 - Verzweigte Dialoge (verschiedene Wege).
 - Dialoge auch einzeln wiederholbar machen (eigener Bereich „Rollenspiele“).
 - Echte Audioaufnahmen mit zwei Stimmen.
+
+## Verlauf
+- 2026-11-30: Fünf Dialoge.
+- 2026-12-01: Dialoge im Spickzettel als Skript mit Rollen, Mission „mit einer echten Person spielen“ (Recherche-Empfehlung 13).

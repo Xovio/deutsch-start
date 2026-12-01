@@ -392,3 +392,12 @@ button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
 .finish-cando-row { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
 .lesson-goal { display: block; margin-top: 4px; color: var(--muted); }
 .lesson-goal.reached { color: var(--ok); }
+
+/* Mini-Missionen und Teilen */
+.mission { display: flex; flex-direction: column; gap: 6px; margin: 4px 0; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); border: 1px dashed var(--border); text-align: left; }
+.mission.compact { padding: 10px 12px; font-size: 0.92rem; }
+.mission-label { font-weight: 600; color: var(--primary); font-size: 0.9rem; }
+.mission-de { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-weight: 600; }
+.share-block { display: flex; flex-direction: column; gap: 8px; }
+.share-block .btn { align-self: stretch; }
+.share-fallback { width: 100%; font: inherit; font-size: 0.85rem; padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }

@@ -30,6 +30,7 @@
       "title": "Im Supermarkt",
       "titleTr": { "uk": "У супермаркеті", "en": "At the supermarket" },
       "canDo": { "id": "cando-m4l1", "de": "Ich kann Lebensmittel benennen und fragen, wo ich etwas finde.", "tr": { "uk": "Я можу назвати продукти і запитати, де щось знайти.", "en": "I can name groceries and ask where to find something." } },
+      "mission": { "id": "mission-m4l1", "de": "Wo finde ich den Reis?", "tr": { "uk": "Напишіть список покупок німецькою, а в магазині спитайте про один товар: «Wo finde ich …?»", "en": "Write your shopping list in German and ask about one item in the shop: “Wo finde ich …?”" } },
       "items": [
         { "id": "m4l1-brot", "de": "das Brot", "tr": { "uk": "хліб", "en": "the bread" } },
         { "id": "m4l1-milch", "de": "die Milch", "tr": { "uk": "молоко", "en": "the milk" } },
@@ -54,6 +55,7 @@
       "title": "Preise & Bezahlen",
       "titleTr": { "uk": "Ціни й оплата", "en": "Prices & paying" },
       "canDo": { "id": "cando-m4l2", "de": "Ich kann an der Kasse fragen, was etwas kostet, und bezahlen.", "tr": { "uk": "Я можу на касі запитати, скільки щось коштує, і заплатити.", "en": "At the checkout, I can ask what something costs and pay." } },
+      "mission": { "id": "mission-m4l2", "de": "Kann ich mit Karte bezahlen?", "tr": { "uk": "Зіграйте діалог на касі з кимось. На справжній касі скажіть: «Kann ich mit Karte bezahlen?»", "en": "Play the checkout dialogue with someone. At a real checkout, say: “Kann ich mit Karte bezahlen?”" } },
       "items": [
         { "id": "m4l2-kostet", "de": "Was kostet das?", "tr": { "uk": "Скільки це коштує?", "en": "How much does this cost?" } },
         {
@@ -112,6 +114,7 @@
       "title": "Pfand & Öffnungszeiten",
       "titleTr": { "uk": "Застава і години роботи", "en": "Deposit & opening hours" },
       "canDo": { "id": "cando-m4l3", "de": "Ich kann Pfandflaschen zurückgeben und nach Öffnungszeiten fragen.", "tr": { "uk": "Я можу здати пляшки із заставою (Pfand) і запитати про години роботи.", "en": "I can return deposit bottles and ask about opening hours." } },
+      "mission": { "id": "mission-m4l3", "de": "die Öffnungszeiten", "tr": { "uk": "Здайте пляшки в Pfandautomat і подивіться години роботи (Öffnungszeiten) на дверях магазину.", "en": "Return bottles at a Pfandautomat and read the opening hours (Öffnungszeiten) on the shop door." } },
       "items": [
         { "id": "m4l3-pfand", "de": "das Pfand", "tr": { "uk": "застава (за пляшки)", "en": "the deposit (on bottles)" } },
         { "id": "m4l3-flasche", "de": "die Flasche", "tr": { "uk": "пляшка", "en": "the bottle" } },

@@ -3,6 +3,8 @@ import type { Lang, Module } from '../content/types';
 import { t } from '../i18n';
 import type { AppState } from '../storage';
 import { Header } from '../components';
+import { ShareButton } from '../components/ShareButton';
+import { cheatSheetText } from '../share';
 
 interface Props {
   module: Module;
@@ -60,6 +62,13 @@ export function ModuleView({ module, state, lang, go }: Props) {
             );
           })}
         </div>
+
+        <section className="card">
+          <p className="muted">{t(lang, 'cheatSheetHint')}</p>
+          <ShareButton lang={lang} title={`${module.title} – ${module.titleTr[lang]}`} getText={() => cheatSheetText(module, lang)}>
+            {t(lang, 'cheatSheet')}
+          </ShareButton>
+        </section>
       </main>
     </div>
   );

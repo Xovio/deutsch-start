@@ -34,6 +34,7 @@
       "title": "Ämter & Termine",
       "titleTr": { "uk": "Установи і запис на прийом", "en": "Offices & appointments" },
       "canDo": { "id": "cando-m3l1", "de": "Ich kann nach einem Termin fragen und mich im Amt zurechtfinden.", "tr": { "uk": "Я можу запитати, як записатися на прийом, і зорієнтуватися в установі.", "en": "I can ask how to get an appointment and find my way around a public office." } },
+      "mission": { "id": "mission-m3l1", "de": "Wer ist dafür zuständig?", "tr": { "uk": "В установі спитайте на рецепції німецькою, куди вам іти.", "en": "At an office, ask at the reception in German where you need to go." } },
       "items": [
         { "id": "m3l1-amt", "de": "das Amt", "tr": { "uk": "установа, відомство", "en": "the (government) office" } },
         {
@@ -58,6 +59,7 @@
       "title": "Dokumente",
       "titleTr": { "uk": "Документи", "en": "Documents" },
       "canDo": { "id": "cando-m3l2", "de": "Ich kann mich im Bürgeramt anmelden und die richtigen Dokumente zeigen.", "tr": { "uk": "Я можу зареєструватися в Bürgeramt і показати потрібні документи.", "en": "I can register at the citizens’ office and show the right documents." } },
+      "mission": { "id": "mission-m3l2", "de": "Ich habe alle Dokumente dabei.", "tr": { "uk": "Зіграйте діалог у Bürgeramt із кимось. Перед наступним візитом складіть документи і назвіть кожен німецькою.", "en": "Play the Bürgeramt dialogue with someone. Before your next appointment, gather your documents and name each one in German." } },
       "items": [
         { "id": "m3l2-reisepass", "de": "der Reisepass", "tr": { "uk": "закордонний паспорт", "en": "the passport" } },
         { "id": "m3l2-ausweis", "de": "der Ausweis", "tr": { "uk": "посвідчення особи", "en": "the ID card" } },
@@ -110,6 +112,7 @@
       "title": "Formulare ausfüllen",
       "titleTr": { "uk": "Заповнення бланків", "en": "Filling in forms" },
       "canDo": { "id": "cando-m3l3", "de": "Ich kann ein einfaches Formular mit meinen Daten ausfüllen.", "tr": { "uk": "Я можу заповнити простий формуляр своїми даними.", "en": "I can fill in a simple form with my details." } },
+      "mission": { "id": "mission-m3l3", "de": "der Vorname", "tr": { "uk": "Візьміть будь-який формуляр (наприклад, у банку чи на пошті) і знайдіть поля Vorname, Nachname і Geburtsdatum.", "en": "Take any form (e.g. at the bank or post office) and find the fields Vorname, Nachname and Geburtsdatum." } },
       "items": [
         { "id": "m3l3-formular", "de": "das Formular", "tr": { "uk": "бланк, анкета", "en": "the form" } },
         { "id": "m3l3-vorname", "de": "der Vorname", "tr": { "uk": "ім’я", "en": "the first name" } },
@@ -129,6 +132,7 @@
       "title": "Briefe vom Amt",
       "titleTr": { "uk": "Листи від установ", "en": "Letters from authorities" },
       "canDo": { "id": "cando-m3l4", "de": "Ich kann sagen, dass ich einen Brief nicht verstehe, und nach der Frist fragen.", "tr": { "uk": "Я можу сказати, що не розумію листа, і запитати про крайній строк.", "en": "I can say that I don’t understand a letter and ask about the deadline." } },
+      "mission": { "id": "mission-m3l4", "de": "Was muss ich jetzt tun?", "tr": { "uk": "Візьміть лист від установи і знайдіть у ньому слова Frist, Bescheid або Antrag. Якщо щось незрозуміло — спитайте: «Was muss ich jetzt tun?»", "en": "Take a letter from an office and look for the words Frist, Bescheid or Antrag. If something is unclear, ask: “Was muss ich jetzt tun?”" } },
       "items": [
         { "id": "m3l4-brief", "de": "der Brief", "tr": { "uk": "лист", "en": "the letter" } },
         { "id": "m3l4-briefkasten", "de": "der Briefkasten", "tr": { "uk": "поштова скринька", "en": "the mailbox" } },

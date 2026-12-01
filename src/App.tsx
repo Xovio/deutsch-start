@@ -78,6 +78,7 @@ export function App() {
           pool={lessonPool}
           finishText={t(lang, 'finishedLesson')}
           canDo={lesson.canDo}
+          mission={lesson.mission}
           onQuit={() => go(`/module/${module.id}`)}
           onFinish={() => {
             const cards = { ...state.cards };

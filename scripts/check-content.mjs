@@ -37,6 +37,13 @@ for (const file of files) {
       if (!/^Ich kann /.test(l.canDo.de ?? '')) err(lw, 'canDo German text must start with "Ich kann "');
       checkTr(`${lw} canDo`, l.canDo.tr);
     }
+    if (!l.mission) err(lw, 'missing mission (real-life mini-mission)');
+    else {
+      checkId(`${lw} mission`, l.mission.id);
+      if (l.mission.id !== `mission-${l.id}`) err(lw, `mission id must be "mission-${l.id}"`);
+      if (!l.mission.de?.trim()) err(lw, 'mission needs a German phrase ("de")');
+      checkTr(`${lw} mission`, l.mission.tr);
+    }
     if (!Array.isArray(l.items) || l.items.length < 4) err(lw, 'needs at least 4 items');
     for (const it of l.items ?? []) {
       checkId(`${lw} item`, it.id);

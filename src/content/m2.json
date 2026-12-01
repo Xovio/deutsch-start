@@ -34,6 +34,7 @@
       "title": "Notfall",
       "titleTr": { "uk": "Екстрений випадок", "en": "Emergency" },
       "canDo": { "id": "cando-m2l1", "de": "Ich kann im Notfall um Hilfe bitten und meine Adresse sagen.", "tr": { "uk": "Я можу в екстреній ситуації попросити про допомогу і назвати свою адресу.", "en": "In an emergency, I can ask for help and give my address." } },
+      "mission": { "id": "mission-m2l1", "de": "Meine Adresse ist …", "tr": { "uk": "Збережіть 112 у телефоні та один раз вимовте вголос свою адресу німецькою — щоб вона була напоготові.", "en": "Save 112 in your phone and say your address out loud in German once — so it’s ready if you ever need it." } },
       "items": [
         { "id": "m2l1-hilfe", "de": "Hilfe!", "tr": { "uk": "Допоможіть!", "en": "Help!" } },
         { "id": "m2l1-krankenwagen", "de": "Rufen Sie einen Krankenwagen!", "tr": { "uk": "Викличте швидку!", "en": "Call an ambulance!" } },
@@ -51,6 +52,7 @@
       "title": "Der Körper",
       "titleTr": { "uk": "Тіло", "en": "The body" },
       "canDo": { "id": "cando-m2l2", "de": "Ich kann wichtige Körperteile mit Artikel benennen.", "tr": { "uk": "Я можу назвати основні частини тіла з артиклем.", "en": "I can name the main body parts with their article." } },
+      "mission": { "id": "mission-m2l2", "de": "der Kopf, der Bauch, das Bein", "tr": { "uk": "Вранці назвіть вголос три частини тіла з артиклем — наприклад, разом із дитиною.", "en": "In the morning, name three body parts out loud with their article — for example together with your child." } },
       "items": [
         {
           "id": "m2l2-kopf",
@@ -82,6 +84,7 @@
       "title": "Schmerzen & Symptome",
       "titleTr": { "uk": "Біль і симптоми", "en": "Pain & symptoms" },
       "canDo": { "id": "cando-m2l3", "de": "Ich kann sagen, wo es mir wehtut und seit wann.", "tr": { "uk": "Я можу сказати, де в мене болить і відколи.", "en": "I can say where it hurts and since when." } },
+      "mission": { "id": "mission-m2l3", "de": "Ich habe Husten.", "tr": { "uk": "Наступного разу в аптеці чи в лікаря спершу опишіть німецькою, що вас турбує.", "en": "Next time at the pharmacy or doctor’s, describe what’s wrong in German first." } },
       "items": [
         { "id": "m2l3-schmerzen", "de": "Ich habe Schmerzen.", "tr": { "uk": "У мене болить. / Мені боляче.", "en": "I am in pain." } },
         {
@@ -108,6 +111,7 @@
       "title": "Beim Arzt & in der Apotheke",
       "titleTr": { "uk": "У лікаря і в аптеці", "en": "At the doctor’s & pharmacy" },
       "canDo": { "id": "cando-m2l4", "de": "Ich kann am Telefon einen Arzttermin vereinbaren.", "tr": { "uk": "Я можу записатися до лікаря по телефону.", "en": "I can make a doctor’s appointment by phone." } },
+      "mission": { "id": "mission-m2l4", "de": "Ich möchte einen Termin machen.", "tr": { "uk": "Зіграйте телефонну розмову з реальною людиною: хтось читає роль практики (Praxis). Потім спробуйте самі записатися до лікаря телефоном.", "en": "Play the phone call with a real person: someone reads the doctor’s office part (Praxis). Then try making a real appointment by phone." } },
       "items": [
         { "id": "m2l4-termin", "de": "Ich möchte einen Termin machen.", "tr": { "uk": "Я хочу записатися на прийом.", "en": "I would like to make an appointment." } },
         { "id": "m2l4-heute", "de": "Haben Sie heute noch einen Termin frei?", "tr": { "uk": "У Вас є ще вільний час на сьогодні?", "en": "Do you have an appointment free today?" } },

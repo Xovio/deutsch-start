@@ -42,11 +42,23 @@ export interface CanDo {
   tr: Tr;
 }
 
+/**
+ * Mini-mission: a small, optional suggestion to use the lesson in real life.
+ * `de` is the German phrase to try (spoken aloud with the speaker button).
+ * Its "done" mark is the can-do's "used in real life" toggle – no separate score.
+ */
+export interface Mission {
+  id: string;
+  de: string;
+  tr: Tr;
+}
+
 export interface Lesson {
   id: string;
   title: string; // German title
   titleTr: Tr;
   canDo: CanDo;
+  mission: Mission;
   items: Item[];
   /** Optional role-play played at the end of the lesson. */
   dialog?: Dialog;

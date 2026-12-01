@@ -193,6 +193,32 @@ const strings = {
     uk: 'Спробували це в житті? Позначте — лише для себе. Це не обов’язково.',
     en: 'Tried it in real life? Mark it — just for you. Completely optional.',
   },
+
+  // --- Paket 3 (2026-12-01): Mini-Missionen & Teilen. uk: NOCH NICHT GEGENGELESEN ---
+  missionLabel: { uk: 'Міні-місія для життя', en: 'Mini mission for real life' },
+  missionHint: {
+    uk: 'Без поспіху і без оцінок — лише ідея, як спробувати це поза додатком.',
+    en: 'No rush, no score — just an idea for trying it outside the app.',
+  },
+  shareList: { uk: 'Поділитися списком', en: 'Share the list' },
+  shareListHint: {
+    uk: 'Покажіть, що ви вже вмієте, — наприклад, викладачу, тандем-партнеру чи родині.',
+    en: 'Show what you can already do — e.g. to your teacher, tandem partner or family.',
+  },
+  shareListHeader: {
+    uk: 'Das kann ich schon auf Deutsch / Що я вже вмію німецькою:',
+    en: 'Das kann ich schon auf Deutsch / What I can already do in German:',
+  },
+  cheatSheet: { uk: 'Поділитися шпаргалкою', en: 'Share cheat sheet' },
+  cheatSheetHint: {
+    uk: 'Усі фрази модуля з перекладом і діалоги за ролями — щоб надіслати собі, взяти на прийом або потренуватися з кимось.',
+    en: 'All phrases of this module with translations and the dialogues by role — to send to yourself, take to an appointment or practise with someone.',
+  },
+  textCopied: { uk: 'Скопійовано — можна вставити в месенджер.', en: 'Copied — you can paste it into a messenger.' },
+  shareFailedText: {
+    uk: 'Поділитися не вдалося. Виділіть текст нижче і скопіюйте його.',
+    en: 'Sharing didn’t work. Select and copy the text below.',
+  },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

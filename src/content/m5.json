@@ -34,6 +34,7 @@
       "title": "Die Wohnung",
       "titleTr": { "uk": "Квартира", "en": "The flat" },
       "canDo": { "id": "cando-m5l1", "de": "Ich kann meine Wohnung und die Zimmer beschreiben.", "tr": { "uk": "Я можу описати своє житло і кімнати.", "en": "I can describe my flat and its rooms." } },
+      "mission": { "id": "mission-m5l1", "de": "die Küche, das Bad, das Schlafzimmer", "tr": { "uk": "Пройдіться своїм житлом і назвіть кожну кімнату німецькою з артиклем.", "en": "Walk through your home and name every room in German with its article." } },
       "items": [
         { "id": "m5l1-wohnung", "de": "die Wohnung", "tr": { "uk": "квартира", "en": "the flat, apartment" } },
         { "id": "m5l1-zimmer", "de": "das Zimmer", "tr": { "uk": "кімната", "en": "the room" } },
@@ -52,6 +53,7 @@
       "title": "Miete & Vermieter",
       "titleTr": { "uk": "Оренда й орендодавець", "en": "Rent & landlord" },
       "canDo": { "id": "cando-m5l2", "de": "Ich kann dem Hausmeister melden, dass etwas kaputt ist.", "tr": { "uk": "Я можу повідомити домоуправителю (Hausmeister), що щось зламалося.", "en": "I can tell the caretaker that something is broken." } },
+      "mission": { "id": "mission-m5l2", "de": "Die Heizung ist kaputt.", "tr": { "uk": "Зіграйте діалог із Hausmeister із кимось. Знайдіть номер свого Hausmeister — наприклад, на дошці оголошень у під’їзді.", "en": "Play the caretaker dialogue with someone. Find your caretaker’s number — e.g. on the notice board in the stairwell." } },
       "items": [
         { "id": "m5l2-miete", "de": "die Miete", "tr": { "uk": "орендна плата", "en": "the rent" } },
         { "id": "m5l2-vermieter", "de": "der Vermieter", "tr": { "uk": "орендодавець", "en": "the landlord" } },
@@ -98,6 +100,7 @@
       "title": "Müll & Hausordnung",
       "titleTr": { "uk": "Сміття і правила будинку", "en": "Waste & house rules" },
       "canDo": { "id": "cando-m5l3", "de": "Ich kann den Müll richtig trennen und kenne die Ruhezeiten.", "tr": { "uk": "Я можу правильно сортувати сміття і знаю про години тиші.", "en": "I can sort my rubbish correctly and I know about quiet hours." } },
+      "mission": { "id": "mission-m5l3", "de": "der Biomüll", "tr": { "uk": "Подивіться на свої сміттєві баки і назвіть кожен німецькою: Restmüll, Biomüll, Altpapier…", "en": "Look at your bins and name each one in German: Restmüll, Biomüll, Altpapier…" } },
       "items": [
         { "id": "m5l3-muell", "de": "der Müll", "tr": { "uk": "сміття", "en": "the rubbish, trash" } },
         { "id": "m5l3-muelltonne", "de": "die Mülltonne", "tr": { "uk": "сміттєвий бак", "en": "the bin" } },

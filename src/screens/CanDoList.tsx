@@ -3,6 +3,9 @@ import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import type { AppState } from '../storage';
 import { De, Header, SpeakButton } from '../components';
+import { MissionBox } from '../components/MissionBox';
+import { ShareButton } from '../components/ShareButton';
+import { canDoShareText } from '../share';
 
 interface Props {
   state: AppState;
@@ -46,7 +49,7 @@ export function CanDoList({ state, lang, update, go }: Props) {
           <>
             <p className="muted small">{t(lang, 'usedInLifeHint')}</p>
             <ul className="cando-list">
-              {reached.map(({ canDo, module }) => {
+              {reached.map(({ canDo, lesson, module }) => {
                 const used = state.usedInLife.includes(canDo.id);
                 return (
                   <li key={canDo.id} className="cando-item">
@@ -58,6 +61,7 @@ export function CanDoList({ state, lang, update, go }: Props) {
                       <small className="muted">
                         {module.icon} {canDo.tr[lang]}
                       </small>
+                      {!used && <MissionBox mission={lesson.mission} lang={lang} slow={state.slowSpeech} compact />}
                       <button className={`chip${used ? ' on' : ''}`} aria-pressed={used} onClick={() => toggleUsed(canDo.id)}>
                         {used ? '🌟' : '☆'} {t(lang, 'usedInLife')}
                       </button>
@@ -67,6 +71,12 @@ export function CanDoList({ state, lang, update, go }: Props) {
                 );
               })}
             </ul>
+            <section className="card">
+              <p className="muted">{t(lang, 'shareListHint')}</p>
+              <ShareButton lang={lang} title={t(lang, 'canDoTitle')} getText={() => canDoShareText(state.completedLessons, lang)}>
+                {t(lang, 'shareList')}
+              </ShareButton>
+            </section>
           </>
         )}
 
