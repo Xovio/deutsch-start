@@ -6,6 +6,18 @@ const VERSION = 2;
 
 export type Theme = 'system' | 'light' | 'dark';
 
+/** Optional if-then plan ("When I …, I do 5 minutes of German"). Only stored locally. */
+export interface StudyPlan {
+  /** Id of an anchor from src/content/plan.json, or "custom". */
+  anchor: string;
+  /** Own wording when anchor === "custom". */
+  custom: string;
+  /** Weekdays 0 = Sunday … 6 = Saturday. */
+  days: number[];
+  /** "HH:MM" for a calendar reminder, or "" for none. */
+  time: string;
+}
+
 export interface AppState {
   version: number;
   lang: Lang | null;
@@ -23,10 +35,14 @@ export interface AppState {
   daysWithGerman: number;
   /** v2: Ids of can-do statements the learner has marked "used in real life". */
   usedInLife: string[];
+  /** Optional if-then plan; null = none (default, never pushed on the learner). */
+  plan: StudyPlan | null;
+  /** The learner closed the "When does German fit into your day?" suggestion. */
+  planPromptDismissed: boolean;
 }
 
 export function defaultState(): AppState {
-  return { version: VERSION, lang: null, slowSpeech: false, theme: 'system', cards: {}, completedLessons: [], readArticles: [], lastActiveDay: null, daysWithGerman: 0, usedInLife: [] };
+  return { version: VERSION, lang: null, slowSpeech: false, theme: 'system', cards: {}, completedLessons: [], readArticles: [], lastActiveDay: null, daysWithGerman: 0, usedInLife: [], plan: null, planPromptDismissed: false };
 }
 
 /** Validates and migrates an unknown value into AppState. Returns null if unusable. */
@@ -52,6 +68,20 @@ export function parseState(raw: unknown): AppState | null {
     lastActiveDay: typeof r.lastActiveDay === 'string' ? r.lastActiveDay : base.lastActiveDay,
     daysWithGerman,
     usedInLife: Array.isArray(r.usedInLife) ? r.usedInLife.filter((x) => typeof x === 'string') : base.usedInLife,
+    plan: parsePlan(r.plan),
+    planPromptDismissed: r.planPromptDismissed === true,
+  };
+}
+
+function parsePlan(raw: unknown): StudyPlan | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const p = raw as Partial<StudyPlan>;
+  if (typeof p.anchor !== 'string' || !p.anchor) return null;
+  return {
+    anchor: p.anchor,
+    custom: typeof p.custom === 'string' ? p.custom.slice(0, 120) : '',
+    days: Array.isArray(p.days) ? [...new Set(p.days.filter((d) => Number.isInteger(d) && d >= 0 && d <= 6))].sort() : [],
+    time: typeof p.time === 'string' && /^\d{2}:\d{2}$/.test(p.time) ? p.time : '',
   };
 }
 

@@ -17,7 +17,9 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
   readArticles: string[],
   lastActiveDay: string | null,     // JJJJ-MM-TT: Begrüßung nach einer Pause, Tageszähler
   daysWithGerman: number,           // v2: Tage mit Deutsch, wird nie zurückgesetzt
-  usedInLife: string[]              // v2: canDo-IDs „im echten Leben benutzt“
+  usedInLife: string[],             // v2: canDo-IDs „im echten Leben benutzt“
+  plan: { anchor, custom, days, time } | null,  // optional, Wenn-dann-Plan (siehe features/plan)
+  planPromptDismissed: boolean      // optional, Plan-Vorschlag auf Start weggeklickt
 }
 ```
 - `parseState` validiert jedes Feld einzeln und füllt fehlende mit Standardwerten. **Neue optionale Felder brauchen keine Versionserhöhung**, wenn ein sinnvoller Standardwert existiert.
@@ -29,7 +31,7 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
 - Außerhalb des Speicherformats: `sessionStorage["deutsch-start-inapp-dismissed"]` merkt sich nur für die Sitzung, dass der Messenger-Hinweis weggeklickt wurde.
 
 ## Einstellungen (Bildschirm)
-Erklärsprache · Design (System/Hell/Dunkel) · Sprechtempo · Fortschritt als Datei sichern/laden · App weiterempfehlen (`navigator.share`, sonst Link kopieren) · Alles zurücksetzen (mit Bestätigung) · „✓ Offline bereit“
+Erklärsprache · Design (System/Hell/Dunkel) · Sprechtempo · Mein Plan (→ `#/plan`) · Fortschritt als Datei sichern/laden · App weiterempfehlen (`navigator.share`, sonst Link kopieren) · Alles zurücksetzen (mit Bestätigung) · „✓ Offline bereit“
 
 ## Dateien
 `src/storage.ts`, `src/screens/Settings.tsx`, `src/App.tsx` (`update`)
@@ -41,5 +43,6 @@ Erklärsprache · Design (System/Hell/Dunkel) · Sprechtempo · Fortschritt als 
 
 ## Verlauf
 - 2026-11-30: Speicherformat v1, Sicherung als Datei.
+- 2026-12-01: Optionale Felder `plan`, `planPromptDismissed` (Recherche-Empfehlung 9).
 - 2026-12-01: Speicherformat v2 (`daysWithGerman`, `usedInLife`) mit Migration (Recherche-Empfehlung 8).
 - 2026-12-01: „App weiterempfehlen“, Offline-Status, Hinweis wenn nicht gespeichert werden kann (Recherche-Empfehlung 14).

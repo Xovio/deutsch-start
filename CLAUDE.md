@@ -37,6 +37,7 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 | Übungsarten, Lektionsablauf | [docs/features/uebungen](docs/features/uebungen/README.md) | `src/exercises.ts`, `src/screens/Session.tsx` |
 | Artikeltraining (der/die/das) | [docs/features/artikel](docs/features/artikel/README.md) | `src/content/articles.json`, `src/articles.ts`, `src/screens/Articles.tsx` |
 | „Ich kann …“, Mini-Missionen, Tage mit Deutsch, Teilen | [docs/features/fortschritt](docs/features/fortschritt/README.md) | `src/screens/CanDoList.tsx`, `canDo` in `src/content/m*.json`, `markActive` in `src/storage.ts`, `src/share.ts` |
+| Wenn-dann-Plan, Kalender-Erinnerung | [docs/features/plan](docs/features/plan/README.md) | `src/content/plan.json`, `src/plan.ts`, `src/screens/Plan.tsx` |
 | Rollenspiel-Dialoge | [docs/features/dialoge](docs/features/dialoge/README.md) | `src/screens/DialogExercise.tsx` |
 | Wiederholung / Spaced Repetition | [docs/features/wiederholung](docs/features/wiederholung/README.md) | `src/srs.ts` |
 | Sofort-Hilfe | [docs/features/sofort-hilfe](docs/features/sofort-hilfe/README.md) | `src/content/help.json`, `src/screens/Help.tsx` |

@@ -29,6 +29,8 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-01 | `src/content/m1–m5.json` | alle 19 `canDo.tr.uk` |
 | 2026-12-01 | `src/i18n.ts`, Block „Paket 3“ | `missionLabel`, `missionHint`, `shareList`, `shareListHint`, `shareListHeader`, `cheatSheet`, `cheatSheetHint`, `textCopied`, `shareFailedText` |
 | 2026-12-01 | `src/content/m1–m5.json` | alle 19 `mission.tr.uk` |
+| 2026-12-01 | `src/i18n.ts`, Block „Paket 4“ | alle `plan*`-Texte, `notNow` |
+| 2026-12-01 | `src/content/plan.json` | `action`, `reminderTitle`, alle `anchors` |
 | 2026-12-01 | `index.html` | `description`, `og:description`, `og:image:alt` (ukrainischer Teil) |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 

@@ -74,6 +74,14 @@ export function Settings({ state, lang, update, go }: Props) {
         </section>
 
         <section className="card">
+          <h2>📅 {t(lang, 'planTitle')}</h2>
+          <p className="muted">{t(lang, 'planIntro')}</p>
+          <button className="btn" onClick={() => go('/plan')}>
+            {t(lang, state.plan ? 'planTitle' : 'planPromptBtn')} ›
+          </button>
+        </section>
+
+        <section className="card">
           <h2>{t(lang, 'backup')}</h2>
           <p className="muted">{t(lang, 'backupHint')}</p>
           <div className="row">

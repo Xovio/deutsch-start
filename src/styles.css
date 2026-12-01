@@ -401,3 +401,20 @@ button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
 .share-block { display: flex; flex-direction: column; gap: 8px; }
 .share-block .btn { align-self: stretch; }
 .share-fallback { width: 100%; font: inherit; font-size: 0.85rem; padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+
+/* Wenn-dann-Plan */
+.plan-field { border: 1px solid var(--border); margin: 0 0 12px; }
+.plan-field legend { font-weight: 700; padding: 0 6px; }
+.plan-anchors { display: flex; flex-direction: column; gap: 8px; }
+.plan-anchor { min-height: 48px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.plan-anchor.on { border: 2px solid var(--primary); background: var(--primary-soft); font-weight: 600; }
+.plan-then { margin: 10px 0 0; font-weight: 600; color: var(--primary); }
+.plan-input { width: 100%; min-height: 48px; margin-top: 8px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
+.plan-days { display: flex; flex-wrap: wrap; gap: 6px; }
+.plan-days .chip { min-width: 44px; margin: 0; }
+.plan-time { display: block; margin-top: 14px; }
+.plan-summary { margin: 12px 0; padding: 12px 14px; border-radius: 14px; background: var(--ok-soft); }
+.plan-strip { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; margin: 0 0 12px; padding: 10px 14px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.plan-strip > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.plan-prompt p { margin: 0 0 10px; }
+.screen .btn.danger { margin-top: 8px; }

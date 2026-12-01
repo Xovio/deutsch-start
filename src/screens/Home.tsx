@@ -6,12 +6,14 @@ import { LEARNED_BOX } from '../srs';
 import { daysSince, type AppState } from '../storage';
 import { Header } from '../components';
 import { EnvNotice, OfflineStatus } from '../components/EnvNotice';
+import { planSentence } from '../plan';
 
 interface Props {
   state: AppState;
   lang: Lang;
   dueCount: number;
   go: (path: string) => void;
+  update: (s: AppState) => void;
 }
 
 /** The first lesson (in course order) that hasn't been completed yet. */
@@ -23,7 +25,7 @@ function nextLesson(state: AppState) {
   return null;
 }
 
-export function Home({ state, lang, dueCount, go }: Props) {
+export function Home({ state, lang, dueCount, go, update }: Props) {
   const next = nextLesson(state);
   const fresh = state.completedLessons.length === 0;
   // After a break: a warm welcome instead of guilt or a counter that was "lost".
@@ -80,6 +82,34 @@ export function Home({ state, lang, dueCount, go }: Props) {
             </span>
             <span className="chev">›</span>
           </button>
+        )}
+
+        {state.plan ? (
+          <button className="plan-strip" onClick={() => go('/plan')}>
+            <span aria-hidden>📅</span>
+            <span>
+              <small className="muted">{t(lang, 'planHome')}</small>
+              <span>{planSentence(state.plan, lang)}</span>
+            </span>
+            <span className="chev">›</span>
+          </button>
+        ) : (
+          !state.planPromptDismissed &&
+          state.completedLessons.length > 0 && (
+            <section className="card plan-prompt">
+              <p>
+                <span aria-hidden>📅</span> <strong>{t(lang, 'planQuestion')}</strong>
+              </p>
+              <div className="row">
+                <button className="btn primary" onClick={() => go('/plan')}>
+                  {t(lang, 'planPromptBtn')}
+                </button>
+                <button className="btn" onClick={() => update({ ...state, planPromptDismissed: true })}>
+                  {t(lang, 'notNow')}
+                </button>
+              </div>
+            </section>
+          )
         )}
 
         <div className="quick-row">

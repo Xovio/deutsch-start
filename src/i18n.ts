@@ -219,6 +219,34 @@ const strings = {
     uk: 'Поділитися не вдалося. Виділіть текст нижче і скопіюйте його.',
     en: 'Sharing didn’t work. Select and copy the text below.',
   },
+
+  // --- Paket 4 (2026-12-01): Wenn-dann-Plan & Kalender. uk: NOCH NICHT GEGENGELESEN ---
+  planTitle: { uk: 'Мій план', en: 'My plan' },
+  planQuestion: { uk: 'Коли німецька вписується у ваш день?', en: 'When does German fit into your day?' },
+  planIntro: {
+    uk: 'Маленький план «коли — тоді» допомагає не забувати. Це не обов’язково, і ви можете змінити його будь-коли.',
+    en: 'A small “when — then” plan helps you remember. It’s optional and you can change it any time.',
+  },
+  planWhen: { uk: 'Коли…', en: 'When…' },
+  planCustom: { uk: 'Свій варіант', en: 'My own idea' },
+  planCustomPlaceholder: { uk: 'Наприклад: коли я чекаю дітей біля школи', en: 'For example: when I wait for the kids at school' },
+  planDays: { uk: 'У які дні?', en: 'On which days?' },
+  planTime: { uk: 'О котрій? Лише для нагадування в календарі, необов’язково.', en: 'What time? Only for a calendar reminder, optional.' },
+  planSave: { uk: 'Зберегти план', en: 'Save plan' },
+  planSaved: { uk: 'План збережено — лише на цьому пристрої.', en: 'Plan saved — only on this device.' },
+  planDelete: { uk: 'Видалити план', en: 'Delete plan' },
+  planCalendar: { uk: 'Нагадування в календар', en: 'Reminder in my calendar' },
+  planCalendarHint: {
+    uk: 'Файл для вашого календаря: нагадування приходить з вашого телефона — без сервера і без реєстрації.',
+    en: 'A file for your calendar: the reminder comes from your own phone — no server, no account.',
+  },
+  planNeedTime: {
+    uk: 'Щоб отримати нагадування, виберіть час і хоча б один день, а потім збережіть план.',
+    en: 'For a reminder, choose a time and at least one day, then save the plan.',
+  },
+  planPromptBtn: { uk: 'Скласти план', en: 'Make a plan' },
+  notNow: { uk: 'Не зараз', en: 'Not now' },
+  planHome: { uk: 'Ваш план', en: 'Your plan' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

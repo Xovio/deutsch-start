@@ -9,6 +9,7 @@ Hier liegt das Wissen zu jedem Feature: was es tut, wo der Code liegt, wie man e
 | Übungen | [features/uebungen](features/uebungen/README.md) | Übungsarten, Ablauf einer Lektion, neue Übungsarten |
 | Artikeltraining | [features/artikel](features/artikel/README.md) | der/die/das üben, Eselsbrücken, eigene Wiederholungskarten |
 | Fortschritt | [features/fortschritt](features/fortschritt/README.md) | „Ich kann …“-Meilensteine, Mini-Missionen, Teilen, Tage mit Deutsch (ohne Punkte) |
+| Wenn-dann-Plan | [features/plan](features/plan/README.md) | „Wann passt Deutsch in deinen Tag?“, .ics-Erinnerung ohne Server |
 | Dialoge | [features/dialoge](features/dialoge/README.md) | Rollenspiele am Lektionsende |
 | Wiederholung (Spaced Repetition) | [features/wiederholung](features/wiederholung/README.md) | Leitner-System, Fälligkeit, „gelernt“ |
 | Sofort-Hilfe | [features/sofort-hilfe](features/sofort-hilfe/README.md) | Notrufnummern, Vollbild-Sätze |

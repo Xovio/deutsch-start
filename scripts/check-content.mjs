@@ -93,6 +93,16 @@ for (const a of kb.articles) {
   for (const s of a.sources ?? []) if (!/^https:\/\//.test(s.url)) err(w, `source must be https: ${s.url}`);
 }
 
+// If-then plan suggestions.
+const plan = JSON.parse(readFileSync(join(dir, 'plan.json'), 'utf8'));
+checkTr('plan action', plan.action);
+checkTr('plan reminderTitle', plan.reminderTitle);
+for (const a of plan.anchors) {
+  if (!a.id || a.id === 'custom') err('plan anchor', `invalid id "${a.id}"`);
+  checkId('plan anchor', `plan-${a.id}`);
+  checkTr(`plan anchor ${a.id}`, a.text);
+}
+
 // Article trainer: rules of thumb must hold for the course's own nouns.
 const art = JSON.parse(readFileSync(join(dir, 'articles.json'), 'utf8'));
 checkTr('articles intro', art.intro);

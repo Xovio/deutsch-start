@@ -16,6 +16,7 @@ import { Settings } from './screens/Settings';
 import { KnowledgeArticleView, KnowledgeList } from './screens/Knowledge';
 import { ArticleDrill, ArticlesHome } from './screens/Articles';
 import { CanDoList } from './screens/CanDoList';
+import { Plan } from './screens/Plan';
 import { pickArticleSession } from './articles';
 
 const REVIEW_LIMIT = 20;
@@ -166,9 +167,10 @@ export function App() {
     return <ArticlesHome state={state} lang={lang} go={go} />;
   }
 
+  if (route === 'plan') return <Plan state={state} lang={lang} update={update} go={go} />;
   if (route === 'koennen') return <CanDoList state={state} lang={lang} update={update} go={go} />;
   if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;
   if (route === 'settings') return <Settings state={state} lang={lang} update={update} go={go} />;
 
-  return <Home state={state} lang={lang} dueCount={dueIds.length} go={go} />;
+  return <Home state={state} lang={lang} dueCount={dueIds.length} go={go} update={update} />;
 }
