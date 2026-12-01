@@ -1,7 +1,8 @@
+import { findItem } from './content';
 import type { Dialog, Item, Lang } from './content/types';
 import { LEARNED_BOX } from './srs';
 
-export type QuizKind = 'mc-de' | 'mc-tr' | 'listen' | 'build' | 'speak';
+export type QuizKind = 'mc-de' | 'mc-tr' | 'listen' | 'build' | 'speak' | 'slot';
 
 /** Exercise kinds where the learner produces German themselves (counts for higher SRS boxes). */
 export function isProductive(kind: QuizKind): boolean {
@@ -13,6 +14,8 @@ export type Exercise =
   | { kind: 'mc-de' | 'mc-tr' | 'listen'; item: Item; options: Item[] }
   | { kind: 'build'; item: Item; tiles: string[]; answer: string[]; end: string }
   | { kind: 'speak'; item: Item }
+  /** Chunk with a gap: the meaning is given, pick the filler that fits ("Ich brauche ___."). */
+  | { kind: 'slot'; item: Item; before: string; after: string; options: Item[] }
   | { kind: 'dialog'; dialog: Dialog };
 
 export function shuffle<T>(arr: T[]): T[] {
@@ -33,6 +36,24 @@ function tokenize(de: string): { words: string[]; end: string } {
 /** Sentences with 3+ words and no "…" placeholder can be built from tiles. */
 export function canBuild(item: Item): boolean {
   return !item.de.includes('…') && tokenize(item.de).words.length >= 3;
+}
+
+/** The fixed frame of a slot chunk: `de` with the slot replaced by "___". */
+export function slotFrame(item: Item): string | undefined {
+  return item.slot ? item.de.replace(item.slot, '___') : undefined;
+}
+
+/** Other items of the same lesson that share the slot frame (the chunk's variations). */
+function slotSiblings(item: Item): Item[] {
+  const frame = slotFrame(item);
+  if (!frame) return [];
+  const lesson = findItem(item.id)?.lesson;
+  return (lesson?.items ?? []).filter((x) => x.id !== item.id && slotFrame(x) === frame);
+}
+
+/** Slot drill needs at least two variations besides the item itself. */
+export function canSlot(item: Item): boolean {
+  return slotSiblings(item).length >= 2;
 }
 
 /** Picks the correct item plus up to 3 distractors with distinct German and translated text. */
@@ -59,6 +80,12 @@ function buildOptions(item: Item, pool: Item[], lang: Lang): Item[] {
 
 export function quiz(item: Item, pool: Item[], lang: Lang, kind: QuizKind): Exercise {
   if (kind === 'speak') return { kind, item };
+  if (kind === 'slot') {
+    if (!item.slot || !canSlot(item)) return quiz(item, pool, lang, 'mc-tr');
+    const at = item.de.indexOf(item.slot);
+    const options = shuffle([item, ...shuffle(slotSiblings(item)).slice(0, 3)]);
+    return { kind, item, before: item.de.slice(0, at), after: item.de.slice(at + item.slot.length), options };
+  }
   if (kind === 'build') {
     const { words, end } = tokenize(item.de);
     let tiles = shuffle(words);
@@ -74,6 +101,7 @@ export function randomKind(item: Item, canListen: boolean, exclude?: QuizKind): 
   if (canListen) kinds.push('listen');
   if (canListen && item.pair) kinds.push('listen', 'listen'); // minimal pairs are a listening drill
   if (canBuild(item)) kinds.push('build', 'build'); // weighted: production practice is valuable
+  if (canSlot(item)) kinds.push('slot', 'slot'); // chunks: same frame, different filler
   const allowed = kinds.filter((k) => k !== exclude);
   return allowed[Math.floor(Math.random() * allowed.length)];
 }
@@ -97,7 +125,14 @@ export function buildLessonQueue(
     // First check is always "what does this mean?" – recognition before production.
     for (const item of shuffle(group)) queue.push(quiz(item, pool, lang, 'mc-de'));
   }
-  for (const item of shuffle(items)) queue.push(quiz(item, pool, lang, randomKind(item, canListen, 'mc-de')));
+  // Every chunk group gets at least one slot drill in the mixed round – that's where the variation sinks in.
+  const slotFrames = new Set<string>();
+  for (const item of shuffle(items)) {
+    const frame = canSlot(item) ? slotFrame(item) : undefined;
+    const kind = frame && !slotFrames.has(frame) ? 'slot' : randomKind(item, canListen, 'mc-de');
+    if (frame) slotFrames.add(frame);
+    queue.push(quiz(item, pool, lang, kind));
+  }
   if (dialog) queue.push({ kind: 'dialog', dialog });
   return queue;
 }

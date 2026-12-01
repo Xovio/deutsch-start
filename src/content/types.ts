@@ -13,6 +13,12 @@ export interface Item {
   note?: Tr;
   /** Minimal-pair partner (id in the same lesson), always offered as an option, e.g. Staat ↔ Stadt. */
   pair?: string;
+  /**
+   * Chunk with slot variation: the part of `de` that changes, e.g. "einen Termin" in
+   * "Ich brauche einen Termin." Items of the same lesson with the same frame
+   * (`de` with the slot cut out) form a group and are drilled together ("slot" exercise).
+   */
+  slot?: string;
 }
 
 /**
@@ -66,9 +72,15 @@ export interface Lesson {
   dialog?: Dialog;
 }
 
+/** Rough CEFR level of a module (Common European Framework), shown in the module list. */
+export type Level = 'A1' | 'A2';
+export const LEVELS: Level[] = ['A1', 'A2'];
+
 export interface Module {
   id: string;
   icon: string;
+  /** CEFR level the module roughly corresponds to – orientation for learners and course teachers. */
+  level: Level;
   /** Optional module (e.g. alphabet & sounds): not suggested as "next lesson", marked in the list. */
   optional?: boolean;
   title: string; // German title

@@ -440,6 +440,16 @@ button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
 .email-line.placeholder { color: var(--muted); }
 .writing-option { white-space: pre-line; text-align: left; }
 
+/* Satzbausteine mit Lücke */
+.slot-frame { margin-top: 12px; font-size: 1.3rem; font-weight: 600; line-height: 1.6; }
+.slot-gap { display: inline-block; min-width: 4.5em; margin: 0 4px; padding: 0 6px; border-bottom: 3px solid var(--primary); text-align: center; }
+.slot-gap.filled { background: var(--primary-soft); border-radius: 6px 6px 0 0; }
+
+/* GER-Niveau (A1/A2) */
+.level-tag { display: inline-block; padding: 0 7px; border-radius: 6px; background: var(--primary-soft); color: var(--text); border: 1px solid var(--primary); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; vertical-align: 1px; }
+.level-line { display: flex; gap: 8px; align-items: flex-start; margin: 0; }
+.level-line .level-tag { flex: none; margin-top: 2px; }
+
 /* Optionales Einstiegsmodul */
 .optional-tag { display: inline-block; padding: 1px 8px; margin-right: 4px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); font-size: 0.8rem; color: var(--text); }
 .link-hint { display: block; width: 100%; min-height: 44px; margin: -4px 0 12px; padding: 8px 4px; border: none; background: none; color: var(--primary); font: inherit; font-size: 0.95rem; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }

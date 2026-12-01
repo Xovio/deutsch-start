@@ -4,23 +4,25 @@
 ## Zweck
 Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und Sätzen, einem „Gut zu wissen“-Abschnitt und optional einem Dialog. Reihenfolge = Priorität im Alltag Neuankommender.
 
-## Aktueller Inhalt (351 Einträge)
-| # | Modul | Datei | Lektionen | Dialog in |
-|---|---|---|---|---|
-| – | 🔤 Buchstaben & Laute (optional) | `m0.json` | Gleich aussehen, anders klingen · Typisch deutsche Laute · Lang oder kurz? (Minimalpaare) | – |
-| 1 | 👋 Erste Schritte | `m1.json` | Hallo & Tschüss · Sich vorstellen · Ich verstehe nicht · Zahlen 0–12 · Zahlen bis 100 | m1l2 (Sprachkurs) |
-| 2 | 🩺 Notfall & Gesundheit | `m2.json` | Notfall · Der Körper · Schmerzen & Symptome · Beim Arzt & in der Apotheke | m2l4 (Arzt anrufen) |
-| 3 | 🏛️ Behörden | `m3.json` | Ämter & Termine · Dokumente · Formulare ausfüllen · Briefe vom Amt | m3l2 (Bürgeramt) |
-| 4 | 🛒 Einkaufen & Geld | `m4.json` | Im Supermarkt · Preise & Bezahlen · Pfand & Öffnungszeiten | m4l2 (Kasse) |
-| 5 | 🏠 Wohnen | `m5.json` | Die Wohnung · Miete & Vermieter · Müll & Hausordnung | m5l2 (Hausmeister) |
-| 6 | 🎒 Kita & Schule | `m6.json` | Ein Platz in der Kita · In der Schule · Krank melden & Elterngespräch | m6l1 (Kita anrufen), m6l3 (Schule: Kind krank) |
-| 7 | 🧸 Beim Kinderarzt | `m7.json` | Termin & Vorsorge · Mein Kind ist krank | m7l2 (Kinderärztin) |
-| 8 | 🏢 Jobcenter & Ausländerbehörde | `m8.json` | Einen Termin bekommen · Bei der Ausländerbehörde · Beim Jobcenter | m8l2 (Aufenthaltserlaubnis verlängern) |
-| 9 | 💼 Arbeit & Anerkennung | `m9.json` | Beruf & Anerkennung · Am Arbeitsplatz | m9l2 (beim Chef krankmelden) |
-| 10 | 🏡 Nachbarn & Small Talk | `m10.json` | Im Treppenhaus · Zusammen etwas planen | m10l2 (Hoffest planen, DTZ „gemeinsam planen“) |
+## Aktueller Inhalt (360 Einträge)
+| # | Modul | Niveau | Datei | Lektionen | Dialog in |
+|---|---|---|---|---|---|
+| – | 🔤 Buchstaben & Laute (optional) | A1 | `m0.json` | Gleich aussehen, anders klingen · Typisch deutsche Laute · Lang oder kurz? (Minimalpaare) | – |
+| 1 | 👋 Erste Schritte | A1 | `m1.json` | Hallo & Tschüss · Sich vorstellen · Ich verstehe nicht · Zahlen 0–12 · Zahlen bis 100 | m1l2 (Sprachkurs) |
+| 2 | 🩺 Notfall & Gesundheit | A1 | `m2.json` | Notfall · Der Körper · Schmerzen & Symptome · Beim Arzt & in der Apotheke | m2l4 (Arzt anrufen) |
+| 3 | 🏛️ Behörden | A1 | `m3.json` | Ämter & Termine · Dokumente · Formulare ausfüllen · Briefe vom Amt · Satzbausteine: Ich brauche … (Slot-Variation) | m3l2 (Bürgeramt) |
+| 4 | 🛒 Einkaufen & Geld | A1 | `m4.json` | Im Supermarkt · Preise & Bezahlen · Pfand & Öffnungszeiten | m4l2 (Kasse) |
+| 5 | 🏠 Wohnen | A1 | `m5.json` | Die Wohnung · Miete & Vermieter · Müll & Hausordnung | m5l2 (Hausmeister) |
+| 6 | 🎒 Kita & Schule | A1 | `m6.json` | Ein Platz in der Kita · In der Schule · Krank melden & Elterngespräch | m6l1 (Kita anrufen), m6l3 (Schule: Kind krank) |
+| 7 | 🧸 Beim Kinderarzt | A1 | `m7.json` | Termin & Vorsorge · Mein Kind ist krank | m7l2 (Kinderärztin) |
+| 8 | 🏢 Jobcenter & Ausländerbehörde | A2 | `m8.json` | Einen Termin bekommen · Bei der Ausländerbehörde · Beim Jobcenter | m8l2 (Aufenthaltserlaubnis verlängern) |
+| 9 | 💼 Arbeit & Anerkennung | A2 | `m9.json` | Beruf & Anerkennung · Am Arbeitsplatz | m9l2 (beim Chef krankmelden) |
+| 10 | 🏡 Nachbarn & Small Talk | A2 | `m10.json` | Im Treppenhaus · Zusammen etwas planen | m10l2 (Hoffest planen, DTZ „gemeinsam planen“) |
 
 ## Wie es funktioniert
 - Datenmodell in `src/content/types.ts`: `Module` → `Lesson` → `Item` (`id`, `de`, `tr.{uk,en}`, optional `note`), `Lesson.dialog` optional, `Lesson.canDo` und `Lesson.mission` Pflicht (siehe [Fortschritt](../fortschritt/README.md)).
+- **Niveau:** Jedes Modul hat ein Pflichtfeld `level` (`"A1"` oder `"A2"`, grobe Einordnung nach dem Gemeinsamen Europäischen Referenzrahmen). Die Inhaltsprüfung lehnt fehlende oder andere Werte ab. Angezeigt wird es als Schild in der Modulliste und mit kurzer Erklärung oben in der Modulansicht (`levelHint`). Es ist nur Orientierung, z. B. für Kursleitungen. Alle Module bleiben frei wählbar.
+- **Satzbausteine (Slot-Variation):** Einträge mit `slot` (dem austauschbaren Teil, z. B. `"einen Termin"`) bilden mit anderen Einträgen derselben Lektion und demselben Rahmen eine Gruppe („Ich brauche ___.“). Geübt werden sie zusätzlich mit der Übungsart `slot` (siehe [Übungen](../uebungen/README.md)). Jede Variante ist ein eigener Eintrag mit eigener ID und eigenem Fortschritt.
 - Modulansicht: Button „Spickzettel teilen“ (alle Sätze + Dialoge als Text).
 - `src/content/index.ts` lädt alle Module (Reihenfolge = Anzeige), baut einen Index `findItem / findLesson / findModule`.
 - Startseite schlägt per „Weiterlernen“-Karte die erste nicht abgeschlossene Lektion in Kursreihenfolge vor. **Optionale Module** (`"optional": true`, derzeit nur m0) werden dabei übersprungen, stehen ohne Nummer mit Schild „Optional“ in der Liste, und neue Nutzer:innen sehen unter der Startkarte einen Link dorthin.
@@ -31,7 +33,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 
 ## Erweitern
 **Neues Modul:**
-1. `src/content/mN.json` anlegen (Struktur wie `m3.json`).
+1. `src/content/mN.json` anlegen (Struktur wie `m3.json`), mit `level` (`A1`/`A2`).
 2. In `src/content/index.ts` importieren und in `modules` eintragen.
 3. `npm run build`: die Inhaltsprüfung meldet fehlende Übersetzungen, doppelte IDs, Lektionen mit < 4 Einträgen.
 
@@ -42,6 +44,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 8–12 Einträge pro Lektion, mindestens 4 (für Multiple-Choice-Ablenker).
 - Sätze ohne „…“ mit ≥ 3 Wörtern werden automatisch auch als „Satz bauen“ abgefragt. Platzhalter „…“ nur, wo die Lernende selbst etwas einsetzt.
 - `note` für Grammatik-/Kulturhinweise, kurz halten.
+- **Satzbausteine:** `slot` muss genau einmal in `de` vorkommen. Pro Rahmen (`de` ohne den Slot) mindestens 3 Varianten in derselben Lektion, mit verschiedenen Füllungen und verschiedenen Übersetzungen (prüft `check-content`). Am besten Varianten wählen, die eine Form zeigen, z. B. einen/ein/eine oder meinen/meine/mein. Der Grammatikhinweis steht als `note` am ersten Eintrag der Gruppe.
 - Jede Lektion braucht ein `canDo` („Ich kann …“), ID `cando-<lektionsId>`, und eine `mission`, ID `mission-<lektionsId>`.
 - **Kontrastive Hinweise** für Ukrainisch sprechende Lernende stehen dort, wo das Phänomen zuerst vorkommt: Wortstellung in Fragen (`m1l2-wieheissen`), Verb an zweiter Stelle (`m1l3-wenig`), Artikel/Genus mit Farberklärung (`m2l2-kopf`). Weitere Stellen: Nebensatz (Verb am Ende), Vokallänge.
 
@@ -49,7 +52,8 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - Ukrainische Übersetzungen von Muttersprachlerin gegenlesen lassen (alle Module).
 - Weitere Module: Unterwegs (ÖPNV, Deutschlandticket), Uhrzeit & Termine, Bank & Post.
 - Modul 3 (Behörden) und Modul 8 überschneiden sich leicht (Jobcenter, Ausländerbehörde als Wörter in m3l1). Bewusst: m3 = Grundwortschatz, m8 = konkrete Gespräche.
-- Satzbausteine mit Slot-Variation („Ich brauche **einen Termin / ein Formular / eine Bescheinigung**“) als eigene Übungsart (Recherche-Empfehlung 10, noch offen).
+- Weitere Satzbausteine in anderen Modulen, z. B. „Ich hätte gern …“ (Einkaufen), „Mein Kind hat …“ (Kinderarzt).
+- Niveau pro Lektion statt pro Modul? Derzeit reicht die grobe Einordnung. m3 ist A1 mit einzelnen A2-Wörtern (Bescheid, Widerspruch).
 - Freischaltlogik? Bewusst keine: alle Module sind frei wählbar.
 - Einstufung: Wer schon etwas kann, sollte Lektionen überspringen können.
 
@@ -61,3 +65,5 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 2026-12-01: Module 8 (Jobcenter & Ausländerbehörde), 9 (Arbeit & Anerkennung), 10 (Nachbarn & Small Talk), 70 neue Einträge, 3 Dialoge (Recherche-Empfehlung 10, Runde 2).
 - 2026-12-01: Module 6 (Kita & Schule) und 7 (Kinderarzt), 51 neue Einträge, 3 Dialoge (Recherche-Empfehlung 10, Runde 1).
 - 2026-12-01: Mini-Mission für jede Lektion, Spickzettel pro Modul (Recherche-Empfehlung 13).
+- 2026-12-01: GER-Niveau `level` (A1/A2) für alle Module, geprüft und angezeigt (Rest von Recherche-Empfehlung 14).
+- 2026-12-01: Satzbausteine mit Slot-Variation (`Item.slot`), neue Lektion m3l5 „Satzbausteine: Ich brauche …“ mit 3 Rahmen à 3 Varianten (Rest von Recherche-Empfehlung 10). Wer m3 schon abgeschlossen hat, bekommt m3l5 als nächste Lektion vorgeschlagen.

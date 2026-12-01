@@ -1,6 +1,7 @@
 {
   "id": "m1",
   "icon": "👋",
+  "level": "A1",
   "title": "Erste Schritte",
   "titleTr": { "uk": "Перші кроки", "en": "First steps" },
   "info": {

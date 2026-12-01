@@ -1,6 +1,7 @@
 {
   "id": "m3",
   "icon": "🏛️",
+  "level": "A1",
   "title": "Behörden",
   "titleTr": { "uk": "Державні установи", "en": "Authorities & offices" },
   "info": {
@@ -154,6 +155,42 @@
         { "id": "m3l4-verstanden", "de": "Ich habe den Brief nicht verstanden.", "tr": { "uk": "Я не зрозумів / не зрозуміла цей лист.", "en": "I didn’t understand the letter." } },
         { "id": "m3l4-wasmuss", "de": "Was muss ich jetzt tun?", "tr": { "uk": "Що мені тепер робити?", "en": "What do I have to do now?" } },
         { "id": "m3l4-biswann", "de": "Bis wann muss ich antworten?", "tr": { "uk": "До якого часу мені потрібно відповісти?", "en": "By when do I have to reply?" } }
+      ]
+    },
+    {
+      "id": "m3l5",
+      "title": "Satzbausteine: Ich brauche …",
+      "titleTr": { "uk": "Готові фрази: «Мені потрібно …»", "en": "Building blocks: “I need …”" },
+      "canDo": { "id": "cando-m3l5", "de": "Ich kann sagen, was ich beim Amt brauche, und fragen, wo ich es bekomme.", "tr": { "uk": "Я можу сказати, що мені потрібно в установі, і запитати, де це взяти.", "en": "I can say what I need at an office and ask where to get it." } },
+      "mission": { "id": "mission-m3l5", "de": "Ich brauche einen Termin.", "tr": { "uk": "Одна фраза — багато ситуацій. Перед наступним візитом до установи скажіть уголос, що вам потрібно: «Ich brauche …» + ваш документ.", "en": "One phrase — many situations. Before your next visit to an office, say out loud what you need: “Ich brauche …” + your document." } },
+      "items": [
+        {
+          "id": "m3l5-brauche-termin",
+          "de": "Ich brauche einen Termin.",
+          "slot": "einen Termin",
+          "tr": { "uk": "Мені потрібен запис на прийом.", "en": "I need an appointment." },
+          "note": { "uk": "Одна фраза — різні слова в пропуску. Після «Ich brauche» змінюється лише чоловічий рід: der Termin → einen Termin. Das Formular → ein Formular, die Bescheinigung → eine Bescheinigung.", "en": "One frame, different words in the gap. After “Ich brauche” only masculine nouns change: der Termin → einen Termin. Das Formular → ein Formular, die Bescheinigung → eine Bescheinigung." }
+        },
+        { "id": "m3l5-brauche-formular", "de": "Ich brauche ein Formular.", "slot": "ein Formular", "tr": { "uk": "Мені потрібен бланк.", "en": "I need a form." } },
+        { "id": "m3l5-brauche-bescheinigung", "de": "Ich brauche eine Bescheinigung.", "slot": "eine Bescheinigung", "tr": { "uk": "Мені потрібна довідка.", "en": "I need a certificate." } },
+        { "id": "m3l5-wo-wartenummer", "de": "Wo bekomme ich die Wartenummer?", "slot": "die Wartenummer", "tr": { "uk": "Де мені взяти номерок у черзі?", "en": "Where do I get the queue number?" } },
+        { "id": "m3l5-wo-formular", "de": "Wo bekomme ich das Formular?", "slot": "das Formular", "tr": { "uk": "Де мені взяти цей бланк?", "en": "Where do I get the form?" } },
+        {
+          "id": "m3l5-wo-antrag",
+          "de": "Wo bekomme ich den Antrag?",
+          "slot": "den Antrag",
+          "tr": { "uk": "Де мені взяти бланк заяви?", "en": "Where do I get the application form?" },
+          "note": { "uk": "Те саме правило: der Antrag → den Antrag. «die» і «das» не змінюються.", "en": "Same rule: der Antrag → den Antrag. “die” and “das” stay the same." }
+        },
+        {
+          "id": "m3l5-dabei-pass",
+          "de": "Ich habe meinen Pass dabei.",
+          "slot": "meinen Pass",
+          "tr": { "uk": "У мене з собою паспорт.", "en": "I have my passport with me." },
+          "note": { "uk": "mein- теж змінюється: der Pass → meinen Pass, die Meldebescheinigung → meine, das Passfoto → mein.", "en": "mein- changes too: der Pass → meinen Pass, die Meldebescheinigung → meine, das Passfoto → mein." }
+        },
+        { "id": "m3l5-dabei-meldebescheinigung", "de": "Ich habe meine Meldebescheinigung dabei.", "slot": "meine Meldebescheinigung", "tr": { "uk": "У мене з собою довідка про реєстрацію.", "en": "I have my registration certificate with me." } },
+        { "id": "m3l5-dabei-passfoto", "de": "Ich habe mein Passfoto dabei.", "slot": "mein Passfoto", "tr": { "uk": "У мене з собою фото на паспорт.", "en": "I have my passport photo with me." } }
       ]
     }
   ]

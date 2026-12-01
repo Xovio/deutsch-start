@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LANGS = ['uk', 'en'];
+const LEVELS = ['A1', 'A2']; // keep in sync with Level in src/content/types.ts
 const dir = join(import.meta.dirname, '..', 'src', 'content');
 const errors = [];
 const ids = new Map();
@@ -23,6 +24,7 @@ const files = readdirSync(dir).filter((f) => /^m\d+\.json$/.test(f)).sort((a, b)
 for (const file of files) {
   const m = JSON.parse(readFileSync(join(dir, file), 'utf8'));
   checkId(file, m.id);
+  if (!LEVELS.includes(m.level)) err(file, `level must be one of ${LEVELS.join('/')} (CEFR), got "${m.level}"`);
   checkTr(`${file} title`, m.titleTr);
   checkTr(`${file} info.title`, m.info?.title);
   (m.info?.paragraphs ?? []).forEach((p, i) => checkTr(`${file} info.paragraphs[${i}]`, p));
@@ -55,6 +57,24 @@ for (const file of files) {
         if (!partner) err(`${lw} ${it.id}`, `pair "${it.pair}" must be an item of the same lesson`);
         else if (partner.pair !== it.id) err(`${lw} ${it.id}`, `pair must be mutual ("${it.pair}" should point back)`);
       }
+    }
+    // Chunks with slot variation: same frame, at least 3 variations, each clearly different.
+    const frames = new Map();
+    for (const it of l.items ?? []) {
+      if (it.slot === undefined) continue;
+      const w = `${lw} ${it.id}`;
+      if (!it.slot?.trim()) { err(w, 'slot must not be empty'); continue; }
+      if (it.de.split(it.slot).length !== 2) { err(w, `slot "${it.slot}" must occur exactly once in "${it.de}"`); continue; }
+      const frame = it.de.replace(it.slot, '___');
+      if (!frames.has(frame)) frames.set(frame, []);
+      frames.get(frame).push(it);
+    }
+    for (const [frame, group] of frames) {
+      const w = `${lw} slot "${frame}"`;
+      if (group.length < 3) err(w, `needs at least 3 variations in the same lesson, has ${group.length}`);
+      if (new Set(group.map((x) => x.slot)).size !== group.length) err(w, 'slot fillers must differ');
+      for (const lang of LANGS)
+        if (new Set(group.map((x) => x.tr[lang])).size !== group.length) err(w, `"${lang}" translations must differ`);
     }
     if (l.dialog) {
       const d = l.dialog;

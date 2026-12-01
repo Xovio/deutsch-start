@@ -192,6 +192,9 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
                 </span>
                 <span className="module-text">
                   <small className="muted">
+                    <span className="level-tag" title={`${t(lang, 'levelLabel')} ${m.level}`}>
+                      {m.level}
+                    </span>{' '}
                     {m.optional ? <span className="optional-tag">{t(lang, 'optionalModule')}</span> : `${num}.`} {m.titleTr[lang]}
                   </small>
                   <strong lang="de">{m.title}</strong>

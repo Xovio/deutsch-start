@@ -1,6 +1,7 @@
 {
   "id": "m5",
   "icon": "🏠",
+  "level": "A1",
   "title": "Wohnen",
   "titleTr": { "uk": "Житло", "en": "Housing" },
   "info": {

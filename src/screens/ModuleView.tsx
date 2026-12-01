@@ -22,6 +22,9 @@ export function ModuleView({ module, state, lang, go }: Props) {
         <p className="module-sub">
           {module.icon} {module.titleTr[lang]}
         </p>
+        <p className="level-line">
+          <span className="level-tag">{module.level}</span> <span className="muted small">{t(lang, 'levelHint')}</span>
+        </p>
 
         <section className="card info-card">
           <button className="info-toggle" onClick={() => setInfoOpen(!infoOpen)} aria-expanded={infoOpen}>

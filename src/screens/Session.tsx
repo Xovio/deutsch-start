@@ -105,7 +105,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
     const kind = ex.kind as QuizKind;
     setResult(g);
     if (!(item.id in firstTry)) setFirstTry({ ...firstTry, [item.id]: { grade: g, productive: isProductive(kind) } });
-    if (kind === 'mc-tr' || kind === 'build') speak(item.de, slow);
+    if (kind === 'mc-tr' || kind === 'build' || kind === 'slot') speak(item.de, slow);
     if (g === 'right') return queue;
     const retry = quiz(item, pool, lang, randomKind(item, canListen, kind));
     const last = queue[queue.length - 1];
@@ -166,12 +166,13 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
           <DialogExercise key={pos} dialog={ex.dialog} lang={lang} slow={slow} onDone={() => setResult('right')} />
         )}
 
-        {(ex.kind === 'mc-de' || ex.kind === 'mc-tr' || ex.kind === 'listen') && (
+        {(ex.kind === 'mc-de' || ex.kind === 'mc-tr' || ex.kind === 'listen' || ex.kind === 'slot') && (
           <>
             <p className="prompt-label">
               {ex.kind === 'mc-de' && t(lang, 'whatMeans')}
               {ex.kind === 'mc-tr' && t(lang, 'howSay')}
               {ex.kind === 'listen' && t(lang, 'listenChoose')}
+              {ex.kind === 'slot' && t(lang, 'slotChoose')}
             </p>
             <div className="card prompt-card">
               {ex.kind === 'mc-de' && (
@@ -182,6 +183,18 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
               )}
               {ex.kind === 'mc-tr' && <div className="tr big">{ex.item.tr[lang]}</div>}
               {ex.kind === 'listen' && <SpeakButton text={ex.item.de} lang={lang} large />}
+              {ex.kind === 'slot' && (
+                <>
+                  <div className="tr big">{ex.item.tr[lang]}</div>
+                  <div lang="de" className="slot-frame">
+                    {ex.before}
+                    <span className={`slot-gap${result !== null ? ' filled' : ''}`}>
+                      {result !== null ? ex.item.slot : '   '}
+                    </span>
+                    {ex.after}
+                  </div>
+                </>
+              )}
             </div>
             <div className="options">
               {ex.options.map((o) => {
@@ -191,7 +204,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
                 return (
                   <button key={o.id} className={cls} onClick={() => choose(o)} disabled={result !== null}>
                     {/* No article colours in options: they would compete with the right/wrong colours. */}
-                    {ex.kind === 'mc-de' ? o.tr[lang] : <De text={o.de} articles={false} />}
+                    {ex.kind === 'mc-de' ? o.tr[lang] : <De text={ex.kind === 'slot' ? (o.slot ?? o.de) : o.de} articles={false} />}
                   </button>
                 );
               })}

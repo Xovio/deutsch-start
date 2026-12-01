@@ -58,7 +58,7 @@ Ergebnisse hier eintragen (Gerät, App, OK/Problem).
 ## Offene Punkte & Ideen
 - Checkliste oben auf echten Handys durchgehen (Telegram, WhatsApp, Viber).
 - Installationshinweis in der App („Zum Startbildschirm hinzufügen“), besonders für iOS.
-- App in Integrationskursen und Beratungsstellen als Begleitmaterial anbieten, Module mit A1/A2 kennzeichnen (Rest von Recherche-Empfehlung 14).
+- App in Integrationskursen und Beratungsstellen als Begleitmaterial anbieten (Rest von Recherche-Empfehlung 14). Module sind seit 2026-12-01 mit A1/A2 gekennzeichnet (siehe Kurs).
 - Später: Store-App per Capacitor.
 - Eigene Domain?
 

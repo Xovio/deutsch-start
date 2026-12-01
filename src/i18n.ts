@@ -289,6 +289,14 @@ const strings = {
     uk: 'Ще не впевнено читаєте латиницю? Почніть із літер і звуків.',
     en: 'Not confident with the Latin alphabet yet? Start with letters and sounds.',
   },
+
+  // --- Paket 9 (2026-12-01): A1/A2-Kennzeichnung, Satzbausteine. uk: NOCH NICHT GEGENGELESEN ---
+  slotChoose: { uk: 'Що підходить у пропуск?', en: 'What fits in the gap?' },
+  levelLabel: { uk: 'Рівень', en: 'Level' },
+  levelHint: {
+    uk: 'A1 — перші прості фрази, A2 — коротка розмова на знайомі теми (рівні, як в інтеграційному курсі). Лише орієнтир.',
+    en: 'A1: first simple phrases. A2: short conversations on familiar topics (levels as in the integration course). Just a guide.',
+  },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;
