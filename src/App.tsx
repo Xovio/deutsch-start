@@ -5,7 +5,7 @@ import { buildLessonQueue, buildReviewQueue } from './exercises';
 import { t } from './i18n';
 import { answer, isDue, newCard } from './srs';
 import { speechAvailable } from './speech';
-import { loadState, saveState, today, type AppState } from './storage';
+import { loadState, markActive, saveState, type AppState } from './storage';
 import { useTheme } from './theme';
 import { Onboarding } from './screens/Onboarding';
 import { Home } from './screens/Home';
@@ -15,6 +15,7 @@ import { Help } from './screens/Help';
 import { Settings } from './screens/Settings';
 import { KnowledgeArticleView, KnowledgeList } from './screens/Knowledge';
 import { ArticleDrill, ArticlesHome } from './screens/Articles';
+import { CanDoList } from './screens/CanDoList';
 import { pickArticleSession } from './articles';
 
 const REVIEW_LIMIT = 20;
@@ -76,6 +77,7 @@ export function App() {
           initialQueue={buildLessonQueue(lesson.items, lessonPool, lang, speechAvailable(), lesson.dialog)}
           pool={lessonPool}
           finishText={t(lang, 'finishedLesson')}
+          canDo={lesson.canDo}
           onQuit={() => go(`/module/${module.id}`)}
           onFinish={() => {
             const cards = { ...state.cards };
@@ -83,7 +85,7 @@ export function App() {
             const completedLessons = state.completedLessons.includes(lesson.id)
               ? state.completedLessons
               : [...state.completedLessons, lesson.id];
-            update({ ...state, cards, completedLessons, lastActiveDay: today() });
+            update({ ...state, cards, completedLessons, ...markActive(state) });
             go(`/module/${module.id}`);
           }}
         />
@@ -116,7 +118,7 @@ export function App() {
             const cards = { ...state.cards };
             for (const [id, res] of Object.entries(r.firstTry))
               if (cards[id]) cards[id] = answer(cards[id], res.grade, res.productive);
-            update({ ...state, cards, lastActiveDay: today() });
+            update({ ...state, cards, ...markActive(state) });
             go('/');
           }}
         />
@@ -155,7 +157,7 @@ export function App() {
             const cards = { ...state.cards };
             // Choosing the article *is* recalling it, so it counts as productive.
             for (const [key, grade] of Object.entries(firstTry)) cards[key] = answer(cards[key] ?? newCard(), grade, true);
-            update({ ...state, cards, lastActiveDay: today() });
+            update({ ...state, cards, ...markActive(state) });
             go('/artikel');
           }}
         />
@@ -163,6 +165,7 @@ export function App() {
     return <ArticlesHome state={state} lang={lang} go={go} />;
   }
 
+  if (route === 'koennen') return <CanDoList state={state} lang={lang} update={update} go={go} />;
   if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;
   if (route === 'settings') return <Settings state={state} lang={lang} update={update} go={go} />;
 

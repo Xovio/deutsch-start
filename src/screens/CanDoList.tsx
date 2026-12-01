@@ -1,0 +1,99 @@
+import { canDos } from '../content';
+import type { Lang } from '../content/types';
+import { t } from '../i18n';
+import type { AppState } from '../storage';
+import { De, Header, SpeakButton } from '../components';
+
+interface Props {
+  state: AppState;
+  lang: Lang;
+  update: (s: AppState) => void;
+  go: (path: string) => void;
+}
+
+/**
+ * "Was ich schon kann": can-do milestones of finished lessons, plus the never-resetting day counter.
+ * Deliberately no points, levels or comparisons – just what the learner can now do in real life.
+ */
+export function CanDoList({ state, lang, update, go }: Props) {
+  const reached = canDos.filter((c) => state.completedLessons.includes(c.lesson.id));
+  const upcoming = canDos.filter((c) => !state.completedLessons.includes(c.lesson.id)).slice(0, 3);
+
+  const toggleUsed = (id: string) => {
+    const used = state.usedInLife.includes(id) ? state.usedInLife.filter((x) => x !== id) : [...state.usedInLife, id];
+    update({ ...state, usedInLife: used });
+  };
+
+  return (
+    <div className="screen">
+      <Header title={t(lang, 'canDoTitle')} lang={lang} onBack={() => go('/')} />
+      <main className="content">
+        <section className="card days-card">
+          <span className="days-num" aria-hidden>
+            🌱 {state.daysWithGerman}
+          </span>
+          <span>
+            <strong>{t(lang, 'daysWithGerman')}</strong>
+            <small className="muted">{t(lang, 'daysHint')}</small>
+          </span>
+        </section>
+
+        <p className="muted">{t(lang, 'canDoSub')}</p>
+
+        {reached.length === 0 ? (
+          <p className="card">{t(lang, 'canDoNone')}</p>
+        ) : (
+          <>
+            <p className="muted small">{t(lang, 'usedInLifeHint')}</p>
+            <ul className="cando-list">
+              {reached.map(({ canDo, module }) => {
+                const used = state.usedInLife.includes(canDo.id);
+                return (
+                  <li key={canDo.id} className="cando-item">
+                    <span className="cando-check" aria-hidden>
+                      ✓
+                    </span>
+                    <span className="cando-text">
+                      <De text={canDo.de} articles={false} className="cando-de" />
+                      <small className="muted">
+                        {module.icon} {canDo.tr[lang]}
+                      </small>
+                      <button className={`chip${used ? ' on' : ''}`} aria-pressed={used} onClick={() => toggleUsed(canDo.id)}>
+                        {used ? '🌟' : '☆'} {t(lang, 'usedInLife')}
+                      </button>
+                    </span>
+                    <SpeakButton text={canDo.de} lang={lang} slow={state.slowSpeech} />
+                  </li>
+                );
+              })}
+            </ul>
+          </>
+        )}
+
+        {upcoming.length > 0 && (
+          <>
+            <h2 className="section-title">{t(lang, 'canDoUpcoming')}</h2>
+            <ul className="cando-list">
+              {upcoming.map(({ canDo, lesson, module }) => (
+                <li key={canDo.id}>
+                  <button className="cando-item upcoming" onClick={() => go(`/lesson/${lesson.id}`)}>
+                    <span className="cando-check" aria-hidden>
+                      🎯
+                    </span>
+                    <span className="cando-text">
+                      <De text={canDo.de} articles={false} className="cando-de" />
+                      <small className="muted">
+                        {module.icon} {canDo.tr[lang]}
+                      </small>
+                    </span>
+                    <span className="chev">›</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </main>
+    </div>
+  );
+}

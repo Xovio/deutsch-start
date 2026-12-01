@@ -24,6 +24,7 @@ Grundlagen, auf die sich Design- und Inhaltsentscheidungen stützen. Neue Featur
 | 5 | Wissensartikel auf Stand Nov 2026 | ✅ geprüft, keine Änderung nötig |
 | 6 | Kontrastive Hinweise | ✅ 3 Hinweise + Artikelfarben (Nebensatz folgt mit passenden Inhalten) |
 | 7 | Trauma-sensibler Inhalts-Check | ✅ 2026-11-30 |
-| 8–13 | Mittelfristig | offen |
+| 8 | Can-do-Meilensteine, Tage mit Deutsch | ✅ 2026-12-01 (siehe Fortschritt). „Im echten Leben benutzt“ umgesetzt, Wirkung mit Testnutzerin prüfen |
+| 9–13 | Mittelfristig | offen |
 | 14 | Verbreitung über Messenger und Kurse | 🟡 2026-12-01 technisch umgesetzt: Link-Vorschau, Messenger-Hinweis, „Offline bereit“, App teilen (siehe PWA & Deployment). Offen: Test auf echten Handys, Angebot in Kursen, A1/A2-Kennzeichnung |
 | 15–20 | Später | offen |

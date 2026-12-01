@@ -32,10 +32,21 @@ export interface Dialog {
   lines: DialogLine[];
 }
 
+/**
+ * "Ich kann …" milestone reached by finishing a lesson (Council of Europe can-do style).
+ * `id` is stable forever – "used in real life" marks are keyed on it.
+ */
+export interface CanDo {
+  id: string;
+  de: string;
+  tr: Tr;
+}
+
 export interface Lesson {
   id: string;
   title: string; // German title
   titleTr: Tr;
+  canDo: CanDo;
   items: Item[];
   /** Optional role-play played at the end of the lesson. */
   dialog?: Dialog;

@@ -8,18 +8,23 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
 `localStorage["deutsch-start"]` = JSON:
 ```ts
 {
-  version: 1,
+  version: 2,
   lang: 'uk' | 'en' | null,          // null → Sprachauswahl beim Start
   slowSpeech: boolean,
   theme: 'system' | 'light' | 'dark',
   cards: { [itemId]: { box, due } },  // Wiederholung; "<itemId>#art" = Artikelkarte (siehe features/artikel)
   completedLessons: string[],
   readArticles: string[],
-  lastActiveDay: string | null      // JJJJ-MM-TT, nur für die Begrüßung nach einer Pause
+  lastActiveDay: string | null,     // JJJJ-MM-TT: Begrüßung nach einer Pause, Tageszähler
+  daysWithGerman: number,           // v2: Tage mit Deutsch, wird nie zurückgesetzt
+  usedInLife: string[]              // v2: canDo-IDs „im echten Leben benutzt“
 }
 ```
 - `parseState` validiert jedes Feld einzeln und füllt fehlende mit Standardwerten. **Neue optionale Felder brauchen keine Versionserhöhung**, wenn ein sinnvoller Standardwert existiert.
 - Bei inkompatiblen Änderungen: `VERSION` erhöhen und in `parseState` migrieren. Nie Fortschritt stillschweigend löschen.
+- **Migration v1 → v2** (2026-12-01): `daysWithGerman` = 1, wenn `lastActiveDay` gesetzt ist, sonst 0 (mehr Verlauf ist nicht bekannt). `usedInLife` = `[]`. Gilt auch für importierte v1-Sicherungsdateien.
+- Neuere Versionen (z. B. eine Sicherung aus einer späteren App-Version) werden abgelehnt statt überschrieben.
+- Fortschritts-Aktivitäten setzen `lastActiveDay`/`daysWithGerman` immer über `markActive(state)`.
 - Speichern schlägt still fehl (privater Modus), die App läuft dann im Speicher weiter. Die Startseite zeigt dann einen Hinweis (`storageWorks()` in `src/env.ts`).
 - Außerhalb des Speicherformats: `sessionStorage["deutsch-start-inapp-dismissed"]` merkt sich nur für die Sitzung, dass der Messenger-Hinweis weggeklickt wurde.
 
@@ -36,4 +41,5 @@ Erklärsprache · Design (System/Hell/Dunkel) · Sprechtempo · Fortschritt als 
 
 ## Verlauf
 - 2026-11-30: Speicherformat v1, Sicherung als Datei.
+- 2026-12-01: Speicherformat v2 (`daysWithGerman`, `usedInLife`) mit Migration (Recherche-Empfehlung 8).
 - 2026-12-01: „App weiterempfehlen“, Offline-Status, Hinweis wenn nicht gespeichert werden kann (Recherche-Empfehlung 14).

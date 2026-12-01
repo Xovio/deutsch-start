@@ -8,6 +8,7 @@ Hier liegt das Wissen zu jedem Feature: was es tut, wo der Code liegt, wie man e
 | Kurs (Module & Lektionen) | [features/kurs](features/kurs/README.md) | Inhalte als JSON, Modulübersicht, neue Module anlegen |
 | Übungen | [features/uebungen](features/uebungen/README.md) | Übungsarten, Ablauf einer Lektion, neue Übungsarten |
 | Artikeltraining | [features/artikel](features/artikel/README.md) | der/die/das üben, Eselsbrücken, eigene Wiederholungskarten |
+| Fortschritt | [features/fortschritt](features/fortschritt/README.md) | „Ich kann …“-Meilensteine, Tage mit Deutsch (ohne Punkte) |
 | Dialoge | [features/dialoge](features/dialoge/README.md) | Rollenspiele am Lektionsende |
 | Wiederholung (Spaced Repetition) | [features/wiederholung](features/wiederholung/README.md) | Leitner-System, Fälligkeit, „gelernt“ |
 | Sofort-Hilfe | [features/sofort-hilfe](features/sofort-hilfe/README.md) | Notrufnummern, Vollbild-Sätze |

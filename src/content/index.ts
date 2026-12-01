@@ -23,6 +23,9 @@ for (const module of modules) {
   }
 }
 
+/** All "Ich kann …" milestones in course order, with their lesson and module. */
+export const canDos = modules.flatMap((module) => module.lessons.map((lesson) => ({ canDo: lesson.canDo, lesson, module })));
+
 export function findItem(id: string) {
   return itemIndex.get(id);
 }

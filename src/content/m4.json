@@ -29,6 +29,7 @@
       "id": "m4l1",
       "title": "Im Supermarkt",
       "titleTr": { "uk": "У супермаркеті", "en": "At the supermarket" },
+      "canDo": { "id": "cando-m4l1", "de": "Ich kann Lebensmittel benennen und fragen, wo ich etwas finde.", "tr": { "uk": "Я можу назвати продукти і запитати, де щось знайти.", "en": "I can name groceries and ask where to find something." } },
       "items": [
         { "id": "m4l1-brot", "de": "das Brot", "tr": { "uk": "хліб", "en": "the bread" } },
         { "id": "m4l1-milch", "de": "die Milch", "tr": { "uk": "молоко", "en": "the milk" } },
@@ -52,6 +53,7 @@
       "id": "m4l2",
       "title": "Preise & Bezahlen",
       "titleTr": { "uk": "Ціни й оплата", "en": "Prices & paying" },
+      "canDo": { "id": "cando-m4l2", "de": "Ich kann an der Kasse fragen, was etwas kostet, und bezahlen.", "tr": { "uk": "Я можу на касі запитати, скільки щось коштує, і заплатити.", "en": "At the checkout, I can ask what something costs and pay." } },
       "items": [
         { "id": "m4l2-kostet", "de": "Was kostet das?", "tr": { "uk": "Скільки це коштує?", "en": "How much does this cost?" } },
         {
@@ -109,6 +111,7 @@
       "id": "m4l3",
       "title": "Pfand & Öffnungszeiten",
       "titleTr": { "uk": "Застава і години роботи", "en": "Deposit & opening hours" },
+      "canDo": { "id": "cando-m4l3", "de": "Ich kann Pfandflaschen zurückgeben und nach Öffnungszeiten fragen.", "tr": { "uk": "Я можу здати пляшки із заставою (Pfand) і запитати про години роботи.", "en": "I can return deposit bottles and ask about opening hours." } },
       "items": [
         { "id": "m4l3-pfand", "de": "das Pfand", "tr": { "uk": "застава (за пляшки)", "en": "the deposit (on bottles)" } },
         { "id": "m4l3-flasche", "de": "die Flasche", "tr": { "uk": "пляшка", "en": "the bottle" } },

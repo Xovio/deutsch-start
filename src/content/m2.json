@@ -33,6 +33,7 @@
       "id": "m2l1",
       "title": "Notfall",
       "titleTr": { "uk": "Екстрений випадок", "en": "Emergency" },
+      "canDo": { "id": "cando-m2l1", "de": "Ich kann im Notfall um Hilfe bitten und meine Adresse sagen.", "tr": { "uk": "Я можу в екстреній ситуації попросити про допомогу і назвати свою адресу.", "en": "In an emergency, I can ask for help and give my address." } },
       "items": [
         { "id": "m2l1-hilfe", "de": "Hilfe!", "tr": { "uk": "Допоможіть!", "en": "Help!" } },
         { "id": "m2l1-krankenwagen", "de": "Rufen Sie einen Krankenwagen!", "tr": { "uk": "Викличте швидку!", "en": "Call an ambulance!" } },
@@ -49,6 +50,7 @@
       "id": "m2l2",
       "title": "Der Körper",
       "titleTr": { "uk": "Тіло", "en": "The body" },
+      "canDo": { "id": "cando-m2l2", "de": "Ich kann wichtige Körperteile mit Artikel benennen.", "tr": { "uk": "Я можу назвати основні частини тіла з артиклем.", "en": "I can name the main body parts with their article." } },
       "items": [
         {
           "id": "m2l2-kopf",
@@ -79,6 +81,7 @@
       "id": "m2l3",
       "title": "Schmerzen & Symptome",
       "titleTr": { "uk": "Біль і симптоми", "en": "Pain & symptoms" },
+      "canDo": { "id": "cando-m2l3", "de": "Ich kann sagen, wo es mir wehtut und seit wann.", "tr": { "uk": "Я можу сказати, де в мене болить і відколи.", "en": "I can say where it hurts and since when." } },
       "items": [
         { "id": "m2l3-schmerzen", "de": "Ich habe Schmerzen.", "tr": { "uk": "У мене болить. / Мені боляче.", "en": "I am in pain." } },
         {
@@ -104,6 +107,7 @@
       "id": "m2l4",
       "title": "Beim Arzt & in der Apotheke",
       "titleTr": { "uk": "У лікаря і в аптеці", "en": "At the doctor’s & pharmacy" },
+      "canDo": { "id": "cando-m2l4", "de": "Ich kann am Telefon einen Arzttermin vereinbaren.", "tr": { "uk": "Я можу записатися до лікаря по телефону.", "en": "I can make a doctor’s appointment by phone." } },
       "items": [
         { "id": "m2l4-termin", "de": "Ich möchte einen Termin machen.", "tr": { "uk": "Я хочу записатися на прийом.", "en": "I would like to make an appointment." } },
         { "id": "m2l4-heute", "de": "Haben Sie heute noch einen Termin frei?", "tr": { "uk": "У Вас є ще вільний час на сьогодні?", "en": "Do you have an appointment free today?" } },

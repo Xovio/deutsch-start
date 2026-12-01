@@ -370,3 +370,25 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outlin
 }
 .article-options { display: flex; gap: 10px; }
 .article-option { flex: 1; justify-content: center; min-height: 64px; font-size: 1.35rem; padding-inline: 4px; }
+
+/* „Ich kann …“-Meilensteine und Tage mit Deutsch (keine Punkte, keine Ranglisten) */
+.progress-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; width: 100%; min-height: 48px; margin: 0 0 12px; padding: 10px 14px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; font-size: 0.95rem; text-align: left; cursor: pointer; }
+.progress-strip .chev { margin-left: auto; }
+.progress-strip strong { color: var(--primary); }
+.days-card { display: flex; gap: 14px; align-items: center; }
+.days-card > span:last-child { display: flex; flex-direction: column; gap: 4px; }
+.days-num { font-size: 1.6rem; font-weight: 700; color: var(--primary); white-space: nowrap; }
+.cando-list { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-direction: column; gap: 10px; }
+.cando-item { display: flex; gap: 12px; align-items: flex-start; width: 100%; padding: 12px 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); color: var(--text); font: inherit; text-align: left; }
+button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
+.cando-item.upcoming { background: transparent; border-style: dashed; }
+.cando-check { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--ok-soft); color: var(--ok); font-weight: 700; }
+.cando-item.upcoming .cando-check { background: none; }
+.cando-text { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.cando-de { font-weight: 600; }
+.chip { align-self: flex-start; min-height: 44px; margin-top: 4px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font: inherit; font-size: 0.9rem; cursor: pointer; }
+.chip.on { background: var(--primary-soft); border-color: var(--primary); font-weight: 600; }
+.finish-cando { display: flex; flex-direction: column; gap: 6px; margin: 8px 0 4px; padding: 14px 16px; border-radius: 14px; background: var(--primary-soft); border: 1px solid var(--border); text-align: left; }
+.finish-cando-row { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
+.lesson-goal { display: block; margin-top: 4px; color: var(--muted); }
+.lesson-goal.reached { color: var(--ok); }

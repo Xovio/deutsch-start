@@ -1,5 +1,5 @@
 # Kurs (Module & Lektionen)
-**Stand:** 2026-11-30 · **Status:** live
+**Stand:** 2026-12-01 · **Status:** live
 
 ## Zweck
 Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und Sätzen, einem „Gut zu wissen“-Abschnitt und optional einem Dialog. Reihenfolge = Priorität im Alltag Neuankommender.
@@ -14,7 +14,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 | 5 | 🏠 Wohnen | `m5.json` | Die Wohnung · Miete & Vermieter · Müll & Hausordnung | m5l2 (Hausmeister) |
 
 ## Wie es funktioniert
-- Datenmodell in `src/content/types.ts`: `Module` → `Lesson` → `Item` (`id`, `de`, `tr.{uk,en}`, optional `note`), `Lesson.dialog` optional.
+- Datenmodell in `src/content/types.ts`: `Module` → `Lesson` → `Item` (`id`, `de`, `tr.{uk,en}`, optional `note`), `Lesson.dialog` optional, `Lesson.canDo` Pflicht (siehe [Fortschritt](../fortschritt/README.md)).
 - `src/content/index.ts` lädt alle Module (Reihenfolge = Anzeige), baut einen Index `findItem / findLesson / findModule`.
 - Startseite schlägt per „Weiterlernen“-Karte die erste nicht abgeschlossene Lektion in Kursreihenfolge vor.
 - Eine Lektion gilt als abgeschlossen, wenn sie einmal durchgespielt wurde (`completedLessons`). Ihre Wörter kommen dann in die [Wiederholung](../wiederholung/README.md).
@@ -34,6 +34,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 8–12 Einträge pro Lektion, mindestens 4 (für Multiple-Choice-Ablenker).
 - Sätze ohne „…“ mit ≥ 3 Wörtern werden automatisch auch als „Satz bauen“ abgefragt. Platzhalter „…“ nur, wo die Lernende selbst etwas einsetzt.
 - `note` für Grammatik-/Kulturhinweise, kurz halten.
+- Jede Lektion braucht ein `canDo` („Ich kann …“), ID `cando-<lektionsId>`.
 - **Kontrastive Hinweise** für Ukrainisch sprechende Lernende stehen dort, wo das Phänomen zuerst vorkommt: Wortstellung in Fragen (`m1l2-wieheissen`), Verb an zweiter Stelle (`m1l3-wenig`), Artikel/Genus mit Farberklärung (`m2l2-kopf`). Weitere Stellen: Nebensatz (Verb am Ende), Vokallänge.
 
 ## Offene Punkte & Ideen
@@ -45,3 +46,4 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 ## Verlauf
 - 2026-11-30: Module 1–2 (MVP), danach Module 3–5 mit Dialogen.
 - 2026-11-30: Kontrastive Grammatikhinweise, Trauma-Check der Inhalte (Recherche-Empfehlungen 6 + 7).
+- 2026-12-01: „Ich kann …“-Satz für jede der 19 Lektionen (Recherche-Empfehlung 8).

@@ -25,6 +25,7 @@
       "id": "m1l1",
       "title": "Hallo & Tschüss",
       "titleTr": { "uk": "Привітання і прощання", "en": "Hello & goodbye" },
+      "canDo": { "id": "cando-m1l1", "de": "Ich kann Menschen begrüßen und mich verabschieden.", "tr": { "uk": "Я можу привітатися і попрощатися.", "en": "I can greet people and say goodbye." } },
       "items": [
         { "id": "m1l1-hallo", "de": "Hallo!", "tr": { "uk": "Привіт!", "en": "Hello! / Hi!" } },
         { "id": "m1l1-morgen", "de": "Guten Morgen!", "tr": { "uk": "Доброго ранку!", "en": "Good morning!" } },
@@ -64,6 +65,7 @@
       "id": "m1l2",
       "title": "Sich vorstellen",
       "titleTr": { "uk": "Представитися", "en": "Introducing yourself" },
+      "canDo": { "id": "cando-m1l2", "de": "Ich kann mich vorstellen: Name, Herkunft und Wohnort.", "tr": { "uk": "Я можу представитися: ім’я, звідки я і де живу.", "en": "I can introduce myself: my name, where I’m from and where I live." } },
       "items": [
         { "id": "m1l2-heisse", "de": "Ich heiße …", "tr": { "uk": "Мене звати …", "en": "My name is …" } },
         {
@@ -122,6 +124,7 @@
       "id": "m1l3",
       "title": "Ich verstehe nicht",
       "titleTr": { "uk": "Я не розумію", "en": "I don’t understand" },
+      "canDo": { "id": "cando-m1l3", "de": "Ich kann sagen, dass ich etwas nicht verstehe, und um Wiederholung bitten.", "tr": { "uk": "Я можу сказати, що чогось не розумію, і попросити повторити.", "en": "I can say that I don’t understand and ask someone to repeat it." } },
       "items": [
         { "id": "m1l3-verstehe", "de": "Ich verstehe nicht.", "tr": { "uk": "Я не розумію.", "en": "I don’t understand." } },
         { "id": "m1l3-langsam", "de": "Bitte langsam.", "tr": { "uk": "Повільніше, будь ласка.", "en": "Slowly, please." } },
@@ -146,6 +149,7 @@
       "id": "m1l4",
       "title": "Zahlen 0–12",
       "titleTr": { "uk": "Числа 0–12", "en": "Numbers 0–12" },
+      "canDo": { "id": "cando-m1l4", "de": "Ich kann die Zahlen von 0 bis 12 sagen und verstehen.", "tr": { "uk": "Я можу називати і розуміти числа від 0 до 12.", "en": "I can say and understand the numbers 0 to 12." } },
       "items": [
         { "id": "m1l4-0", "de": "null", "tr": { "uk": "0 — нуль", "en": "0 — zero" } },
         { "id": "m1l4-1", "de": "eins", "tr": { "uk": "1 — один", "en": "1 — one" } },
@@ -166,6 +170,7 @@
       "id": "m1l5",
       "title": "Zahlen bis 100",
       "titleTr": { "uk": "Числа до 100", "en": "Numbers up to 100" },
+      "canDo": { "id": "cando-m1l5", "de": "Ich kann Zahlen bis 100 sagen und verstehen, zum Beispiel mein Alter.", "tr": { "uk": "Я можу називати і розуміти числа до 100, наприклад свій вік.", "en": "I can say and understand numbers up to 100, for example my age." } },
       "items": [
         { "id": "m1l5-13", "de": "dreizehn", "tr": { "uk": "13 — тринадцять", "en": "13 — thirteen" } },
         { "id": "m1l5-16", "de": "sechzehn", "tr": { "uk": "16 — шістнадцять", "en": "16 — sixteen" } },

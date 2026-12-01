@@ -51,6 +51,9 @@ export function ModuleView({ module, state, lang, go }: Props) {
                     {l.titleTr[lang]} · {l.items.length} {t(lang, 'words')}
                   </small>
                   {l.dialog && <span className="dialog-tag">🎭 {t(lang, 'withDialog')}</span>}
+                  <small className={`lesson-goal${done ? ' reached' : ''}`}>
+                    <span aria-hidden>{done ? '✓' : '🎯'}</span> {l.canDo.tr[lang]}
+                  </small>
                 </span>
                 <span className="chev">›</span>
               </button>

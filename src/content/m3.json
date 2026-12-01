@@ -33,6 +33,7 @@
       "id": "m3l1",
       "title": "Ämter & Termine",
       "titleTr": { "uk": "Установи і запис на прийом", "en": "Offices & appointments" },
+      "canDo": { "id": "cando-m3l1", "de": "Ich kann nach einem Termin fragen und mich im Amt zurechtfinden.", "tr": { "uk": "Я можу запитати, як записатися на прийом, і зорієнтуватися в установі.", "en": "I can ask how to get an appointment and find my way around a public office." } },
       "items": [
         { "id": "m3l1-amt", "de": "das Amt", "tr": { "uk": "установа, відомство", "en": "the (government) office" } },
         {
@@ -56,6 +57,7 @@
       "id": "m3l2",
       "title": "Dokumente",
       "titleTr": { "uk": "Документи", "en": "Documents" },
+      "canDo": { "id": "cando-m3l2", "de": "Ich kann mich im Bürgeramt anmelden und die richtigen Dokumente zeigen.", "tr": { "uk": "Я можу зареєструватися в Bürgeramt і показати потрібні документи.", "en": "I can register at the citizens’ office and show the right documents." } },
       "items": [
         { "id": "m3l2-reisepass", "de": "der Reisepass", "tr": { "uk": "закордонний паспорт", "en": "the passport" } },
         { "id": "m3l2-ausweis", "de": "der Ausweis", "tr": { "uk": "посвідчення особи", "en": "the ID card" } },
@@ -107,6 +109,7 @@
       "id": "m3l3",
       "title": "Formulare ausfüllen",
       "titleTr": { "uk": "Заповнення бланків", "en": "Filling in forms" },
+      "canDo": { "id": "cando-m3l3", "de": "Ich kann ein einfaches Formular mit meinen Daten ausfüllen.", "tr": { "uk": "Я можу заповнити простий формуляр своїми даними.", "en": "I can fill in a simple form with my details." } },
       "items": [
         { "id": "m3l3-formular", "de": "das Formular", "tr": { "uk": "бланк, анкета", "en": "the form" } },
         { "id": "m3l3-vorname", "de": "der Vorname", "tr": { "uk": "ім’я", "en": "the first name" } },
@@ -125,6 +128,7 @@
       "id": "m3l4",
       "title": "Briefe vom Amt",
       "titleTr": { "uk": "Листи від установ", "en": "Letters from authorities" },
+      "canDo": { "id": "cando-m3l4", "de": "Ich kann sagen, dass ich einen Brief nicht verstehe, und nach der Frist fragen.", "tr": { "uk": "Я можу сказати, що не розумію листа, і запитати про крайній строк.", "en": "I can say that I don’t understand a letter and ask about the deadline." } },
       "items": [
         { "id": "m3l4-brief", "de": "der Brief", "tr": { "uk": "лист", "en": "the letter" } },
         { "id": "m3l4-briefkasten", "de": "der Briefkasten", "tr": { "uk": "поштова скринька", "en": "the mailbox" } },

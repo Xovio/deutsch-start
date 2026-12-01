@@ -29,6 +29,7 @@ export function Home({ state, lang, dueCount, go }: Props) {
   // After a break: a warm welcome instead of guilt or a counter that was "lost".
   const away = daysSince(state.lastActiveDay);
   const welcomeBack = away !== null && away >= 3;
+  const canDoCount = modules.flatMap((m) => m.lessons).filter((l) => state.completedLessons.includes(l.id)).length;
   const artStats = articleStats(state.cards);
 
   return (
@@ -67,6 +68,18 @@ export function Home({ state, lang, dueCount, go }: Props) {
           <section className="card">
             <p>🎉 {t(lang, 'allDone')}</p>
           </section>
+        )}
+
+        {(state.daysWithGerman > 0 || state.completedLessons.length > 0) && (
+          <button className="progress-strip" onClick={() => go('/koennen')}>
+            <span>
+              <span aria-hidden>🌱</span> {t(lang, 'daysWithGerman')}: <strong>{state.daysWithGerman}</strong>
+            </span>
+            <span>
+              <span aria-hidden>✓</span> {t(lang, 'canDoTitle')}: <strong>{canDoCount}</strong>
+            </span>
+            <span className="chev">›</span>
+          </button>
         )}
 
         <div className="quick-row">

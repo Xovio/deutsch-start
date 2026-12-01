@@ -30,6 +30,13 @@ for (const file of files) {
     const lw = `${file} ${l.id}`;
     checkId(lw, l.id);
     checkTr(`${lw} title`, l.titleTr);
+    if (!l.canDo) err(lw, 'missing canDo ("Ich kann …" milestone)');
+    else {
+      checkId(`${lw} canDo`, l.canDo.id);
+      if (!/^cando-/.test(l.canDo.id ?? '')) err(lw, 'canDo id must start with "cando-"');
+      if (!/^Ich kann /.test(l.canDo.de ?? '')) err(lw, 'canDo German text must start with "Ich kann "');
+      checkTr(`${lw} canDo`, l.canDo.tr);
+    }
     if (!Array.isArray(l.items) || l.items.length < 4) err(lw, 'needs at least 4 items');
     for (const it of l.items ?? []) {
       checkId(`${lw} item`, it.id);

@@ -25,6 +25,8 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | Seit | Wo | Texte |
 |---|---|---|
 | 2026-12-01 | `src/i18n.ts`, Block „Paket 1“ | `inAppTitle`, `inAppText`, `copyLink`, `linkCopied`, `gotIt`, `noStorage`, `offlineReady`, `shareApp`, `shareAppHint`, `shareAppText`, `shareFailed` |
+| 2026-12-01 | `src/i18n.ts`, Block „Paket 2“ | `daysWithGerman`, `daysHint`, `canDoTitle`, `canDoSub`, `canDoNow`, `canDoUpcoming`, `canDoNone`, `usedInLife`, `usedInLifeHint` |
+| 2026-12-01 | `src/content/m1–m5.json` | alle 19 `canDo.tr.uk` |
 | 2026-12-01 | `index.html` | `description`, `og:description`, `og:image:alt` (ukrainischer Teil) |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 

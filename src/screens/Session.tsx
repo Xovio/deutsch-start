@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { Item, Lang } from '../content/types';
+import type { CanDo, Item, Lang } from '../content/types';
 import { isProductive, quiz, randomKind, type Exercise, type QuizKind } from '../exercises';
 import { t } from '../i18n';
 import { speak, speechAvailable } from '../speech';
@@ -26,11 +26,13 @@ interface Props {
   initialQueue: Exercise[];
   pool: Item[];
   finishText: string;
+  /** Lessons only: the "Ich kann …" milestone shown on the finish screen. */
+  canDo?: CanDo;
   onFinish: (result: SessionResult) => void;
   onQuit: () => void;
 }
 
-export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, onQuit }: Props) {
+export function Session({ lang, slow, initialQueue, pool, finishText, canDo, onFinish, onQuit }: Props) {
   const [queue, setQueue] = useState(initialQueue);
   const [pos, setPos] = useState(0);
   /** Multiple-choice: id of the picked option. */
@@ -61,6 +63,16 @@ export function Session({ lang, slow, initialQueue, pool, finishText, onFinish, 
             <p className="finish-score">
               {t(lang, 'score')}: <strong>{right} / {all.length}</strong>
             </p>
+          )}
+          {canDo && (
+            <div className="finish-cando">
+              <span className="muted small">{t(lang, 'canDoNow')}</span>
+              <span className="finish-cando-row">
+                <De text={canDo.de} articles={false} className="cando-de" />
+                <SpeakButton text={canDo.de} lang={lang} slow={slow} />
+              </span>
+              <span>{canDo.tr[lang]}</span>
+            </div>
           )}
           <p>{finishText}</p>
           <button className="btn primary" onClick={() => onFinish({ firstTry })}>

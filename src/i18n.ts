@@ -173,6 +173,26 @@ const strings = {
     en: 'A free app for everyday German — no account, works offline.',
   },
   shareFailed: { uk: 'Не вдалося. Посилання:', en: 'That did not work. Link:' },
+
+  // --- Paket 2 (2026-12-01): „Ich kann …“ & Tage mit Deutsch. uk: NOCH NICHT GEGENGELESEN ---
+  daysWithGerman: { uk: 'Днів з німецькою', en: 'Days with German' },
+  daysHint: {
+    uk: 'Рахується кожен день, коли ви пройшли урок або повторення. Цей лічильник ніколи не обнуляється — перерви нормальні.',
+    en: 'Every day with a finished lesson or review counts. This counter never resets — breaks are fine.',
+  },
+  canDoTitle: { uk: 'Що я вже вмію', en: 'What I can do' },
+  canDoSub: { uk: 'Після кожного уроку ви вмієте щось нове для життя в Німеччині.', en: 'Each lesson gives you something new you can do in Germany.' },
+  canDoNow: { uk: 'Тепер ви вмієте:', en: 'Now you can:' },
+  canDoUpcoming: { uk: 'Попереду', en: 'Coming up' },
+  canDoNone: {
+    uk: 'Пройдіть перший урок — і тут з’явиться ваше перше «Ich kann …».',
+    en: 'Finish your first lesson and your first “Ich kann …” will appear here.',
+  },
+  usedInLife: { uk: 'Застосовано в житті', en: 'Used in real life' },
+  usedInLifeHint: {
+    uk: 'Спробували це в житті? Позначте — лише для себе. Це не обов’язково.',
+    en: 'Tried it in real life? Mark it — just for you. Completely optional.',
+  },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

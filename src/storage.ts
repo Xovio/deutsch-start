@@ -2,7 +2,7 @@ import type { Lang } from './content/types';
 import type { CardState } from './srs';
 
 const KEY = 'deutsch-start';
-const VERSION = 1;
+const VERSION = 2;
 
 export type Theme = 'system' | 'light' | 'dark';
 
@@ -17,12 +17,16 @@ export interface AppState {
   completedLessons: string[];
   /** Ids of knowledge articles the learner has opened. */
   readArticles: string[];
-  /** Local day (YYYY-MM-DD) of the last finished lesson/review – only used for a friendly greeting. */
+  /** Local day (YYYY-MM-DD) of the last finished lesson/review – for the greeting and the day counter. */
   lastActiveDay: string | null;
+  /** v2: Number of distinct days with a finished lesson/review/drill. Only ever grows – never reset by a break. */
+  daysWithGerman: number;
+  /** v2: Ids of can-do statements the learner has marked "used in real life". */
+  usedInLife: string[];
 }
 
 export function defaultState(): AppState {
-  return { version: VERSION, lang: null, slowSpeech: false, theme: 'system', cards: {}, completedLessons: [], readArticles: [], lastActiveDay: null };
+  return { version: VERSION, lang: null, slowSpeech: false, theme: 'system', cards: {}, completedLessons: [], readArticles: [], lastActiveDay: null, daysWithGerman: 0, usedInLife: [] };
 }
 
 /** Validates and migrates an unknown value into AppState. Returns null if unusable. */
@@ -30,8 +34,13 @@ export function parseState(raw: unknown): AppState | null {
   if (!raw || typeof raw !== 'object') return null;
   const r = raw as Partial<AppState>;
   if (typeof r.version !== 'number' || r.version > VERSION) return null;
-  // Future migrations go here: if (r.version === 1) { ...; r.version = 2 }
   const base = defaultState();
+  // v1 → v2: the day counter is new. We only know there was at least one active day if
+  // lastActiveDay is set, so start at 1 then – never pretend more history than we have.
+  const daysWithGerman =
+    r.version < 2
+      ? typeof r.lastActiveDay === 'string' ? 1 : 0
+      : typeof r.daysWithGerman === 'number' && r.daysWithGerman >= 0 ? Math.floor(r.daysWithGerman) : base.daysWithGerman;
   return {
     version: VERSION,
     lang: r.lang === 'uk' || r.lang === 'en' ? r.lang : base.lang,
@@ -41,6 +50,8 @@ export function parseState(raw: unknown): AppState | null {
     completedLessons: Array.isArray(r.completedLessons) ? r.completedLessons : base.completedLessons,
     readArticles: Array.isArray(r.readArticles) ? r.readArticles : base.readArticles,
     lastActiveDay: typeof r.lastActiveDay === 'string' ? r.lastActiveDay : base.lastActiveDay,
+    daysWithGerman,
+    usedInLife: Array.isArray(r.usedInLife) ? r.usedInLife.filter((x) => typeof x === 'string') : base.usedInLife,
   };
 }
 
@@ -85,4 +96,16 @@ export function daysSince(day: string | null): number | null {
   const then = new Date(y, m - 1, d).getTime();
   const [ty, tm, td] = today().split('-').map(Number);
   return Math.round((new Date(ty, tm - 1, td).getTime() - then) / 86400000);
+}
+
+/**
+ * Fields to merge into the state after a finished lesson, review or drill:
+ * remembers today and counts it once as a "day with German".
+ */
+export function markActive(state: AppState): Pick<AppState, 'lastActiveDay' | 'daysWithGerman'> {
+  const day = today();
+  return {
+    lastActiveDay: day,
+    daysWithGerman: state.lastActiveDay === day ? state.daysWithGerman : state.daysWithGerman + 1,
+  };
 }
