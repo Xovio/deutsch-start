@@ -127,6 +127,14 @@ export function Settings({ state, lang, update, go }: Props) {
         </section>
 
         <section className="card">
+          <h2>💬 {t(lang, 'fbTitle')}</h2>
+          <p className="muted">{t(lang, 'fbSettingsHint')}</p>
+          <button className="btn" onClick={() => go('/feedback')}>
+            {t(lang, 'fbOpen')} ›
+          </button>
+        </section>
+
+        <section className="card">
           <button
             className="btn danger"
             onClick={() => {

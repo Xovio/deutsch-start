@@ -31,4 +31,5 @@ Grundlagen, auf die sich Design- und Inhaltsentscheidungen stützen. Neue Featur
 | 12 | Optionaler Einstieg „Lateinische Schrift & deutsche Laute“ | ✅ 2026-12-01 (siehe Kurs, Übungen): Modul m0, verwechselbare Buchstaben, sch/ch/ei/ie/ü/ß, Minimalpaare zur Vokallänge im Hören-Übungstyp |
 | 13 | Mini-Missionen und Offline-Teilen | ✅ 2026-12-01 (siehe Fortschritt): Mission pro Lektion, Liste teilen, Spickzettel mit Dialog-Skript fürs Rollenspiel mit echter Person |
 | 14 | Verbreitung über Messenger und Kurse | 🟡 2026-12-01 technisch umgesetzt: Link-Vorschau, Messenger-Hinweis, „Offline bereit“, App teilen (siehe PWA & Deployment). A1/A2-Kennzeichnung der Module (`level`, siehe Kurs). Offen: Test auf echten Handys, Angebot in Kursen |
-| 15–20 | Später | offen |
+| 15–19 | Später | offen (Reihenfolge 2026-12-01 abgestimmt: 15, 16, 17, 18, 19) |
+| 20 | Ko-Design statt Analytics | ✅ 2026-12-01 (siehe Ko-Design): Rückmeldung, die die Nutzerin selbst abschickt, Export zum Gegenlesen, Warnung bei alten `asOf`-Daten, Gesprächsleitfaden. Offen: erste Testsitzung, Gegenlesen, Empfängeradresse |

@@ -20,7 +20,7 @@ Die App erklärt alles in der Sprache der Lernenden. Neue Erklärsprachen sollen
 > Hinweis: Schritte 4 und 5 sind noch Code-Änderungen. Ziel laut CLAUDE.md: Sprachliste zentral ableiten, sodass nur noch Inhaltsdateien nötig sind.
 
 ## Noch nicht gegengelesen (Ukrainisch)
-Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN` markiert, bis eine Muttersprachlerin sie geprüft hat. Nach dem Gegenlesen hier streichen und den Code-Kommentar entfernen.
+Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN` markiert, bis eine Muttersprachlerin sie geprüft hat. Nach dem Gegenlesen hier streichen und den Code-Kommentar entfernen. Tabelle zum Gegenlesen: `npm run export-uk` (siehe [Ko-Design](../ko-design/README.md)).
 
 | Seit | Wo | Texte |
 |---|---|---|
@@ -41,6 +41,7 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-01 | `src/i18n.ts`, Block „Paket 9“ | `slotChoose`, `levelLabel`, `levelHint` |
 | 2026-12-01 | `src/content/m3.json` | Lektion m3l5 (alle ukrainischen Texte, Titel, canDo, mission, Hinweise) |
 | 2026-12-01 | `src/content/m11.json` | alle ukrainischen Texte (besonders die Uhrzeiten „чверть на третю“, „за чверть друга“ prüfen) |
+| 2026-12-01 | `src/i18n.ts`, Block „Paket 10“ | alle `fb*`-Texte (Rückmeldung) |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 
 ## Offene Punkte & Ideen

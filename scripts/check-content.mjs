@@ -10,6 +10,17 @@ const errors = [];
 const ids = new Map();
 
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
+// Review dates: information that can change (laws, prices, offices) carries an "asOf" month.
+// Older than REVIEW_MONTHS → a warning (not an error), so someone re-checks it against official sources.
+const REVIEW_MONTHS = 6;
+const warnings = [];
+const checkAsOf = (where, asOf) => {
+  if (!/^\d{4}-\d{2}$/.test(asOf ?? '')) return err(where, 'asOf must look like "2026-12"');
+  const [y, m] = asOf.split('-').map(Number);
+  const now = new Date();
+  const age = (now.getFullYear() - y) * 12 + (now.getMonth() + 1 - m);
+  if (age > REVIEW_MONTHS) warnings.push(`${where}: asOf ${asOf} is ${age} months old – please re-check against official sources and update asOf`);
+};
 const checkTr = (where, tr) => {
   if (!tr || typeof tr !== 'object') return err(where, 'missing translations');
   for (const l of LANGS) if (typeof tr[l] !== 'string' || !tr[l].trim()) err(where, `missing "${l}" text`);
@@ -24,6 +35,7 @@ const files = readdirSync(dir).filter((f) => /^m\d+\.json$/.test(f)).sort((a, b)
 for (const file of files) {
   const m = JSON.parse(readFileSync(join(dir, file), 'utf8'));
   checkId(file, m.id);
+  if (m.asOf !== undefined) checkAsOf(`${file} asOf`, m.asOf);
   if (!LEVELS.includes(m.level)) err(file, `level must be one of ${LEVELS.join('/')} (CEFR), got "${m.level}"`);
   checkTr(`${file} title`, m.titleTr);
   checkTr(`${file} info.title`, m.info?.title);
@@ -103,7 +115,7 @@ for (const s of help.sections) {
 }
 
 const kb = JSON.parse(readFileSync(join(dir, 'knowledge.json'), 'utf8'));
-if (!/^\d{4}-\d{2}$/.test(kb.asOf ?? '')) err('knowledge', 'asOf must look like "2026-11"');
+checkAsOf('knowledge', kb.asOf);
 const cats = new Set(kb.categories.map((c) => c.id));
 kb.categories.forEach((c) => checkTr(`knowledge category ${c.id}`, c.title));
 for (const a of kb.articles) {
@@ -120,7 +132,7 @@ for (const a of kb.articles) {
 
 // "Brief verstehen": sample letters.
 const letters = JSON.parse(readFileSync(join(dir, 'letters.json'), 'utf8'));
-if (!/^\d{4}-\d{2}$/.test(letters.asOf ?? '')) err('letters', 'asOf must look like "2026-12"');
+checkAsOf('letters', letters.asOf);
 const checkPhrase = (where, p) => {
   if (!p.de?.trim()) err(where, 'missing German text');
   checkTr(where, p.tr);
@@ -219,6 +231,7 @@ for (const n of singular) {
 }
 if (process.argv.includes('--articles')) console.log(matches);
 
+if (warnings.length) console.warn(`Review due (${warnings.length}):\n- ` + warnings.join('\n- '));
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ` + errors.join('\n- '));
   process.exit(1);

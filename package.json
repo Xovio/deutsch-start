@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "node scripts/check-content.mjs && tsc --noEmit && vite build",
     "preview": "vite preview",
-    "check-content": "node scripts/check-content.mjs"
+    "check-content": "node scripts/check-content.mjs",
+    "export-uk": "node scripts/export-uk.mjs"
   },
   "keywords": [],
   "author": "",

@@ -297,6 +297,46 @@ const strings = {
     uk: 'A1 — перші прості фрази, A2 — коротка розмова на знайомі теми (рівні, як в інтеграційному курсі). Лише орієнтир.',
     en: 'A1: first simple phrases. A2: short conversations on familiar topics (levels as in the integration course). Just a guide.',
   },
+
+  // --- Paket 10 (2026-12-01): Rückmeldung (Ko-Design). uk: NOCH NICHT GEGENGELESEN ---
+  fbTitle: { uk: 'Відгук', en: 'Feedback' },
+  fbOpen: { uk: 'Поділитися відгуком', en: 'Give feedback' },
+  fbSettingsHint: {
+    uk: 'Що допомагає, що складно, чого бракує? Ваша думка робить застосунок кращим.',
+    en: 'What helps, what is hard, what is missing? Your opinion makes the app better.',
+  },
+  fbIntro: {
+    uk: 'Усі питання необов’язкові. Нічого не надсилається автоматично: ви бачите весь текст і самі вирішуєте, кому його надіслати — наприклад, людині, яка порадила вам застосунок.',
+    en: 'All questions are optional. Nothing is sent automatically: you see the whole text and decide yourself whom to send it to — for example, the person who recommended the app to you.',
+  },
+  fbEaseQ: { uk: 'Наскільки легко вам користуватися застосунком?', en: 'How easy is the app for you?' },
+  fbEaseEasy: { uk: 'Легко', en: 'Easy' },
+  fbEaseOk: { uk: 'Нормально', en: 'Okay' },
+  fbEaseHard: { uk: 'Складно', en: 'Hard' },
+  fbHelpQ: { uk: 'Що вам допомагає найбільше?', en: 'What helps you most?' },
+  fbHelpLessons: { uk: 'Уроки', en: 'Lessons' },
+  fbHelpSpeak: { uk: 'Говоріння вголос', en: 'Speaking aloud' },
+  fbHelpReview: { uk: 'Повторення', en: 'Review' },
+  fbHelpHelp: { uk: 'Швидка допомога', en: 'Quick help' },
+  fbHelpKnowledge: { uk: 'Статті про Німеччину', en: 'Articles about Germany' },
+  fbHelpLetters: { uk: 'Листи й e-mail', en: 'Letters & email' },
+  fbHelpArticles: { uk: 'der/die/das', en: 'der/die/das' },
+  fbTextQ: { uk: 'Що було складно або чого бракує?', en: 'What was difficult or what is missing?' },
+  fbTextHint: {
+    uk: 'Можна писати будь-якою мовою. Будь ласка, не пишіть особистих даних (ім’я, адресу, номер документа).',
+    en: 'You can write in any language. Please don’t include personal data (name, address, document number).',
+  },
+  fbWithInfo: {
+    uk: 'Додати коротку інформацію: мову, кількість пройдених уроків і днів з німецькою',
+    en: 'Add short info: language, number of finished lessons and days with German',
+  },
+  fbPreview: { uk: 'Цей текст буде надіслано:', en: 'This text will be sent:' },
+  fbEmpty: { uk: 'Оберіть відповідь або напишіть кілька слів.', en: 'Choose an answer or write a few words.' },
+  fbSend: { uk: 'Надіслати або скопіювати', en: 'Send or copy' },
+  fbPrivacy: {
+    uk: 'Відгук ніде не зберігається і не надсилається без вас.',
+    en: 'Feedback is not stored anywhere and never sent without you.',
+  },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

@@ -81,6 +81,8 @@ export interface Module {
   icon: string;
   /** CEFR level the module roughly corresponds to – orientation for learners and course teachers. */
   level: Level;
+  /** Month the module's changeable facts (tickets, offices) were last checked, e.g. "2026-12". */
+  asOf?: string;
   /** Optional module (e.g. alphabet & sounds): not suggested as "next lesson", marked in the list. */
   optional?: boolean;
   title: string; // German title

@@ -48,6 +48,7 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 | Sprachausgabe | [docs/features/sprachausgabe](docs/features/sprachausgabe/README.md) | `src/speech.ts` |
 | Erklärsprachen, UI-Texte | [docs/features/mehrsprachigkeit](docs/features/mehrsprachigkeit/README.md) | `src/i18n.ts`, `src/content/types.ts` |
 | Offline, Installation, Deploy | [docs/features/pwa-deployment](docs/features/pwa-deployment/README.md) | `vite.config.ts`, `.github/workflows/deploy.yml` |
+| Ko-Design, Rückmeldung, Ukrainisch gegenlesen, Prüftermine (`asOf`) | [docs/features/ko-design](docs/features/ko-design/README.md) | `src/screens/Feedback.tsx`, `scripts/export-uk.mjs` |
 | Grundlagen-Recherche | [docs/research](docs/research/README.md) | – |
 
 Neues Feature → eigenen Ordner unter `docs/features/` mit der Vorlage aus [docs/README.md](docs/README.md) anlegen und hier in die Tabelle eintragen.

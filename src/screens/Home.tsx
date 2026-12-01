@@ -212,6 +212,10 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
           })}
         </div>
 
+        <button className="link-hint center" onClick={() => go('/feedback')}>
+          <span aria-hidden>💬</span> {t(lang, 'fbOpen')}
+        </button>
+
         <OfflineStatus lang={lang} />
       </main>
     </div>
