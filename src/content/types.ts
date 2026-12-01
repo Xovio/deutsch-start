@@ -100,3 +100,27 @@ export interface KnowledgeContent {
   categories: { id: string; title: Tr }[];
   articles: KnowledgeArticle[];
 }
+
+export type Article = 'der' | 'die' | 'das';
+
+/**
+ * A rule of thumb for guessing a noun's article from its ending.
+ * The rule with an empty `article` and no `endings` is the special compound-word rule.
+ */
+export interface ArticleRule {
+  id: string;
+  article: Article | '';
+  /** Lower-case endings, e.g. ["ung", "heit"]. */
+  endings: string[];
+  /** "always": no known exceptions (checked against the course); "mostly": has exceptions. */
+  strength: 'always' | 'mostly';
+  text: Tr;
+}
+
+export interface ArticleContent {
+  /** Course items that are plurals (always "die") – left out of the article drill. */
+  plural: string[];
+  intro: Tr;
+  tips: { id: string; text: Tr }[];
+  rules: ArticleRule[];
+}

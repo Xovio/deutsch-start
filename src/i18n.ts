@@ -127,6 +127,23 @@ const strings = {
     uk: 'Добре, що Ви тут. Почніть спокійно — кілька слів уже допоможуть.',
     en: 'Good to see you. Start gently — a few words already help.',
   },
+  articlesTitle: { uk: 'Артиклі: der, die, das', en: 'Articles: der, die, das' },
+  articlesSub: {
+    uk: 'Тренування артиклів з підказками для запам’ятовування',
+    en: 'Practise articles with memory tricks',
+  },
+  articlesDue: { uk: 'чекають на повторення', en: 'ready for review' },
+  articlesPractice: { uk: 'Тренувати', en: 'Practise' },
+  articlesTips: { uk: 'Як запам’ятати', en: 'How to remember' },
+  articlesRules: { uk: 'Підказки за закінченням', en: 'Clues from the ending' },
+  ruleAlways: { uk: 'майже завжди', en: 'almost always' },
+  ruleMostly: { uk: 'часто', en: 'often' },
+  whichArticle: { uk: 'Який артикль?', en: 'Which article?' },
+  exception: { uk: 'Виняток', en: 'Exception' },
+  finishedArticles: {
+    uk: 'Артиклі, які ще не вийшли, повернуться сюди для повторення.',
+    en: 'Articles you missed will come back here for review.',
+  },
   disclaimer: {
     uk: 'Інформація для орієнтації, не юридична консультація.',
     en: 'Information for orientation, not legal advice.',

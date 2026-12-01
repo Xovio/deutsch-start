@@ -1,0 +1,123 @@
+{
+  "plural": ["m2l4-tabletten", "m4l1-eier", "m4l1-kartoffeln", "m4l3-oeffnungszeiten", "m5l2-nebenkosten"],
+  "intro": {
+    "uk": "Кожен німецький іменник має рід: der (чоловічий), die (жіночий) або das (середній). Рід часто не можна вгадати, тому слово завжди треба вчити разом з артиклем. Але є закінчення та правила, які дуже допомагають.",
+    "en": "Every German noun has a gender: der (masculine), die (feminine) or das (neuter). You often can't guess it, so always learn a noun together with its article. But some endings and rules help a lot."
+  },
+  "tips": [
+    {
+      "id": "art-t-colors",
+      "text": {
+        "uk": "У цьому застосунку der — синій, die — червоний, das — зелений. Уявляйте слово в його кольорі: синій ключ (der Schlüssel), червона квартира (die Wohnung), зелене вікно (das Fenster).",
+        "en": "In this app der is blue, die is red, das is green. Picture each word in its colour: a blue key (der Schlüssel), a red flat (die Wohnung), a green window (das Fenster)."
+      }
+    },
+    {
+      "id": "art-t-always",
+      "text": {
+        "uk": "Вчіть не «Wohnung», а «die Wohnung». Вимовляйте слово вголос завжди разом з артиклем.",
+        "en": "Don't learn “Wohnung”, learn “die Wohnung”. Always say the word out loud together with its article."
+      }
+    },
+    {
+      "id": "art-t-own-language",
+      "text": {
+        "uk": "Українська теж має три роди, але вони часто не збігаються з німецькими: das Mädchen (дівчина), die Sonne (сонце), der Löffel (ложка). Не переносьте рід з української.",
+        "en": "If your language has genders, don't transfer them – German often differs: das Mädchen (girl) is neuter, die Sonne (sun) is feminine."
+      }
+    },
+    {
+      "id": "art-t-plural",
+      "text": {
+        "uk": "У множині артикль завжди die: die Eier, die Tabletten, die Nebenkosten.",
+        "en": "In the plural the article is always die: die Eier, die Tabletten, die Nebenkosten."
+      }
+    },
+    {
+      "id": "art-t-people",
+      "text": {
+        "uk": "Люди: чоловіки — der, жінки — die. Жіноча форма на -in завжди має die: der Vermieter → die Vermieterin, der Nachbar → die Nachbarin.",
+        "en": "People: men are der, women are die. The female form ending in -in is always die: der Vermieter → die Vermieterin, der Nachbar → die Nachbarin."
+      }
+    },
+    {
+      "id": "art-t-time",
+      "text": {
+        "uk": "Дні тижня, місяці та пори року — завжди der: der Montag, der Mai, der Winter.",
+        "en": "Days of the week, months and seasons are always der: der Montag, der Mai, der Winter."
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "art-r-compound",
+      "article": "",
+      "endings": [],
+      "strength": "always",
+      "text": {
+        "uk": "Складені слова: артикль визначає останнє слово. die Miete → die Kaltmiete, das Amt → das Bürgeramt, das Zimmer → das Schlafzimmer.",
+        "en": "Compound words: the last word decides the article. die Miete → die Kaltmiete, das Amt → das Bürgeramt, das Zimmer → das Schlafzimmer."
+      }
+    },
+    {
+      "id": "art-r-ung",
+      "article": "die",
+      "endings": ["ung", "heit", "keit", "schaft"],
+      "strength": "always",
+      "text": {
+        "uk": "Слова на -ung, -heit, -keit, -schaft завжди мають die: die Wohnung, die Anmeldung, die Staatsangehörigkeit. Таких слів дуже багато в листах від установ.",
+        "en": "Words ending in -ung, -heit, -keit, -schaft are always die: die Wohnung, die Anmeldung, die Staatsangehörigkeit. Official letters are full of them."
+      }
+    },
+    {
+      "id": "art-r-ion",
+      "article": "die",
+      "endings": ["ion", "tät", "ie"],
+      "strength": "always",
+      "text": {
+        "uk": "Слова на -ion, -tät, -ie майже завжди мають die: die Kaution, die Universität, die Kopie.",
+        "en": "Words ending in -ion, -tät, -ie are almost always die: die Kaution, die Universität, die Kopie."
+      }
+    },
+    {
+      "id": "art-r-chen",
+      "article": "das",
+      "endings": ["chen", "lein"],
+      "strength": "always",
+      "text": {
+        "uk": "Зменшувальні слова на -chen і -lein завжди мають das — навіть das Mädchen (дівчина).",
+        "en": "Diminutives ending in -chen and -lein are always das – even das Mädchen (girl)."
+      }
+    },
+    {
+      "id": "art-r-um",
+      "article": "das",
+      "endings": ["um", "ment"],
+      "strength": "mostly",
+      "text": {
+        "uk": "Слова на -um і -ment здебільшого мають das: das Datum, das Dokument, das Medikament.",
+        "en": "Words ending in -um and -ment are mostly das: das Datum, das Dokument, das Medikament."
+      }
+    },
+    {
+      "id": "art-r-ling",
+      "article": "der",
+      "endings": ["ling", "ismus"],
+      "strength": "always",
+      "text": {
+        "uk": "Слова на -ling і -ismus завжди мають der: der Frühling, der Tourismus.",
+        "en": "Words ending in -ling and -ismus are always der: der Frühling, der Tourismus."
+      }
+    },
+    {
+      "id": "art-r-e",
+      "article": "die",
+      "endings": ["e"],
+      "strength": "mostly",
+      "text": {
+        "uk": "Приблизно 9 з 10 слів на -e мають die: die Miete, die Kasse, die Apotheke. Винятки треба запам’ятати: der Käse, der Name, das Auge, das Gemüse.",
+        "en": "About 9 in 10 words ending in -e are die: die Miete, die Kasse, die Apotheke. Learn the exceptions: der Käse, der Name, das Auge, das Gemüse."
+      }
+    }
+  ]
+}

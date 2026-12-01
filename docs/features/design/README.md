@@ -1,5 +1,5 @@
 # Design & Theme
-**Stand:** 2026-11-30 · **Status:** live
+**Stand:** 2026-12-01 · **Status:** live
 
 ## Zweck
 Ruhiges, freundliches, gut lesbares Design. Grün als Markenfarbe (Lieblingsfarbe der ersten Testnutzerin). Heller und dunkler Modus.
@@ -28,7 +28,7 @@ Ziel: Kontrast ≥ 4,5 : 1 (WCAG AA) für Text. **Geprüft 2026-11-30:** alle Te
 - **Dark Mode:** kein reines Schwarz, entsättigtes Grün, große gesättigte Flächen vermeiden.
 - Touch-Ziele ≥ 44 px, Basis-Schrift 17 px, `prefers-reduced-motion` respektiert.
 - Sprachauswahl ohne Flaggen, nur Eigenbezeichnung („Українська“, „English“). Flaggen stehen für Staaten, nicht Sprachen, und Windows zeigt nur Buchstaben.
-- **Artikelfarben:** `der` blau, `die` rot, `das` grün (`De`-Komponente, CSS `--art-*`). Nicht in Antwortoptionen, dort würden sie mit Richtig/Falsch-Farben konkurrieren.
+- **Artikelfarben:** `der` blau, `die` rot, `das` grün (`De`-Komponente, CSS `--art-*`). Nicht in Antwortoptionen, dort würden sie mit Richtig/Falsch-Farben konkurrieren. Ausnahme: die drei Knöpfe im [Artikeltraining](../artikel/README.md), dort ist die Farbe selbst die Merkhilfe (✓/✗ bleiben zusätzlich).
 - Deutscher Text ist mit `lang="de"` ausgezeichnet (WCAG 3.1.2, Screenreader).
 - **Vertrauen sichtbar:** 🔒-Hinweis „Kein Konto, nichts verlässt das Handy, keine Behörde“ in Onboarding und Einstellungen. Stand-Datum oben in jedem Wissensartikel.
 - **Trauma-sensibel:** keine Kriegs-, Sirenen-, Uniform- oder Fluchtmotive. Fehler- und Rückkehr-Texte freundlich, ohne Schuld.

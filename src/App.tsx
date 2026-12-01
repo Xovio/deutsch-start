@@ -14,6 +14,8 @@ import { Session, type SessionResult } from './screens/Session';
 import { Help } from './screens/Help';
 import { Settings } from './screens/Settings';
 import { KnowledgeArticleView, KnowledgeList } from './screens/Knowledge';
+import { ArticleDrill, ArticlesHome } from './screens/Articles';
+import { pickArticleSession } from './articles';
 
 const REVIEW_LIMIT = 20;
 
@@ -138,6 +140,27 @@ export function App() {
         />
       );
     return <KnowledgeList state={state} lang={lang} go={go} />;
+  }
+
+  if (route === 'artikel') {
+    if (param === 'ueben')
+      return (
+        <ArticleDrill
+          key="artikel"
+          lang={lang}
+          slow={state.slowSpeech}
+          nouns={pickArticleSession(state.cards)}
+          onQuit={() => go('/artikel')}
+          onFinish={(firstTry) => {
+            const cards = { ...state.cards };
+            // Choosing the article *is* recalling it, so it counts as productive.
+            for (const [key, grade] of Object.entries(firstTry)) cards[key] = answer(cards[key] ?? newCard(), grade, true);
+            update({ ...state, cards, lastActiveDay: today() });
+            go('/artikel');
+          }}
+        />
+      );
+    return <ArticlesHome state={state} lang={lang} go={go} />;
   }
 
   if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;
