@@ -131,6 +131,31 @@ const strings = {
     uk: 'Інформація для орієнтації, не юридична консультація.',
     en: 'Information for orientation, not legal advice.',
   },
+
+  // --- Paket 1 (2026-12-01): Messenger, Offline, Teilen. uk: NOCH NICHT GEGENGELESEN ---
+  inAppTitle: { uk: 'Відкрийте у браузері', en: 'Open in your browser' },
+  inAppText: {
+    uk: 'Ви відкрили додаток у месенджері. Тут прогрес може загубитися, а встановити додаток не можна. Натисніть меню (⋮ або …) і виберіть «Відкрити в браузері» — або скопіюйте посилання.',
+    en: 'You opened the app inside a messenger. Progress may get lost here and the app cannot be installed. Tap the menu (⋮ or …) and choose “Open in browser” — or copy the link.',
+  },
+  copyLink: { uk: 'Скопіювати посилання', en: 'Copy link' },
+  linkCopied: { uk: 'Посилання скопійовано.', en: 'Link copied.' },
+  gotIt: { uk: 'Зрозуміло', en: 'Got it' },
+  noStorage: {
+    uk: 'У цьому браузері прогрес не зберігається. Спробуйте відкрити додаток у Chrome або Safari.',
+    en: 'This browser does not save your progress. Try opening the app in Chrome or Safari.',
+  },
+  offlineReady: { uk: 'Готово до роботи офлайн — працює і без інтернету.', en: 'Ready offline — works without internet too.' },
+  shareApp: { uk: 'Порадити додаток', en: 'Recommend the app' },
+  shareAppHint: {
+    uk: 'Надішліть посилання друзям — наприклад, у Telegram, Viber чи WhatsApp.',
+    en: 'Send the link to friends — for example via Telegram, Viber or WhatsApp.',
+  },
+  shareAppText: {
+    uk: 'Безкоштовний додаток для німецької в повсякденному житті — без реєстрації, працює офлайн.',
+    en: 'A free app for everyday German — no account, works offline.',
+  },
+  shareFailed: { uk: 'Не вдалося. Посилання:', en: 'That did not work. Link:' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

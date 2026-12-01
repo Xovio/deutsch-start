@@ -4,6 +4,7 @@ import { t } from '../i18n';
 import { LEARNED_BOX } from '../srs';
 import { daysSince, type AppState } from '../storage';
 import { Header } from '../components';
+import { EnvNotice, OfflineStatus } from '../components/EnvNotice';
 
 interface Props {
   state: AppState;
@@ -42,6 +43,8 @@ export function Home({ state, lang, dueCount, go }: Props) {
       <main className="content">
         <p className="greeting">{t(lang, welcomeBack ? 'welcomeBack' : 'greeting')}</p>
         {welcomeBack && <p className="muted welcome-sub">{t(lang, 'welcomeBackSub')}</p>}
+
+        <EnvNotice lang={lang} />
 
         {/* One obvious next step: reduces decisions, keeps the path linear. */}
         {next ? (
@@ -125,6 +128,8 @@ export function Home({ state, lang, dueCount, go }: Props) {
             );
           })}
         </div>
+
+        <OfflineStatus lang={lang} />
       </main>
     </div>
   );

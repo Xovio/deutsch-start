@@ -3,6 +3,8 @@ import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import { defaultState, exportState, parseState, type AppState } from '../storage';
 import { Header } from '../components';
+import { OfflineStatus } from '../components/EnvNotice';
+import { APP_URL, shareApp } from '../env';
 
 interface Props {
   state: AppState;
@@ -14,6 +16,7 @@ interface Props {
 export function Settings({ state, lang, update, go }: Props) {
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<string | null>(null);
+  const [shareMsg, setShareMsg] = useState<'copied' | 'failed' | null>(null);
 
   const onImport = async (file: File) => {
     try {
@@ -96,6 +99,26 @@ export function Settings({ state, lang, update, go }: Props) {
         </section>
 
         <section className="card">
+          <h2>{t(lang, 'shareApp')}</h2>
+          <p className="muted">{t(lang, 'shareAppHint')}</p>
+          <button
+            className="btn"
+            onClick={async () => {
+              const r = await shareApp(t(lang, 'appName'), t(lang, 'shareAppText'));
+              setShareMsg(r === 'shared' ? null : r);
+            }}
+          >
+            📤 {t(lang, 'shareApp')}
+          </button>
+          {shareMsg === 'copied' && <p className="small">✓ {t(lang, 'linkCopied')}</p>}
+          {shareMsg === 'failed' && (
+            <p className="small">
+              {t(lang, 'shareFailed')} <span className="select-all">{APP_URL}</span>
+            </p>
+          )}
+        </section>
+
+        <section className="card">
           <button
             className="btn danger"
             onClick={() => {
@@ -111,6 +134,7 @@ export function Settings({ state, lang, update, go }: Props) {
           <span>{t(lang, 'privacy')}</span>
         </p>
         <p className="muted small center">{t(lang, 'about')}</p>
+        <OfflineStatus lang={lang} />
       </main>
     </div>
   );

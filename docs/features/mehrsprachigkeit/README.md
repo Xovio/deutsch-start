@@ -1,5 +1,5 @@
 # Mehrsprachigkeit
-**Stand:** 2026-11-30 · **Status:** live (uk, en)
+**Stand:** 2026-12-01 · **Status:** live (uk, en)
 
 ## Zweck
 Die App erklärt alles in der Sprache der Lernenden. Neue Erklärsprachen sollen ohne Umbau hinzukommen.
@@ -18,6 +18,15 @@ Die App erklärt alles in der Sprache der Lernenden. Neue Erklärsprachen sollen
 5. Bei RTL-Sprachen (Arabisch, Farsi): `dir="rtl"` setzen und Layout prüfen.
 
 > Hinweis: Schritte 4 und 5 sind noch Code-Änderungen. Ziel laut CLAUDE.md: Sprachliste zentral ableiten, sodass nur noch Inhaltsdateien nötig sind.
+
+## Noch nicht gegengelesen (Ukrainisch)
+Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN` markiert, bis eine Muttersprachlerin sie geprüft hat. Nach dem Gegenlesen hier streichen und den Code-Kommentar entfernen.
+
+| Seit | Wo | Texte |
+|---|---|---|
+| 2026-12-01 | `src/i18n.ts`, Block „Paket 1“ | `inAppTitle`, `inAppText`, `copyLink`, `linkCopied`, `gotIt`, `noStorage`, `offlineReady`, `shareApp`, `shareAppHint`, `shareAppText`, `shareFailed` |
+| 2026-12-01 | `index.html` | `description`, `og:description`, `og:image:alt` (ukrainischer Teil) |
+| 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 
 ## Offene Punkte & Ideen
 - Sprachliste zentralisieren (Onboarding/Settings/parseState aus `LANGS` + Anzeigenamen ableiten).

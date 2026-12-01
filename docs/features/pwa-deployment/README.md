@@ -1,14 +1,30 @@
 # PWA & Deployment
-**Stand:** 2026-11-30 · **Status:** live
+**Stand:** 2026-12-01 · **Status:** live · **In Messenger-Browsern auf echten Handys getestet:** nein (Checkliste unten)
 
 ## Zweck
-Die App läuft im Browser, lässt sich auf den Homescreen legen und funktioniert offline. Kostenloses Hosting.
+Die App läuft im Browser, lässt sich auf den Homescreen legen und funktioniert offline. Kostenloses Hosting. Der Link soll sich gut per Messenger teilen lassen, denn so kommt er bei der Zielgruppe an.
 
 ## Wie es funktioniert
-- `vite-plugin-pwa` (`vite.config.ts`): Manifest, Service Worker (Workbox, `generateSW`), `registerType: 'autoUpdate'`. Alle Assets inkl. JSON werden vorab gecacht.
+- `vite-plugin-pwa` (`vite.config.ts`): Manifest, Service Worker (Workbox, `generateSW`), `registerType: 'autoUpdate'`. Alle Assets inkl. JSON werden vorab gecacht, **außer `og-image.png`** (braucht nur der Messenger).
+- Icons: `icon.svg`, PNG 192/512, `icon-maskable-512.png` (Motiv in der sicheren Zone), `apple-touch-icon.png` (180 px).
 - `base: './'`: relative Pfade, funktioniert unter `/deutsch-start/`.
 - Routing über Hash (`#/…`), dadurch keine Server-Konfiguration nötig.
 - Updates: Neue Version wird beim nächsten Öffnen geladen und spätestens beim übernächsten aktiv.
+
+### Link-Vorschau (Telegram, WhatsApp, Viber)
+- Open-Graph-Tags in `index.html`: Titel, Beschreibung (deutsch + ukrainisch), `og:image` mit **absoluter** URL `https://xovio.github.io/deutsch-start/og-image.png`, 1200×630, 26 KB (WhatsApp lädt nur Bilder bis ca. 300 KB).
+- Wichtiges steht in der Bildmitte, weil manche Apps quadratisch zuschneiden.
+- Die PNGs erzeugt `scripts/make-images.ps1` (Windows, `System.Drawing`, ohne Abhängigkeiten). Nach Änderungen am Motiv neu ausführen:
+  `powershell -ExecutionPolicy Bypass -File scripts/make-images.ps1` (Datei muss UTF-8 **mit BOM** bleiben, sonst kaputte Umlaute/Kyrillisch).
+- Messenger cachen Vorschauen. Nach einer Änderung in Telegram über @WebpageBot aktualisieren, Facebook/WhatsApp über den Sharing Debugger.
+
+### Messenger-Browser, Offline-Status, Teilen (`src/env.ts`, `src/components/EnvNotice.tsx`)
+- `isInAppBrowser()`: Heuristik über den User-Agent (Telegram, WhatsApp, Viber, Facebook, Instagram, Android-WebView `; wv)`, iOS-WebView ohne `Safari/`). Installierte PWA zählt nie als In-App.
+- Auf der Startseite erscheint dann ein ruhiger Hinweis: „Im Browser öffnen“, Button **Link kopieren** und **Verstanden** (bleibt für die Sitzung ausgeblendet, `sessionStorage`).
+- `storageWorks()`: Wenn `localStorage` nicht schreibbar ist, zeigt die Startseite statt dessen „Fortschritt wird hier nicht gespeichert“.
+- `useOfflineReady()`: Sobald ein Service Worker aktiv ist (= alles gecacht), steht unten auf Start und in den Einstellungen „✓ Offline bereit“. Im Dev-Server gibt es keinen Service Worker, also auch keine Anzeige, zum Testen `npm run build && npm run preview`.
+- Einstellungen → **App weiterempfehlen**: `navigator.share` mit App-Link; ohne Share-Funktion wird kopiert, und wenn auch das scheitert, wird der Link zum Markieren angezeigt.
+- `copyText()` hat einen Fallback über eine versteckte Textarea, weil die Clipboard-API in WebViews oft blockiert ist.
 
 ## Deployment
 - Repo: https://github.com/Xovio/deutsch-start (öffentlich)
@@ -18,16 +34,34 @@ Die App läuft im Browser, lässt sich auf den Homescreen legen und funktioniert
 
 ## Lokal
 ```
-npm run dev      # http://localhost:5173 (Preview-Konfiguration in .claude/launch.json)
+npm run dev      # http://localhost:5173 (Preview-Konfiguration "dev" in .claude/launch.json)
 npm run build
-npm run preview  # Produktions-Build inkl. Service Worker testen
+npm run preview  # Produktions-Build inkl. Service Worker, Port 4173 (Konfiguration "preview")
 ```
 
+## Checkliste: Test in Messenger-Browsern (auf echtem Handy)
+Link `https://xovio.github.io/deutsch-start/` sich selbst schicken, jeweils in **Telegram, WhatsApp, Viber**, auf Android und wenn möglich iPhone:
+1. **Vorschau:** Erscheinen Bild, Titel und Beschreibung im Chat?
+2. **Öffnen** im eingebauten Browser: Lädt die App? Erscheint der Hinweis „Im Browser öffnen“?
+3. **Link kopieren** im Hinweis: Lässt sich der Link danach in Chrome/Safari einfügen?
+4. **Menü → Im Browser öffnen** (⋮ bzw. …): Klappt das, und ist der Hinweis dort weg?
+5. **Lernen** im eingebauten Browser: eine Lektion machen, Messenger schließen, Link erneut öffnen. Ist der Fortschritt noch da? (Wenn nicht: Hinweistext ist berechtigt.)
+6. **Ton:** Spielt „Anhören“ etwas ab? Wenn nicht, erscheint der Hinweis „Kein deutscher Ton“, und Hörübungen fallen weg?
+7. **Offline:** In Chrome/Safari einmal öffnen, „✓ Offline bereit“ abwarten, Flugmodus an, App neu öffnen.
+8. **Teilen** in den Einstellungen: Öffnet sich das Teilen-Menü des Handys?
+
+Ergebnisse hier eintragen (Gerät, App, OK/Problem).
+
 ## Dateien
-`vite.config.ts`, `.github/workflows/deploy.yml`, `index.html`, `public/`
+`vite.config.ts`, `.github/workflows/deploy.yml`, `index.html`, `public/`, `scripts/make-images.ps1`, `src/env.ts`, `src/components/EnvNotice.tsx`
 
 ## Offene Punkte & Ideen
-- PNG-Icons (192/512) und Apple-Touch-Icon ergänzen.
+- Checkliste oben auf echten Handys durchgehen (Telegram, WhatsApp, Viber).
 - Installationshinweis in der App („Zum Startbildschirm hinzufügen“), besonders für iOS.
+- App in Integrationskursen und Beratungsstellen als Begleitmaterial anbieten, Module mit A1/A2 kennzeichnen (Rest von Recherche-Empfehlung 14).
 - Später: Store-App per Capacitor.
 - Eigene Domain?
+
+## Verlauf
+- 2026-11-30: PWA, GitHub-Pages-Deploy.
+- 2026-12-01: Link-Vorschau (Open Graph, `og-image.png`), PNG-/Maskable-/Apple-Icons, Hinweis für Messenger-Browser, Anzeige „Offline bereit“, „App weiterempfehlen“ (Recherche-Empfehlung 14, technischer Teil).
