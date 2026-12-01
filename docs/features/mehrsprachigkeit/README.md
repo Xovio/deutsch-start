@@ -40,6 +40,7 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-01 | `index.html` | `description`, `og:description`, `og:image:alt` (ukrainischer Teil) |
 | 2026-12-01 | `src/i18n.ts`, Block „Paket 9“ | `slotChoose`, `levelLabel`, `levelHint` |
 | 2026-12-01 | `src/content/m3.json` | Lektion m3l5 (alle ukrainischen Texte, Titel, canDo, mission, Hinweise) |
+| 2026-12-01 | `src/content/m11.json` | alle ukrainischen Texte (besonders die Uhrzeiten „чверть на третю“, „за чверть друга“ prüfen) |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 
 ## Offene Punkte & Ideen

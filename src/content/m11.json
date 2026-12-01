@@ -1,0 +1,680 @@
+{
+  "id": "m11",
+  "icon": "🚌",
+  "level": "A1",
+  "title": "Unterwegs",
+  "titleTr": {
+    "uk": "У дорозі",
+    "en": "Getting around"
+  },
+  "info": {
+    "title": {
+      "uk": "Громадський транспорт у Німеччині",
+      "en": "Public transport in Germany"
+    },
+    "paragraphs": [
+      {
+        "uk": "Автобус, трамвай (Straßenbahn), метро (U-Bahn) і міська електричка (S-Bahn) зазвичай належать до одного місцевого транспортного об’єднання (Verkehrsverbund). Один квиток часто діє в усіх цих видах транспорту у своїй зоні. У багатьох містах квиток треба купити до посадки — в автоматі, у застосунку або в кіоску. У деяких автобусах його можна купити у водія.",
+        "en": "Buses, trams (Straßenbahn), the underground (U-Bahn) and city trains (S-Bahn) usually belong to one local transport association (Verkehrsverbund). One ticket often works on all of them within its zone. In many cities you buy the ticket before boarding — at a machine, in an app or at a kiosk. On some buses you can buy one from the driver."
+      },
+      {
+        "uk": "Deutschlandticket — це місячний проїзний за передплатою (Abo). Він діє в усьому місцевому і регіональному транспорті Німеччини: автобус, трамвай, U-Bahn, S-Bahn і регіональні поїзди (RE, RB). У швидкісних поїздах ICE, IC і EC він не діє. Квиток іменний, зазвичай у телефоні або на чип-картці. Ціна час від часу змінюється — актуальну ціну і правила скасування дивіться на deutschlandticket.de або у вашого перевізника. У деяких містах є дешевші соціальні квитки (Sozialticket) — запитайте в міській адміністрації або в Jobcenter.",
+        "en": "The Deutschlandticket is a monthly pass by subscription (Abo). It is valid on all local and regional public transport in Germany: buses, trams, U-Bahn, S-Bahn and regional trains (RE, RB). It is not valid on long-distance trains (ICE, IC, EC). The ticket is personal, usually on your phone or a chip card. The price changes from time to time — check the current price and cancellation rules on deutschlandticket.de or with your transport company. Some cities offer cheaper social tickets (Sozialticket) — ask at the city administration or the Jobcenter."
+      },
+      {
+        "uk": "Квитки іноді перевіряють. Контролери часто вдягнені у звичайний одяг і показують службове посвідчення. Без дійсного квитка доведеться заплатити підвищену плату — навіть якщо ви просто забули квиток. Тримайте квиток або заряджений телефон під рукою.",
+        "en": "Tickets are checked from time to time. Inspectors often wear normal clothes and show an ID card. Without a valid ticket you have to pay an increased fare — even if you simply forgot it. Keep your ticket or a charged phone at hand."
+      },
+      {
+        "uk": "Розклад висить на кожній зупинці (табличка з великою літерою H). Застосунок вашого перевізника або DB Navigator показують запізнення в реальному часі. Поїзди й автобуси іноді запізнюються або скасовуються — це звичайна річ, не ваша помилка.",
+        "en": "The timetable hangs at every stop (sign with a large H). Your transport company’s app or DB Navigator show delays in real time. Trains and buses are sometimes late or cancelled — that’s normal, not your fault."
+      },
+      {
+        "uk": "Стан: грудень 2026. Це лише орієнтир; актуальні правила — у вашого перевізника.",
+        "en": "As of December 2026. For orientation only; current rules are with your transport company."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m11l1",
+      "title": "Bus & Bahn",
+      "titleTr": {
+        "uk": "Автобус і поїзд",
+        "en": "Bus & train"
+      },
+      "canDo": {
+        "id": "cando-m11l1",
+        "de": "Ich kann sagen, wie ich fahre, und nach dem richtigen Bus fragen.",
+        "tr": {
+          "uk": "Я можу сказати, чим я їду, і запитати про потрібний автобус.",
+          "en": "I can say how I travel and ask which bus to take."
+        }
+      },
+      "mission": {
+        "id": "mission-m11l1",
+        "de": "Fährt dieser Bus zum Bahnhof?",
+        "tr": {
+          "uk": "Подивіться на найближчу зупинку: знайдіть табличку з літерою H, назву зупинки і номери ліній. Якщо хочете — запитайте водія: «Fährt dieser Bus zum Bahnhof?»",
+          "en": "Look at the nearest stop: find the sign with the H, the name of the stop and the line numbers. If you like, ask the driver: “Fährt dieser Bus zum Bahnhof?”"
+        }
+      },
+      "items": [
+        {
+          "id": "m11l1-haltestelle",
+          "de": "die Haltestelle",
+          "tr": {
+            "uk": "зупинка",
+            "en": "the stop (bus, tram)"
+          }
+        },
+        {
+          "id": "m11l1-bus",
+          "de": "der Bus",
+          "tr": {
+            "uk": "автобус",
+            "en": "the bus"
+          }
+        },
+        {
+          "id": "m11l1-strassenbahn",
+          "de": "die Straßenbahn",
+          "tr": {
+            "uk": "трамвай",
+            "en": "the tram"
+          }
+        },
+        {
+          "id": "m11l1-ubahn",
+          "de": "die U-Bahn",
+          "tr": {
+            "uk": "метро",
+            "en": "the underground (subway)"
+          },
+          "note": {
+            "uk": "S-Bahn — міська електричка. U-Bahn є лише у великих містах.",
+            "en": "S-Bahn is the city train. Only big cities have a U-Bahn."
+          }
+        },
+        {
+          "id": "m11l1-bahnhof",
+          "de": "der Bahnhof",
+          "tr": {
+            "uk": "вокзал",
+            "en": "the (train) station"
+          }
+        },
+        {
+          "id": "m11l1-gleis",
+          "de": "das Gleis",
+          "tr": {
+            "uk": "колія, платформа",
+            "en": "the platform (track)"
+          }
+        },
+        {
+          "id": "m11l1-mit-bus",
+          "de": "Ich fahre mit dem Bus.",
+          "slot": "dem Bus",
+          "tr": {
+            "uk": "Я їду автобусом.",
+            "en": "I’m going by bus."
+          },
+          "note": {
+            "uk": "Після «mit» артикль змінюється: der Bus → mit dem Bus, der Zug → mit dem Zug, die U-Bahn → mit der U-Bahn.",
+            "en": "After “mit” the article changes: der Bus → mit dem Bus, der Zug → mit dem Zug, die U-Bahn → mit der U-Bahn."
+          }
+        },
+        {
+          "id": "m11l1-mit-ubahn",
+          "de": "Ich fahre mit der U-Bahn.",
+          "slot": "der U-Bahn",
+          "tr": {
+            "uk": "Я їду на метро.",
+            "en": "I’m going by underground."
+          }
+        },
+        {
+          "id": "m11l1-mit-zug",
+          "de": "Ich fahre mit dem Zug.",
+          "slot": "dem Zug",
+          "tr": {
+            "uk": "Я їду поїздом.",
+            "en": "I’m going by train."
+          }
+        },
+        {
+          "id": "m11l1-faehrt",
+          "de": "Fährt dieser Bus zum Bahnhof?",
+          "tr": {
+            "uk": "Цей автобус їде до вокзалу?",
+            "en": "Does this bus go to the station?"
+          }
+        },
+        {
+          "id": "m11l1-umsteigen",
+          "de": "Wo muss ich umsteigen?",
+          "tr": {
+            "uk": "Де мені робити пересадку?",
+            "en": "Where do I have to change?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11l2",
+      "title": "Fahrkarten & Deutschlandticket",
+      "titleTr": {
+        "uk": "Квитки і Deutschlandticket",
+        "en": "Tickets & Deutschlandticket"
+      },
+      "canDo": {
+        "id": "cando-m11l2",
+        "de": "Ich kann eine Fahrkarte kaufen und fragen, ob mein Ticket gilt.",
+        "tr": {
+          "uk": "Я можу купити квиток і запитати, чи діє мій квиток.",
+          "en": "I can buy a ticket and ask whether my ticket is valid."
+        }
+      },
+      "mission": {
+        "id": "mission-m11l2",
+        "de": "Wo kann ich eine Fahrkarte kaufen?",
+        "tr": {
+          "uk": "Подивіться на квитковий автомат на зупинці або вокзалі: на ньому часто можна обрати іншу мову. Скажіть уголос: «Wo kann ich eine Fahrkarte kaufen?»",
+          "en": "Have a look at a ticket machine at a stop or station: you can often choose another language. Say out loud: “Wo kann ich eine Fahrkarte kaufen?”"
+        }
+      },
+      "items": [
+        {
+          "id": "m11l2-fahrkarte",
+          "de": "die Fahrkarte",
+          "tr": {
+            "uk": "квиток",
+            "en": "the ticket"
+          },
+          "note": {
+            "uk": "Ще кажуть «das Ticket» або «der Fahrschein».",
+            "en": "People also say “das Ticket” or “der Fahrschein”."
+          }
+        },
+        {
+          "id": "m11l2-automat",
+          "de": "der Fahrkartenautomat",
+          "tr": {
+            "uk": "квитковий автомат",
+            "en": "the ticket machine"
+          }
+        },
+        {
+          "id": "m11l2-dticket",
+          "de": "das Deutschlandticket",
+          "tr": {
+            "uk": "Deutschlandticket (місячний проїзний)",
+            "en": "the Deutschlandticket (monthly pass)"
+          },
+          "note": {
+            "uk": "Діє в місцевому і регіональному транспорті по всій Німеччині, але не в ICE/IC/EC. Ціна змінюється — актуальну дивіться на офіційному сайті.",
+            "en": "Valid on local and regional transport all over Germany, but not on ICE/IC/EC. The price changes — check the official website."
+          }
+        },
+        {
+          "id": "m11l2-abo",
+          "de": "das Abo",
+          "tr": {
+            "uk": "передплата, абонемент",
+            "en": "the subscription"
+          }
+        },
+        {
+          "id": "m11l2-kontrolle",
+          "de": "die Fahrkartenkontrolle",
+          "tr": {
+            "uk": "перевірка квитків",
+            "en": "the ticket inspection"
+          }
+        },
+        {
+          "id": "m11l2-gueltig",
+          "de": "gültig",
+          "tr": {
+            "uk": "дійсний",
+            "en": "valid"
+          }
+        },
+        {
+          "id": "m11l2-wokaufen",
+          "de": "Wo kann ich eine Fahrkarte kaufen?",
+          "tr": {
+            "uk": "Де можна купити квиток?",
+            "en": "Where can I buy a ticket?"
+          }
+        },
+        {
+          "id": "m11l2-einmal",
+          "de": "Einmal zum Hauptbahnhof, bitte.",
+          "tr": {
+            "uk": "Один квиток до головного вокзалу, будь ласка.",
+            "en": "One ticket to the main station, please."
+          },
+          "note": {
+            "uk": "Hauptbahnhof (Hbf) — головний вокзал міста.",
+            "en": "Hauptbahnhof (Hbf) is the main station of a city."
+          }
+        },
+        {
+          "id": "m11l2-habedticket",
+          "de": "Ich habe ein Deutschlandticket.",
+          "tr": {
+            "uk": "У мене є Deutschlandticket.",
+            "en": "I have a Deutschlandticket."
+          }
+        },
+        {
+          "id": "m11l2-gilt",
+          "de": "Gilt mein Ticket auch für den Zug?",
+          "tr": {
+            "uk": "Мій квиток діє і в поїзді?",
+            "en": "Is my ticket valid for the train too?"
+          }
+        },
+        {
+          "id": "m11l2-handy",
+          "de": "Ich habe das Ticket im Handy.",
+          "tr": {
+            "uk": "Квиток у мене в телефоні.",
+            "en": "I have the ticket on my phone."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11l3",
+      "title": "Nach dem Weg fragen",
+      "titleTr": {
+        "uk": "Запитати дорогу",
+        "en": "Asking the way"
+      },
+      "canDo": {
+        "id": "cando-m11l3",
+        "de": "Ich kann nach dem Weg fragen und einfache Wegbeschreibungen verstehen.",
+        "tr": {
+          "uk": "Я можу запитати дорогу і зрозуміти прості пояснення, куди йти.",
+          "en": "I can ask the way and understand simple directions."
+        }
+      },
+      "mission": {
+        "id": "mission-m11l3",
+        "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+        "tr": {
+          "uk": "Коли будете в місті, запитайте когось дорогу німецькою — навіть якщо ви її знаєте. Це гарна практика без ризику.",
+          "en": "Next time you are in town, ask someone the way in German — even if you know it. Good practice with no risk."
+        }
+      },
+      "items": [
+        {
+          "id": "m11l3-zumbahnhof",
+          "de": "Wie komme ich zum Bahnhof?",
+          "slot": "zum Bahnhof",
+          "tr": {
+            "uk": "Як мені дістатися до вокзалу?",
+            "en": "How do I get to the station?"
+          },
+          "note": {
+            "uk": "zu + dem = zum (der, das), zu + der = zur (die): zum Bahnhof, zum Rathaus, zur Apotheke.",
+            "en": "zu + dem = zum (der, das), zu + der = zur (die): zum Bahnhof, zum Rathaus, zur Apotheke."
+          }
+        },
+        {
+          "id": "m11l3-zurapotheke",
+          "de": "Wie komme ich zur Apotheke?",
+          "slot": "zur Apotheke",
+          "tr": {
+            "uk": "Як мені дістатися до аптеки?",
+            "en": "How do I get to the pharmacy?"
+          }
+        },
+        {
+          "id": "m11l3-zumrathaus",
+          "de": "Wie komme ich zum Rathaus?",
+          "slot": "zum Rathaus",
+          "tr": {
+            "uk": "Як мені дістатися до ратуші?",
+            "en": "How do I get to the town hall?"
+          }
+        },
+        {
+          "id": "m11l3-geradeaus",
+          "de": "geradeaus",
+          "tr": {
+            "uk": "прямо",
+            "en": "straight ahead"
+          }
+        },
+        {
+          "id": "m11l3-links",
+          "de": "links",
+          "tr": {
+            "uk": "ліворуч",
+            "en": "left"
+          }
+        },
+        {
+          "id": "m11l3-rechts",
+          "de": "rechts",
+          "tr": {
+            "uk": "праворуч",
+            "en": "right"
+          }
+        },
+        {
+          "id": "m11l3-ecke",
+          "de": "um die Ecke",
+          "tr": {
+            "uk": "за рогом",
+            "en": "around the corner"
+          }
+        },
+        {
+          "id": "m11l3-gegenueber",
+          "de": "gegenüber",
+          "tr": {
+            "uk": "навпроти",
+            "en": "opposite"
+          }
+        },
+        {
+          "id": "m11l3-weit",
+          "de": "Ist das weit?",
+          "tr": {
+            "uk": "Це далеко?",
+            "en": "Is it far?"
+          }
+        },
+        {
+          "id": "m11l3-zufuss",
+          "de": "Kann ich zu Fuß gehen?",
+          "tr": {
+            "uk": "Туди можна дійти пішки?",
+            "en": "Can I walk there?"
+          }
+        },
+        {
+          "id": "m11l3-verlaufen",
+          "de": "Ich habe mich verlaufen.",
+          "tr": {
+            "uk": "Я заблукав(ла).",
+            "en": "I’m lost."
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "На вулиці: як дійти до аптеки",
+          "en": "In the street: the way to the pharmacy"
+        },
+        "partner": "Passantin",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Kann ich Ihnen helfen?",
+            "tr": {
+              "uk": "Вам допомогти?",
+              "en": "Can I help you?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ja, bitte. Wie komme ich zur Apotheke?",
+            "tr": {
+              "uk": "Так, будь ласка. Як мені дістатися до аптеки?",
+              "en": "Yes, please. How do I get to the pharmacy?"
+            },
+            "wrong": [
+              "Ja, bitte. Ich habe ein Paket für Sie.",
+              "Nein, ich fahre mit dem Bus."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Gehen Sie hier geradeaus und dann links.",
+            "tr": {
+              "uk": "Ідіть тут прямо, а потім ліворуч.",
+              "en": "Go straight ahead here and then left."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Geradeaus und dann links. Ist das weit?",
+            "tr": {
+              "uk": "Прямо, а потім ліворуч. Це далеко?",
+              "en": "Straight ahead and then left. Is it far?"
+            },
+            "wrong": [
+              "Rechts und dann geradeaus. Was kostet das?",
+              "Wo muss ich umsteigen?"
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Nein, nur fünf Minuten zu Fuß. Die Apotheke ist gegenüber vom Supermarkt.",
+            "tr": {
+              "uk": "Ні, лише п’ять хвилин пішки. Аптека навпроти супермаркету.",
+              "en": "No, only five minutes on foot. The pharmacy is opposite the supermarket."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Vielen Dank!",
+            "tr": {
+              "uk": "Щиро дякую!",
+              "en": "Thank you very much!"
+            },
+            "wrong": [
+              "Ich weiß es nicht.",
+              "Das ist ein Notfall."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Gern geschehen!",
+            "tr": {
+              "uk": "Нема за що!",
+              "en": "You’re welcome!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "m11l4",
+      "title": "Uhrzeit & Fahrplan",
+      "titleTr": {
+        "uk": "Котра година і розклад",
+        "en": "Time & timetable"
+      },
+      "canDo": {
+        "id": "cando-m11l4",
+        "de": "Ich kann nach der Uhrzeit fragen und verstehen, wann mein Bus fährt.",
+        "tr": {
+          "uk": "Я можу запитати, котра година, і зрозуміти, коли їде мій автобус.",
+          "en": "I can ask the time and understand when my bus leaves."
+        }
+      },
+      "mission": {
+        "id": "mission-m11l4",
+        "de": "Wie spät ist es?",
+        "tr": {
+          "uk": "Сьогодні щоразу, коли дивитеся на годинник, скажіть час німецькою: «Es ist …».",
+          "en": "Today, every time you look at a clock, say the time in German: “Es ist …”."
+        }
+      },
+      "items": [
+        {
+          "id": "m11l4-wiespaet",
+          "de": "Wie spät ist es?",
+          "tr": {
+            "uk": "Котра година?",
+            "en": "What time is it?"
+          }
+        },
+        {
+          "id": "m11l4-dreiuhr",
+          "de": "Es ist drei Uhr.",
+          "slot": "drei Uhr",
+          "tr": {
+            "uk": "Зараз третя година (3:00).",
+            "en": "It’s three o’clock (3:00)."
+          }
+        },
+        {
+          "id": "m11l4-halbvier",
+          "de": "Es ist halb vier.",
+          "slot": "halb vier",
+          "tr": {
+            "uk": "Зараз пів на четверту (3:30).",
+            "en": "It’s half past three (3:30)."
+          },
+          "note": {
+            "uk": "Увага: «halb vier» — це 3:30, а не 4:30. Так само, як українське «пів на четверту».",
+            "en": "Careful: “halb vier” is 3:30, not 4:30 — literally “half to four”."
+          }
+        },
+        {
+          "id": "m11l4-viertelnach",
+          "de": "Es ist Viertel nach zwei.",
+          "slot": "Viertel nach zwei",
+          "tr": {
+            "uk": "Зараз чверть на третю (2:15).",
+            "en": "It’s quarter past two (2:15)."
+          }
+        },
+        {
+          "id": "m11l4-viertelvor",
+          "de": "Es ist Viertel vor zwei.",
+          "slot": "Viertel vor zwei",
+          "tr": {
+            "uk": "Зараз за чверть друга (1:45).",
+            "en": "It’s quarter to two (1:45)."
+          }
+        },
+        {
+          "id": "m11l4-naechsterbus",
+          "de": "Wann fährt der nächste Bus?",
+          "tr": {
+            "uk": "Коли їде наступний автобус?",
+            "en": "When does the next bus leave?"
+          }
+        },
+        {
+          "id": "m11l4-inzehn",
+          "de": "In zehn Minuten.",
+          "tr": {
+            "uk": "Через десять хвилин.",
+            "en": "In ten minutes."
+          }
+        },
+        {
+          "id": "m11l4-fahrplan",
+          "de": "der Fahrplan",
+          "tr": {
+            "uk": "розклад руху",
+            "en": "the timetable"
+          }
+        },
+        {
+          "id": "m11l4-verspaetung",
+          "de": "Der Zug hat Verspätung.",
+          "tr": {
+            "uk": "Поїзд запізнюється.",
+            "en": "The train is late."
+          }
+        },
+        {
+          "id": "m11l4-faelltaus",
+          "de": "Der Bus fällt aus.",
+          "tr": {
+            "uk": "Автобус скасовано.",
+            "en": "The bus is cancelled."
+          }
+        },
+        {
+          "id": "m11l4-puenktlich",
+          "de": "pünktlich",
+          "tr": {
+            "uk": "вчасно, пунктуально",
+            "en": "on time, punctual"
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "На зупинці: коли приїде автобус?",
+          "en": "At the stop: when is the bus coming?"
+        },
+        "partner": "Passant",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Warten Sie auch auf den Bus Nummer sieben?",
+            "tr": {
+              "uk": "Ви теж чекаєте на автобус номер сім?",
+              "en": "Are you waiting for bus number seven too?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ja. Wann fährt der nächste Bus?",
+            "tr": {
+              "uk": "Так. Коли їде наступний автобус?",
+              "en": "Yes. When does the next bus leave?"
+            },
+            "wrong": [
+              "Ja. Ich habe Kopfschmerzen.",
+              "Nein, ich wohne im zweiten Stock."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Normalerweise um halb vier. Aber heute hat er Verspätung.",
+            "tr": {
+              "uk": "Зазвичай о пів на четверту. Але сьогодні він запізнюється.",
+              "en": "Usually at half past three. But today it’s late."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Wie spät ist es jetzt?",
+            "tr": {
+              "uk": "Котра зараз година?",
+              "en": "What time is it now?"
+            },
+            "wrong": [
+              "Wie heißen Sie?",
+              "Was kostet das?"
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Es ist Viertel vor vier. Ah, da kommt der Bus!",
+            "tr": {
+              "uk": "Зараз за чверть четверта. О, ось і автобус!",
+              "en": "It’s quarter to four. Ah, here comes the bus!"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Super, danke!",
+            "tr": {
+              "uk": "Чудово, дякую!",
+              "en": "Great, thanks!"
+            },
+            "wrong": [
+              "Der Bus fällt aus.",
+              "Bitte unterschreiben Sie hier."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
