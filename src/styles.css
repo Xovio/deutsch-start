@@ -418,3 +418,24 @@ button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
 .plan-strip > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; gap: 2px; }
 .plan-prompt p { margin: 0 0 10px; }
 .screen .btn.danger { margin-top: 8px; }
+
+/* Brief verstehen */
+.letter-paper { display: flex; flex-direction: column; gap: 2px; margin: 8px 0 14px; padding: 14px 12px; border-radius: 6px; background: #fffef8; color: #1f1f1f; border: 1px solid #d9d4c3; box-shadow: var(--shadow); font-family: Georgia, 'Times New Roman', serif; }
+:root[data-theme='dark'] .letter-paper { background: #f1ede0; }
+.letter-part { display: flex; gap: 10px; align-items: flex-start; width: 100%; min-height: 44px; padding: 8px; border: 2px solid transparent; border-radius: 8px; background: transparent; color: inherit; font: inherit; font-size: 0.92rem; text-align: left; cursor: pointer; }
+.letter-part.current { border-color: #1e7a46; background: #e1f2e7; }
+.letter-part.seen { opacity: 0.75; }
+.letter-num { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: #1e7a46; color: #fff; font-family: system-ui, sans-serif; font-size: 0.8rem; font-weight: 700; }
+.letter-text { white-space: pre-line; }
+.letter-explain h2 { margin: 4px 0 8px; }
+.letter-words { margin: 0 0 12px; padding-left: 18px; }
+.letter-words li { margin: 4px 0; }
+.letter-todo { padding-left: 20px; }
+.letter-todo li { margin: 6px 0; }
+
+/* E-Mail schreiben */
+.email-draft { margin: 0 0 14px; padding: 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); }
+.email-subject { padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid var(--border); font-weight: 600; }
+.email-line { margin: 0 0 10px; white-space: pre-line; }
+.email-line.placeholder { color: var(--muted); }
+.writing-option { white-space: pre-line; text-align: left; }

@@ -33,6 +33,8 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-01 | `src/content/plan.json` | `action`, `reminderTitle`, alle `anchors` |
 | 2026-12-01 | `src/content/m6.json`, `m7.json` | alle ukrainischen Texte (Einträge, Hinweise, Dialoge, „Gut zu wissen“, canDo, mission) |
 | 2026-12-01 | `src/content/help.json` | Gruppe `h-kind` (h40–h45) |
+| 2026-12-01 | `src/i18n.ts`, Block „Paket 6“ | alle `letter*`, `writing*`, `tryOther` |
+| 2026-12-01 | `src/content/letters.json`, `writing.json` | alle ukrainischen Texte |
 | 2026-12-01 | `index.html` | `description`, `og:description`, `og:image:alt` (ukrainischer Teil) |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 

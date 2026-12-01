@@ -1,0 +1,445 @@
+{
+  "tasks": [
+    {
+      "id": "mail-arzt",
+      "icon": "🩺",
+      "title": {
+        "uk": "Скасувати запис до лікаря",
+        "en": "Cancel a doctor’s appointment"
+      },
+      "situation": {
+        "uk": "У вас запис до лікаря у вівторок о 10:00, але ваш син захворів, і ви мусите бути вдома. Напишіть практиці e-mail: скасуйте запис і попросіть новий.",
+        "en": "You have a doctor’s appointment on Tuesday at 10 am, but your son is ill and you have to stay at home. Email the practice: cancel and ask for a new appointment."
+      },
+      "subject": "Absage: Termin am Dienstag um 10 Uhr",
+      "steps": [
+        {
+          "id": "anrede",
+          "label": {
+            "uk": "Звертання",
+            "en": "Greeting"
+          },
+          "options": [
+            {
+              "de": "Sehr geehrte Damen und Herren,",
+              "ok": true,
+              "why": {
+                "uk": "Якщо ви не знаєте, хто прочитає лист, — це стандартне ввічливе звертання.",
+                "en": "If you don’t know who will read it, this is the standard polite greeting."
+              }
+            },
+            {
+              "de": "Hallo Leute!",
+              "ok": false,
+              "why": {
+                "uk": "Занадто фамільярно для практики.",
+                "en": "Too casual for a doctor’s practice."
+              }
+            },
+            {
+              "de": "Lieber Doktor,",
+              "ok": false,
+              "why": {
+                "uk": "«Lieber» — для знайомих людей. Тут краще нейтрально.",
+                "en": "“Lieber” is for people you know. Neutral is better here."
+              }
+            }
+          ]
+        },
+        {
+          "id": "grund",
+          "label": {
+            "uk": "Причина",
+            "en": "Reason"
+          },
+          "options": [
+            {
+              "de": "leider kann ich meinen Termin am Dienstag um 10 Uhr nicht wahrnehmen. Mein Sohn ist krank.",
+              "ok": true,
+              "why": {
+                "uk": "Дата, час і причина — коротко. Після звертання з комою речення починається з малої літери.",
+                "en": "Date, time and reason — short. After the greeting with a comma, the sentence starts lower case."
+              }
+            },
+            {
+              "de": "ich komme nicht.",
+              "ok": false,
+              "why": {
+                "uk": "Занадто коротко: незрозуміло, який запис і чому.",
+                "en": "Too short: it’s unclear which appointment and why."
+              }
+            },
+            {
+              "de": "leider habe ich am Dienstag keine Lust.",
+              "ok": false,
+              "why": {
+                "uk": "«keine Lust» — «немає бажання». Так про запис до лікаря не пишуть.",
+                "en": "“keine Lust” means “don’t feel like it”. Not something to write to a doctor."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bitte",
+          "label": {
+            "uk": "Прохання",
+            "en": "Request"
+          },
+          "options": [
+            {
+              "de": "Können Sie mir bitte einen neuen Termin geben?",
+              "ok": true,
+              "why": {
+                "uk": "Ввічливе запитання з «bitte».",
+                "en": "A polite question with “bitte”."
+              }
+            },
+            {
+              "de": "Geben Sie mir sofort einen neuen Termin!",
+              "ok": false,
+              "why": {
+                "uk": "Наказовий тон звучить грубо.",
+                "en": "The commanding tone sounds rude."
+              }
+            },
+            {
+              "de": "Ich möchte einen Termin beim Bürgeramt.",
+              "ok": false,
+              "why": {
+                "uk": "Це інша установа.",
+                "en": "That’s a different office."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gruss",
+          "label": {
+            "uk": "Завершення",
+            "en": "Closing"
+          },
+          "options": [
+            {
+              "de": "Mit freundlichen Grüßen\nOlena Kovalenko",
+              "ok": true,
+              "why": {
+                "uk": "Стандартне завершення офіційного листа і ваше ім’я.",
+                "en": "The standard closing for a formal email plus your name."
+              }
+            },
+            {
+              "de": "Tschüss!",
+              "ok": false,
+              "why": {
+                "uk": "Розмовне прощання — для друзів.",
+                "en": "A casual goodbye — for friends."
+              }
+            },
+            {
+              "de": "Liebe Grüße und Küsse",
+              "ok": false,
+              "why": {
+                "uk": "Так пишуть родині, а не практиці.",
+                "en": "That’s for family, not a practice."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mail-kita",
+      "icon": "🎒",
+      "title": {
+        "uk": "Повідомити садочок про хворобу",
+        "en": "Tell the daycare your child is ill"
+      },
+      "situation": {
+        "uk": "Ваша донька Софія захворіла і сьогодні не прийде в садочок. Напишіть вихователькі, пані Шмідт.",
+        "en": "Your daughter Sofia is ill and won’t come to daycare today. Write to her nursery teacher, Ms Schmidt."
+      },
+      "subject": "Sofia ist heute krank",
+      "steps": [
+        {
+          "id": "anrede",
+          "label": {
+            "uk": "Звертання",
+            "en": "Greeting"
+          },
+          "options": [
+            {
+              "de": "Liebe Frau Schmidt,",
+              "ok": true,
+              "why": {
+                "uk": "У садочку часто пишуть «Liebe Frau …» — дружньо, але ввічливо. «Sehr geehrte Frau Schmidt» теж правильно.",
+                "en": "Daycare emails often use “Liebe Frau …” — friendly but polite. “Sehr geehrte Frau Schmidt” is also correct."
+              }
+            },
+            {
+              "de": "Hallo Schmidt,",
+              "ok": false,
+              "why": {
+                "uk": "Без «Frau» звучить грубо.",
+                "en": "Without “Frau” it sounds rude."
+              }
+            },
+            {
+              "de": "Sehr geehrte Herren,",
+              "ok": false,
+              "why": {
+                "uk": "Пані Шмідт — жінка, і звертання неповне.",
+                "en": "Ms Schmidt is a woman, and the greeting is incomplete."
+              }
+            }
+          ]
+        },
+        {
+          "id": "grund",
+          "label": {
+            "uk": "Причина",
+            "en": "Reason"
+          },
+          "options": [
+            {
+              "de": "Sofia ist heute krank und kann nicht in die Kita kommen. Sie hat Fieber.",
+              "ok": true,
+              "why": {
+                "uk": "Хто, що сталося і що вона не прийде — все є.",
+                "en": "Who, what happened and that she won’t come — it’s all there."
+              }
+            },
+            {
+              "de": "Sofia kommt heute nicht, weil.",
+              "ok": false,
+              "why": {
+                "uk": "Речення обірване: після «weil» потрібна причина.",
+                "en": "The sentence is cut off: “weil” needs a reason after it."
+              }
+            },
+            {
+              "de": "Sofia ist heute krank und kommt in die Kita.",
+              "ok": false,
+              "why": {
+                "uk": "Суперечність: хвора, але приходить?",
+                "en": "A contradiction: ill, but coming?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bitte",
+          "label": {
+            "uk": "Прохання",
+            "en": "Request"
+          },
+          "options": [
+            {
+              "de": "Ich melde mich, wenn sie wieder gesund ist.",
+              "ok": true,
+              "why": {
+                "uk": "Коротко: ви дасте знати, коли вона одужає.",
+                "en": "Short: you’ll let them know when she is well again."
+              }
+            },
+            {
+              "de": "Bitte rufen Sie sofort einen Krankenwagen.",
+              "ok": false,
+              "why": {
+                "uk": "Це для екстрених випадків, не для садочка.",
+                "en": "That’s for emergencies, not for daycare."
+              }
+            },
+            {
+              "de": "Ich melde mich, wenn sie wieder krank ist.",
+              "ok": false,
+              "why": {
+                "uk": "Ви хотіли сказати «gesund» — здорова.",
+                "en": "You meant “gesund” — well."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gruss",
+          "label": {
+            "uk": "Завершення",
+            "en": "Closing"
+          },
+          "options": [
+            {
+              "de": "Viele Grüße\nOlena Kovalenko",
+              "ok": true,
+              "why": {
+                "uk": "У садочку «Viele Grüße» звучить природно.",
+                "en": "“Viele Grüße” sounds natural for daycare."
+              }
+            },
+            {
+              "de": "Hochachtungsvoll",
+              "ok": false,
+              "why": {
+                "uk": "Дуже старомодно й надто офіційно — і без імені.",
+                "en": "Very old-fashioned and too formal — and no name."
+              }
+            },
+            {
+              "de": "Bis bald, Schatz!",
+              "ok": false,
+              "why": {
+                "uk": "Так пишуть коханій людині.",
+                "en": "That’s for your partner."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mail-vermieter",
+      "icon": "🔧",
+      "title": {
+        "uk": "Попросити про ремонт",
+        "en": "Ask for a repair"
+      },
+      "situation": {
+        "uk": "У ванній крапає кран. Напишіть орендодавцю, панові Бекеру, і попросіть відремонтувати.",
+        "en": "The tap in the bathroom is dripping. Write to your landlord, Mr Becker, and ask for a repair."
+      },
+      "subject": "Reparatur: Wasserhahn im Bad",
+      "steps": [
+        {
+          "id": "anrede",
+          "label": {
+            "uk": "Звертання",
+            "en": "Greeting"
+          },
+          "options": [
+            {
+              "de": "Sehr geehrter Herr Becker,",
+              "ok": true,
+              "why": {
+                "uk": "Для чоловіка: «Sehr geehrter Herr» — із закінченням -r.",
+                "en": "For a man: “Sehr geehrter Herr” — with the ending -r."
+              }
+            },
+            {
+              "de": "Sehr geehrte Herr Becker,",
+              "ok": false,
+              "why": {
+                "uk": "Для чоловіка потрібно «geehrter» (з -r).",
+                "en": "For a man it must be “geehrter” (with -r)."
+              }
+            },
+            {
+              "de": "Hi Becker,",
+              "ok": false,
+              "why": {
+                "uk": "Занадто фамільярно для орендодавця.",
+                "en": "Too casual for a landlord."
+              }
+            }
+          ]
+        },
+        {
+          "id": "grund",
+          "label": {
+            "uk": "Причина",
+            "en": "Reason"
+          },
+          "options": [
+            {
+              "de": "in meiner Wohnung (Hauptstraße 5, 2. Stock) tropft der Wasserhahn im Bad.",
+              "ok": true,
+              "why": {
+                "uk": "Адреса і що саме зламалося — орендодавець одразу розуміє.",
+                "en": "Address and what exactly is broken — the landlord understands at once."
+              }
+            },
+            {
+              "de": "in meiner Wohnung ist alles kaputt.",
+              "ok": false,
+              "why": {
+                "uk": "Занадто загально: незрозуміло, що ремонтувати.",
+                "en": "Too vague: it’s unclear what to repair."
+              }
+            },
+            {
+              "de": "in meiner Wohnung tropft der Wasserhahn im Supermarkt.",
+              "ok": false,
+              "why": {
+                "uk": "Кран у ванній, а не в супермаркеті.",
+                "en": "The tap is in the bathroom, not the supermarket."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bitte",
+          "label": {
+            "uk": "Прохання",
+            "en": "Request"
+          },
+          "options": [
+            {
+              "de": "Können Sie das bitte bald reparieren lassen? Ich bin vormittags zu Hause.",
+              "ok": true,
+              "why": {
+                "uk": "Прохання і коли вас можна застати вдома.",
+                "en": "The request and when you are at home."
+              }
+            },
+            {
+              "de": "Reparieren Sie das!",
+              "ok": false,
+              "why": {
+                "uk": "Наказ звучить грубо.",
+                "en": "An order sounds rude."
+              }
+            },
+            {
+              "de": "Können Sie mir bitte die Kaution geben?",
+              "ok": false,
+              "why": {
+                "uk": "Це інша тема — застава.",
+                "en": "That’s a different topic — the deposit."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gruss",
+          "label": {
+            "uk": "Завершення",
+            "en": "Closing"
+          },
+          "options": [
+            {
+              "de": "Mit freundlichen Grüßen\nOlena Kovalenko",
+              "ok": true,
+              "why": {
+                "uk": "Стандартне завершення і ваше ім’я.",
+                "en": "The standard closing and your name."
+              }
+            },
+            {
+              "de": "Ciao!",
+              "ok": false,
+              "why": {
+                "uk": "Розмовне — не для орендодавця.",
+                "en": "Casual — not for a landlord."
+              }
+            },
+            {
+              "de": "Danke für nichts.",
+              "ok": false,
+              "why": {
+                "uk": "Неввічливо і саркастично.",
+                "en": "Rude and sarcastic."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

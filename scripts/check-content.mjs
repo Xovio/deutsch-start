@@ -93,6 +93,52 @@ for (const a of kb.articles) {
   for (const s of a.sources ?? []) if (!/^https:\/\//.test(s.url)) err(w, `source must be https: ${s.url}`);
 }
 
+// "Brief verstehen": sample letters.
+const letters = JSON.parse(readFileSync(join(dir, 'letters.json'), 'utf8'));
+if (!/^\d{4}-\d{2}$/.test(letters.asOf ?? '')) err('letters', 'asOf must look like "2026-12"');
+const checkPhrase = (where, p) => {
+  if (!p.de?.trim()) err(where, 'missing German text');
+  checkTr(where, p.tr);
+};
+for (const l of letters.letters) {
+  const w = `letter ${l.id}`;
+  checkId(w, l.id);
+  checkTr(`${w} title`, l.title);
+  checkTr(`${w} summary`, l.summary);
+  if (!l.parts?.length) err(w, 'needs parts');
+  const partIds = new Set();
+  for (const p of l.parts ?? []) {
+    if (partIds.has(p.id)) err(w, `duplicate part id "${p.id}"`);
+    partIds.add(p.id);
+    if (!p.de?.trim()) err(`${w} ${p.id}`, 'missing German text');
+    checkTr(`${w} ${p.id} label`, p.label);
+    checkTr(`${w} ${p.id} explain`, p.explain);
+    (p.words ?? []).forEach((x, i) => checkPhrase(`${w} ${p.id} words[${i}]`, x));
+  }
+  (l.todo ?? []).forEach((x, i) => checkTr(`${w} todo[${i}]`, x));
+  (l.phrases ?? []).forEach((x, i) => checkPhrase(`${w} phrases[${i}]`, x));
+}
+
+// "E-Mail schreiben": exactly one right option per step, every option explained.
+const writing = JSON.parse(readFileSync(join(dir, 'writing.json'), 'utf8'));
+for (const task of writing.tasks) {
+  const w = `writing ${task.id}`;
+  checkId(w, task.id);
+  checkTr(`${w} title`, task.title);
+  checkTr(`${w} situation`, task.situation);
+  if (!task.subject?.trim()) err(w, 'missing German subject');
+  if ((task.steps ?? []).length < 3) err(w, 'needs at least 3 steps');
+  for (const s of task.steps ?? []) {
+    checkTr(`${w} ${s.id} label`, s.label);
+    if (s.options.filter((o) => o.ok).length !== 1) err(`${w} ${s.id}`, 'needs exactly one ok option');
+    if (s.options.length < 2) err(`${w} ${s.id}`, 'needs at least 2 options');
+    s.options.forEach((o, i) => {
+      if (!o.de?.trim()) err(`${w} ${s.id} option ${i}`, 'missing German text');
+      checkTr(`${w} ${s.id} option ${i} why`, o.why);
+    });
+  }
+}
+
 // If-then plan suggestions.
 const plan = JSON.parse(readFileSync(join(dir, 'plan.json'), 'utf8'));
 checkTr('plan action', plan.action);

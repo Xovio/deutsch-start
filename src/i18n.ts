@@ -247,6 +247,41 @@ const strings = {
   planPromptBtn: { uk: 'Скласти план', en: 'Make a plan' },
   notNow: { uk: 'Не зараз', en: 'Not now' },
   planHome: { uk: 'Ваш план', en: 'Your plan' },
+
+  // --- Paket 6 (2026-12-01): Brief verstehen & E-Mail schreiben. uk: NOCH NICHT GEGENGELESEN ---
+  lettersTitle: { uk: 'Розуміти листи', en: 'Understanding letters' },
+  lettersSub: { uk: 'Офіційні листи крок за кроком', en: 'Official letters step by step' },
+  lettersIntro: {
+    uk: 'Листи від установ мають схожу будову. Розберіть зразок крок за кроком — потім буде легше читати власні листи.',
+    en: 'Letters from offices have a similar structure. Go through a sample step by step — then your own letters get easier.',
+  },
+  letterSample: {
+    uk: 'Зразок листа з вигаданими даними. Ваш справжній лист може виглядати інакше. Натисніть на частину листа, щоб перейти до неї.',
+    en: 'A sample letter with made-up details. Your real letter may look different. Tap a part of the letter to jump to it.',
+  },
+  letterStep: { uk: 'Крок', en: 'Step' },
+  letterPhrases: { uk: 'Корисні фрази', en: 'Useful phrases' },
+  letterRestart: { uk: 'Спочатку', en: 'Start over' },
+  lettersHelp: {
+    uk: 'Не впевнені? Покажіть лист у міграційній консультації (Migrationsberatung) — це безкоштовно. Не чекайте до кінця строку.',
+    en: 'Not sure? Show the letter at a migration counselling service (Migrationsberatung) — it’s free. Don’t wait until the deadline.',
+  },
+  writingTitle: { uk: 'Писати e-mail', en: 'Writing emails' },
+  writingSub: { uk: 'Коротко і ввічливо — як на іспиті DTZ', en: 'Short and polite — like in the DTZ exam' },
+  writingIntro: {
+    uk: 'На іспиті «Deutsch-Test für Zuwanderer» (DTZ) треба написати короткий лист. У житті теж: скасувати запис, попросити про щось. Складіть e-mail крок за кроком.',
+    en: 'In the “Deutsch-Test für Zuwanderer” (DTZ) exam you write a short letter. In real life too: cancel an appointment, ask for something. Build the email step by step.',
+  },
+  writingSituation: { uk: 'Ситуація', en: 'Situation' },
+  writingSubject: { uk: 'Тема', en: 'Subject' },
+  writingChoose: { uk: 'Оберіть найкращий варіант:', en: 'Choose the best option:' },
+  tryOther: { uk: 'Нічого страшного — спробуйте інший варіант.', en: 'No problem — try another option.' },
+  writingDone: { uk: 'Ваш e-mail готовий', en: 'Your email is ready' },
+  writingDoneHint: {
+    uk: 'Можна скопіювати його і змінити під свою ситуацію: дату, ім’я, причину.',
+    en: 'You can copy it and adapt it to your situation: date, name, reason.',
+  },
+  writingCopy: { uk: 'Скопіювати або поділитися', en: 'Copy or share' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

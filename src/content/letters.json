@@ -1,0 +1,557 @@
+{
+  "asOf": "2026-12",
+  "letters": [
+    {
+      "id": "brief-einladung",
+      "icon": "📨",
+      "title": {
+        "uk": "Запрошення на зустріч (Einladung)",
+        "en": "Invitation to an appointment (Einladung)"
+      },
+      "summary": {
+        "uk": "Jobcenter чи інша установа запрошує вас на розмову в певний день.",
+        "en": "The job centre or another office invites you to a meeting on a set day."
+      },
+      "parts": [
+        {
+          "id": "absender",
+          "label": {
+            "uk": "Хто пише",
+            "en": "Who is writing"
+          },
+          "de": "Jobcenter Musterstadt\nTeam 456\nBahnhofstraße 10\n12345 Musterstadt",
+          "explain": {
+            "uk": "Угорі ліворуч або праворуч — відправник. Тут: Jobcenter. Номер команди (Team) і ім’я співробітника допоможуть, якщо ви будете телефонувати.",
+            "en": "Top left or right is the sender. Here: the job centre. The team number and the staff member’s name help if you call."
+          },
+          "words": [
+            {
+              "de": "der Absender",
+              "tr": {
+                "uk": "відправник",
+                "en": "the sender"
+              }
+            }
+          ]
+        },
+        {
+          "id": "zeichen",
+          "label": {
+            "uk": "Ваш номер",
+            "en": "Your reference number"
+          },
+          "de": "Unser Zeichen: 123D456789\nBG-Nummer: 12345BG0012345",
+          "explain": {
+            "uk": "Це ваш номер справи. Завжди вказуйте його, коли телефонуєте, пишете або приходите.",
+            "en": "This is your case number. Always give it when you call, write or come in."
+          },
+          "words": [
+            {
+              "de": "das Zeichen / das Aktenzeichen",
+              "tr": {
+                "uk": "номер справи",
+                "en": "the reference number"
+              }
+            }
+          ]
+        },
+        {
+          "id": "betreff",
+          "label": {
+            "uk": "Тема листа",
+            "en": "Subject"
+          },
+          "de": "Einladung zu einem Gespräch",
+          "explain": {
+            "uk": "Тема жирним шрифтом каже, про що лист. «Einladung» — запрошення.",
+            "en": "The bold subject line says what the letter is about. “Einladung” means invitation."
+          },
+          "words": [
+            {
+              "de": "die Einladung",
+              "tr": {
+                "uk": "запрошення",
+                "en": "the invitation"
+              }
+            },
+            {
+              "de": "das Gespräch",
+              "tr": {
+                "uk": "розмова",
+                "en": "the conversation, meeting"
+              }
+            }
+          ]
+        },
+        {
+          "id": "termin",
+          "label": {
+            "uk": "Коли і де",
+            "en": "When and where"
+          },
+          "de": "Bitte kommen Sie am Montag, 12.01.2027, um 9:30 Uhr in das Jobcenter, Zimmer 2.14.",
+          "explain": {
+            "uk": "Головне: дата, час і кімната. Запишіть їх у календар. Приходьте трохи раніше.",
+            "en": "The key part: date, time and room. Put them in your calendar. Arrive a little early."
+          },
+          "words": [
+            {
+              "de": "das Zimmer",
+              "tr": {
+                "uk": "кімната, кабінет",
+                "en": "the room"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mitbringen",
+          "label": {
+            "uk": "Що взяти з собою",
+            "en": "What to bring"
+          },
+          "de": "Bitte bringen Sie mit:\n– Ihren Ausweis oder Reisepass\n– diese Einladung\n– Ihren Lebenslauf",
+          "explain": {
+            "uk": "Список документів, які треба принести. Якщо чогось немає — все одно приходьте і скажіть про це.",
+            "en": "A list of documents to bring. If you don’t have something, come anyway and say so."
+          },
+          "words": [
+            {
+              "de": "mitbringen",
+              "tr": {
+                "uk": "принести з собою",
+                "en": "to bring along"
+              }
+            },
+            {
+              "de": "der Lebenslauf",
+              "tr": {
+                "uk": "резюме",
+                "en": "the CV"
+              }
+            }
+          ]
+        },
+        {
+          "id": "folgen",
+          "label": {
+            "uk": "Що буде, якщо не прийти",
+            "en": "What happens if you don’t come"
+          },
+          "de": "Wenn Sie ohne wichtigen Grund nicht kommen, kann Ihr Bürgergeld gemindert werden.",
+          "explain": {
+            "uk": "Це стандартна фраза в таких листах. Якщо ви не можете прийти (хвороба, хвора дитина), обов’язково повідомте заздалегідь і принесіть довідку.",
+            "en": "This is a standard sentence in such letters. If you can’t come (illness, sick child), let them know beforehand and bring a note."
+          },
+          "words": [
+            {
+              "de": "ohne wichtigen Grund",
+              "tr": {
+                "uk": "без поважної причини",
+                "en": "without good reason"
+              }
+            }
+          ]
+        }
+      ],
+      "todo": [
+        {
+          "uk": "Запишіть дату й час у календар.",
+          "en": "Put the date and time in your calendar."
+        },
+        {
+          "uk": "Покладіть документи зі списку разом із листом.",
+          "en": "Put the documents from the list together with the letter."
+        },
+        {
+          "uk": "Не можете прийти? Зателефонуйте або напишіть до зустрічі — з номером справи.",
+          "en": "Can’t come? Call or write before the appointment — with your reference number."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe eine Einladung für Montag bekommen.",
+          "tr": {
+            "uk": "Я отримав(ла) запрошення на понеділок.",
+            "en": "I received an invitation for Monday."
+          }
+        },
+        {
+          "de": "Ich kann leider nicht kommen. Mein Kind ist krank.",
+          "tr": {
+            "uk": "На жаль, я не можу прийти. Моя дитина захворіла.",
+            "en": "Unfortunately I can’t come. My child is ill."
+          }
+        },
+        {
+          "de": "Können wir einen neuen Termin machen?",
+          "tr": {
+            "uk": "Чи можемо ми домовитися про новий термін?",
+            "en": "Can we make a new appointment?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "brief-bescheid",
+      "icon": "📄",
+      "title": {
+        "uk": "Рішення (Bescheid)",
+        "en": "Decision letter (Bescheid)"
+      },
+      "summary": {
+        "uk": "Установа повідомляє своє рішення — наприклад, про виплату. Наприкінці є строк для заперечення.",
+        "en": "An office tells you its decision — for example about a payment. At the end there is a deadline to object."
+      },
+      "parts": [
+        {
+          "id": "betreff",
+          "label": {
+            "uk": "Про що рішення",
+            "en": "What the decision is about"
+          },
+          "de": "Bescheid über Leistungen\nfür den Zeitraum 01.02.2027 bis 31.07.2027",
+          "explain": {
+            "uk": "«Bescheid» — офіційне рішення. Період показує, на які місяці воно діє.",
+            "en": "“Bescheid” is an official decision. The period shows which months it covers."
+          },
+          "words": [
+            {
+              "de": "der Bescheid",
+              "tr": {
+                "uk": "рішення (офіційне)",
+                "en": "the official decision"
+              }
+            },
+            {
+              "de": "der Zeitraum",
+              "tr": {
+                "uk": "період",
+                "en": "the period"
+              }
+            }
+          ]
+        },
+        {
+          "id": "entscheidung",
+          "label": {
+            "uk": "Рішення",
+            "en": "The decision"
+          },
+          "de": "Ihr Antrag wird bewilligt.",
+          "explain": {
+            "uk": "«bewilligt» — схвалено. Якщо написано «abgelehnt», — відмовлено. «teilweise» — частково.",
+            "en": "“bewilligt” means approved. “abgelehnt” means refused. “teilweise” means partly."
+          },
+          "words": [
+            {
+              "de": "bewilligt",
+              "tr": {
+                "uk": "схвалено",
+                "en": "approved"
+              }
+            },
+            {
+              "de": "abgelehnt",
+              "tr": {
+                "uk": "відхилено",
+                "en": "refused"
+              }
+            },
+            {
+              "de": "der Antrag",
+              "tr": {
+                "uk": "заява",
+                "en": "the application"
+              }
+            }
+          ]
+        },
+        {
+          "id": "berechnung",
+          "label": {
+            "uk": "Розрахунок",
+            "en": "The calculation"
+          },
+          "de": "Die Berechnung finden Sie in der Anlage.",
+          "explain": {
+            "uk": "Деталі (суми, хто в сім’ї враховується) — у додатку (Anlage) на наступних сторінках. Перевірте, чи правильні ваші дані.",
+            "en": "Details (amounts, who in the family is counted) are in the attachment (Anlage) on the following pages. Check that your details are correct."
+          },
+          "words": [
+            {
+              "de": "die Anlage",
+              "tr": {
+                "uk": "додаток",
+                "en": "the attachment"
+              }
+            },
+            {
+              "de": "die Berechnung",
+              "tr": {
+                "uk": "розрахунок",
+                "en": "the calculation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mitwirkung",
+          "label": {
+            "uk": "Ваші обов’язки",
+            "en": "Your duties"
+          },
+          "de": "Bitte teilen Sie uns jede Änderung sofort mit, z. B. eine neue Arbeit oder einen Umzug.",
+          "explain": {
+            "uk": "Про зміни в житті (робота, переїзд, нова людина в сім’ї) треба одразу повідомляти.",
+            "en": "You must report changes in your life (work, moving, a new family member) straight away."
+          },
+          "words": [
+            {
+              "de": "die Änderung",
+              "tr": {
+                "uk": "зміна",
+                "en": "the change"
+              }
+            },
+            {
+              "de": "der Umzug",
+              "tr": {
+                "uk": "переїзд",
+                "en": "the move"
+              }
+            }
+          ]
+        },
+        {
+          "id": "widerspruch",
+          "label": {
+            "uk": "Строк для заперечення",
+            "en": "Deadline to object"
+          },
+          "de": "Rechtsbehelfsbelehrung:\nGegen diesen Bescheid können Sie innerhalb eines Monats nach Bekanntgabe Widerspruch erheben.",
+          "explain": {
+            "uk": "Якщо ви не згодні з рішенням, можна подати заперечення (Widerspruch) — зазвичай протягом одного місяця після отримання листа. Збережіть конверт або запишіть дату, коли лист прийшов.",
+            "en": "If you disagree with the decision, you can object (Widerspruch) — usually within one month of receiving the letter. Keep the envelope or note the date the letter arrived."
+          },
+          "words": [
+            {
+              "de": "der Widerspruch",
+              "tr": {
+                "uk": "заперечення",
+                "en": "the objection"
+              }
+            },
+            {
+              "de": "innerhalb eines Monats",
+              "tr": {
+                "uk": "протягом місяця",
+                "en": "within one month"
+              }
+            },
+            {
+              "de": "die Frist",
+              "tr": {
+                "uk": "строк",
+                "en": "the deadline"
+              }
+            }
+          ]
+        }
+      ],
+      "todo": [
+        {
+          "uk": "Перевірте свої дані і суми в додатку.",
+          "en": "Check your details and the amounts in the attachment."
+        },
+        {
+          "uk": "Не згодні або не розумієте? Не чекайте до кінця строку — зверніться до консультації (наприклад, Migrationsberatung) або до установи.",
+          "en": "Disagree or don’t understand? Don’t wait until the deadline — ask a counselling service (e.g. Migrationsberatung) or the office."
+        },
+        {
+          "uk": "Зберігайте всі рішення в одній папці.",
+          "en": "Keep all decision letters in one folder."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich habe den Bescheid nicht verstanden.",
+          "tr": {
+            "uk": "Я не зрозумів(ла) це рішення.",
+            "en": "I didn’t understand the decision."
+          }
+        },
+        {
+          "de": "Können Sie mir die Berechnung erklären?",
+          "tr": {
+            "uk": "Чи можете Ви пояснити мені розрахунок?",
+            "en": "Can you explain the calculation to me?"
+          }
+        },
+        {
+          "de": "Ich möchte Widerspruch einlegen.",
+          "tr": {
+            "uk": "Я хочу подати заперечення.",
+            "en": "I would like to file an objection."
+          }
+        }
+      ]
+    },
+    {
+      "id": "brief-unterlagen",
+      "icon": "📎",
+      "title": {
+        "uk": "Прохання надіслати документи",
+        "en": "Request for documents"
+      },
+      "summary": {
+        "uk": "Установі бракує документів, і вона просить їх надіслати до певної дати.",
+        "en": "The office is missing documents and asks you to send them by a certain date."
+      },
+      "parts": [
+        {
+          "id": "betreff",
+          "label": {
+            "uk": "Тема",
+            "en": "Subject"
+          },
+          "de": "Aufforderung zur Mitwirkung",
+          "explain": {
+            "uk": "«Mitwirkung» означає: ви маєте допомогти установі — надіслати документи чи інформацію.",
+            "en": "“Mitwirkung” means you have to help the office — by sending documents or information."
+          },
+          "words": [
+            {
+              "de": "die Aufforderung",
+              "tr": {
+                "uk": "вимога, прохання",
+                "en": "the request"
+              }
+            },
+            {
+              "de": "die Mitwirkung",
+              "tr": {
+                "uk": "співпраця, участь",
+                "en": "cooperation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fehlt",
+          "label": {
+            "uk": "Чого бракує",
+            "en": "What is missing"
+          },
+          "de": "Für die Bearbeitung Ihres Antrags fehlen noch:\n– Kontoauszüge der letzten 3 Monate\n– Mietvertrag",
+          "explain": {
+            "uk": "Список документів, яких бракує. Kontoauszüge — виписки з банківського рахунку.",
+            "en": "A list of the missing documents. Kontoauszüge are bank statements."
+          },
+          "words": [
+            {
+              "de": "die Unterlagen",
+              "tr": {
+                "uk": "документи",
+                "en": "the documents"
+              }
+            },
+            {
+              "de": "der Kontoauszug",
+              "tr": {
+                "uk": "виписка з рахунку",
+                "en": "the bank statement"
+              }
+            }
+          ]
+        },
+        {
+          "id": "frist",
+          "label": {
+            "uk": "До якої дати",
+            "en": "By when"
+          },
+          "de": "Bitte reichen Sie die Unterlagen bis zum 15.01.2027 ein.",
+          "explain": {
+            "uk": "Це строк (Frist). Надішліть документи до цієї дати. Якщо не встигаєте — напишіть установі ще до строку.",
+            "en": "This is the deadline (Frist). Send the documents by this date. If you can’t make it, write to the office before the deadline."
+          },
+          "words": [
+            {
+              "de": "einreichen",
+              "tr": {
+                "uk": "подати, надіслати",
+                "en": "to submit"
+              }
+            },
+            {
+              "de": "bis zum",
+              "tr": {
+                "uk": "до (дати)",
+                "en": "by (date)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "folgen",
+          "label": {
+            "uk": "Що буде, якщо не надіслати",
+            "en": "What happens if you don’t send them"
+          },
+          "de": "Wenn Sie die Unterlagen nicht einreichen, können wir Ihren Antrag nicht bearbeiten.",
+          "explain": {
+            "uk": "Без документів установа не може ухвалити рішення. Тому важливо дотриматися строку.",
+            "en": "Without the documents the office can’t decide. That’s why the deadline matters."
+          },
+          "words": [
+            {
+              "de": "bearbeiten",
+              "tr": {
+                "uk": "обробляти, розглядати",
+                "en": "to process"
+              }
+            }
+          ]
+        }
+      ],
+      "todo": [
+        {
+          "uk": "Запишіть строк у календар.",
+          "en": "Put the deadline in your calendar."
+        },
+        {
+          "uk": "Зробіть копії документів, оригінали залиште собі. На кожній сторінці напишіть свій номер справи.",
+          "en": "Make copies of the documents and keep the originals. Write your reference number on every page."
+        },
+        {
+          "uk": "Надішліть або віднесіть документи і попросіть підтвердження (Eingangsbestätigung).",
+          "en": "Send or bring the documents and ask for a confirmation of receipt (Eingangsbestätigung)."
+        }
+      ],
+      "phrases": [
+        {
+          "de": "Ich schicke Ihnen die Unterlagen heute.",
+          "tr": {
+            "uk": "Я надішлю Вам документи сьогодні.",
+            "en": "I’ll send you the documents today."
+          }
+        },
+        {
+          "de": "Ich brauche mehr Zeit. Können Sie die Frist verlängern?",
+          "tr": {
+            "uk": "Мені потрібно більше часу. Чи можете Ви продовжити строк?",
+            "en": "I need more time. Can you extend the deadline?"
+          }
+        },
+        {
+          "de": "Können Sie mir bitte eine Eingangsbestätigung geben?",
+          "tr": {
+            "uk": "Чи можете Ви дати мені підтвердження отримання?",
+            "en": "Could you please give me a confirmation of receipt?"
+          }
+        }
+      ]
+    }
+  ]
+}

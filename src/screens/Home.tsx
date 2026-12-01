@@ -158,6 +158,19 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
           <span className="chev">›</span>
         </button>
 
+        <div className="quick-row">
+          <button className="quick" onClick={() => go('/briefe')}>
+            <span className="quick-icon">✉️</span>
+            <strong>{t(lang, 'lettersTitle')}</strong>
+            <small>{t(lang, 'lettersSub')}</small>
+          </button>
+          <button className="quick" onClick={() => go('/schreiben')}>
+            <span className="quick-icon">✍️</span>
+            <strong>{t(lang, 'writingTitle')}</strong>
+            <small>{t(lang, 'writingSub')}</small>
+          </button>
+        </div>
+
         <h2 className="section-title">{t(lang, 'modules')}</h2>
         <div className="module-list">
           {modules.map((m, i) => {

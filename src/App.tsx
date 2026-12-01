@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { findItem, findLesson, findModule, knowledge } from './content';
+import { findItem, findLesson, findModule, knowledge, letterContent, writingTasks } from './content';
 import type { Item } from './content/types';
 import { buildLessonQueue, buildReviewQueue } from './exercises';
 import { t } from './i18n';
@@ -17,6 +17,8 @@ import { KnowledgeArticleView, KnowledgeList } from './screens/Knowledge';
 import { ArticleDrill, ArticlesHome } from './screens/Articles';
 import { CanDoList } from './screens/CanDoList';
 import { Plan } from './screens/Plan';
+import { LetterView, LettersList } from './screens/Letters';
+import { WritingList, WritingTaskView } from './screens/Writing';
 import { pickArticleSession } from './articles';
 
 const REVIEW_LIMIT = 20;
@@ -167,6 +169,26 @@ export function App() {
     return <ArticlesHome state={state} lang={lang} go={go} />;
   }
 
+  if (route === 'briefe') {
+    const letter = param && letterContent.letters.find((l) => l.id === param);
+    if (letter) return <LetterView key={letter.id} letter={letter} lang={lang} slow={state.slowSpeech} go={go} />;
+    return <LettersList lang={lang} go={go} />;
+  }
+  if (route === 'schreiben') {
+    const task = param && writingTasks.find((w) => w.id === param);
+    if (task)
+      return (
+        <WritingTaskView
+          key={task.id}
+          task={task}
+          lang={lang}
+          slow={state.slowSpeech}
+          go={go}
+          onDone={() => update({ ...state, ...markActive(state) })}
+        />
+      );
+    return <WritingList lang={lang} go={go} />;
+  }
   if (route === 'plan') return <Plan state={state} lang={lang} update={update} go={go} />;
   if (route === 'koennen') return <CanDoList state={state} lang={lang} update={update} go={go} />;
   if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;

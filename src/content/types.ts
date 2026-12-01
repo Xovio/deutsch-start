@@ -124,6 +124,55 @@ export interface KnowledgeContent {
   articles: KnowledgeArticle[];
 }
 
+/** A German word or sentence with its translation (key words, useful phrases). */
+export interface Phrase {
+  de: string;
+  tr: Tr;
+}
+
+/** One annotated part of a sample letter ("Brief verstehen"). */
+export interface LetterPart {
+  id: string;
+  label: Tr;
+  /** German text of this part as it appears in the letter (may contain line breaks). */
+  de: string;
+  explain: Tr;
+  words: Phrase[];
+}
+
+export interface Letter {
+  id: string;
+  icon: string;
+  title: Tr;
+  summary: Tr;
+  parts: LetterPart[];
+  todo: Tr[];
+  phrases: Phrase[];
+}
+
+export interface LetterContent {
+  /** Month the sample letters were last checked, e.g. "2026-12". */
+  asOf: string;
+  letters: Letter[];
+}
+
+/** One option in a writing step; exactly one per step is `ok`. `why` explains both right and wrong choices. */
+export interface WritingOption {
+  de: string;
+  ok: boolean;
+  why: Tr;
+}
+
+export interface WritingTask {
+  id: string;
+  icon: string;
+  title: Tr;
+  situation: Tr;
+  /** German subject line of the email. */
+  subject: string;
+  steps: { id: string; label: Tr; options: WritingOption[] }[];
+}
+
 export type Article = 'der' | 'die' | 'das';
 
 /**
