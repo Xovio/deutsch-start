@@ -13,7 +13,7 @@ Gelernte Sätze in einer echten Gesprächssituation anwenden (Bürgeramt, Arzt a
 - **Mit einer echten Person spielen:** Die Mini-Mission der Dialog-Lektion schlägt das vor. Das Skript mit Rollen steht im Spickzettel des Moduls (Modulansicht → „Spickzettel teilen“).
 
 ## Vorhandene Dialoge
-m1l2 Sprachkurs-Vorstellung · m2l4 Arzttermin am Telefon · m3l2 Anmeldung im Bürgeramt · m4l2 Supermarktkasse · m5l2 Hausmeister wegen Heizung
+m1l2 Sprachkurs-Vorstellung · m2l4 Arzttermin am Telefon · m3l2 Anmeldung im Bürgeramt · m4l2 Supermarktkasse · m5l2 Hausmeister wegen Heizung · m6l1 Kita-Platz am Telefon · m6l3 Kind in der Schule krankmelden · m7l2 bei der Kinderärztin
 
 ## Regeln für neue Dialoge
 - 4–8 Zeilen, abwechselnd, natürlich gesprochenes Deutsch.
@@ -32,4 +32,5 @@ m1l2 Sprachkurs-Vorstellung · m2l4 Arzttermin am Telefon · m3l2 Anmeldung im B
 
 ## Verlauf
 - 2026-11-30: Fünf Dialoge.
+- 2026-12-01: Drei neue Dialoge (Kita, Schule, Kinderärztin).
 - 2026-12-01: Dialoge im Spickzettel als Skript mit Rollen, Mission „mit einer echten Person spielen“ (Recherche-Empfehlung 13).

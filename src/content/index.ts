@@ -4,11 +4,13 @@ import m2 from './m2.json';
 import m3 from './m3.json';
 import m4 from './m4.json';
 import m5 from './m5.json';
+import m6 from './m6.json';
+import m7 from './m7.json';
 import helpJson from './help.json';
 import knowledgeJson from './knowledge.json';
 import articlesJson from './articles.json';
 
-export const modules: Module[] = [m1, m2, m3, m4, m5] as Module[];
+export const modules: Module[] = [m1, m2, m3, m4, m5, m6, m7] as Module[];
 export const help: HelpContent = helpJson;
 export const knowledge: KnowledgeContent = knowledgeJson;
 export const articleContent = articlesJson as ArticleContent;

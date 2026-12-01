@@ -1,0 +1,575 @@
+{
+  "id": "m6",
+  "icon": "🎒",
+  "title": "Kita & Schule",
+  "titleTr": {
+    "uk": "Садочок і школа",
+    "en": "Daycare & school"
+  },
+  "info": {
+    "title": {
+      "uk": "Садочок і школа в Німеччині",
+      "en": "Daycare and school in Germany"
+    },
+    "paragraphs": [
+      {
+        "uk": "Діти від одного року мають законне право на місце в садочку (Kita) або в денної няні (Tagespflege). Місць часто бракує: записуйтеся якомога раніше — через сайт міста, Jugendamt або прямо в садочку. Списки очікування (Warteliste) — це нормально.",
+        "en": "Children from the age of one have a legal right to a place in daycare (Kita) or with a childminder (Tagespflege). Places are often scarce: register as early as possible — via the city’s website, the youth office (Jugendamt) or directly at the Kita. Waiting lists (Warteliste) are normal."
+      },
+      {
+        "uk": "Вартість садочка залежить від федеральної землі, міста і доходу сім’ї — іноді він безкоштовний. Запитайте в Jugendamt, яка допомога вам належить.",
+        "en": "Daycare fees depend on the federal state, the city and the family income — sometimes it is free. Ask the youth office (Jugendamt) what support you can get."
+      },
+      {
+        "uk": "У Німеччині діти зобов’язані ходити до школи, зазвичай з шести років. Дітей, які щойно приїхали, часто спершу навчають у класі для новоприбулих (Willkommensklasse) — там вони вчать німецьку.",
+        "en": "School is compulsory in Germany, usually from age six. Newly arrived children often start in a welcome class (Willkommensklasse), where they learn German first."
+      },
+      {
+        "uk": "Для садочка і школи потрібно показати підтвердження щеплення від кору (Masern) — візьміть із собою щеплювальний паспорт (Impfpass).",
+        "en": "For daycare and school you need proof of measles vaccination (Masern) — bring the vaccination record (Impfpass)."
+      },
+      {
+        "uk": "Якщо дитина захворіла, повідомте садочок або школу того ж ранку — телефоном, через додаток або письмово, як заведено у вашій школі. На батьківські збори та розмови з учителями можна попросити перекладача або взяти з собою знайому людину.",
+        "en": "If your child is ill, tell the daycare or school the same morning — by phone, app or in writing, as your school prefers. For parents’ evenings and talks with teachers, you can ask for an interpreter or bring someone you know."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m6l1",
+      "title": "Ein Platz in der Kita",
+      "titleTr": {
+        "uk": "Місце в садочку",
+        "en": "A place at daycare"
+      },
+      "canDo": {
+        "id": "cando-m6l1",
+        "de": "Ich kann nach einem Kita-Platz fragen und das Alter meines Kindes sagen.",
+        "tr": {
+          "uk": "Я можу запитати про місце в садочку і назвати вік своєї дитини.",
+          "en": "I can ask for a daycare place and say how old my child is."
+        }
+      },
+      "mission": {
+        "id": "mission-m6l1",
+        "de": "Ich suche einen Kita-Platz.",
+        "tr": {
+          "uk": "Знайдіть сайт садочків свого міста (Kita-Portal) і подивіться, як там записатися. Зіграйте діалог із кимось.",
+          "en": "Find your city’s daycare website (Kita-Portal) and see how to register. Play the dialogue with someone."
+        }
+      },
+      "items": [
+        {
+          "id": "m6l1-kita",
+          "de": "die Kita",
+          "tr": {
+            "uk": "дитячий садочок",
+            "en": "daycare centre (Kita)"
+          },
+          "note": {
+            "uk": "«Kita» — скорочення від Kindertagesstätte. Туди ходять діти приблизно від 1 до 6 років.",
+            "en": "“Kita” is short for Kindertagesstätte. Children go there from about age 1 to 6."
+          }
+        },
+        {
+          "id": "m6l1-erzieherin",
+          "de": "die Erzieherin",
+          "tr": {
+            "uk": "вихователька",
+            "en": "(female) nursery teacher"
+          },
+          "note": {
+            "uk": "Чоловік: der Erzieher.",
+            "en": "Male: der Erzieher."
+          }
+        },
+        {
+          "id": "m6l1-platz",
+          "de": "der Kita-Platz",
+          "tr": {
+            "uk": "місце в садочку",
+            "en": "a daycare place"
+          }
+        },
+        {
+          "id": "m6l1-warteliste",
+          "de": "die Warteliste",
+          "tr": {
+            "uk": "список очікування",
+            "en": "the waiting list"
+          }
+        },
+        {
+          "id": "m6l1-eingewoehnung",
+          "de": "die Eingewöhnung",
+          "tr": {
+            "uk": "період адаптації",
+            "en": "the settling-in period"
+          },
+          "note": {
+            "uk": "Зазвичай перші 1–3 тижні мама чи тато залишаються з дитиною в садочку, і час без батьків поступово збільшується.",
+            "en": "Usually a parent stays with the child at daycare for the first 1–3 weeks, and the time alone grows step by step."
+          }
+        },
+        {
+          "id": "m6l1-impfpass",
+          "de": "der Impfpass",
+          "tr": {
+            "uk": "щеплювальний паспорт",
+            "en": "the vaccination record"
+          }
+        },
+        {
+          "id": "m6l1-suche",
+          "de": "Ich suche einen Kita-Platz für meine Tochter.",
+          "tr": {
+            "uk": "Я шукаю місце в садочку для своєї доньки.",
+            "en": "I’m looking for a daycare place for my daughter."
+          }
+        },
+        {
+          "id": "m6l1-alt",
+          "de": "Mein Sohn ist drei Jahre alt.",
+          "tr": {
+            "uk": "Моєму синові три роки.",
+            "en": "My son is three years old."
+          }
+        },
+        {
+          "id": "m6l1-anfangen",
+          "de": "Wann kann mein Kind anfangen?",
+          "tr": {
+            "uk": "Коли моя дитина може почати ходити?",
+            "en": "When can my child start?"
+          }
+        },
+        {
+          "id": "m6l1-abholen",
+          "de": "Ich hole mein Kind um drei Uhr ab.",
+          "tr": {
+            "uk": "Я заберу дитину о третій.",
+            "en": "I’ll pick up my child at three o’clock."
+          },
+          "note": {
+            "uk": "«abholen» розділяється: ich hole … ab. Друга частина йде в кінець речення.",
+            "en": "“abholen” splits: ich hole … ab. The second part goes to the end of the sentence."
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "Дзвінок до садочка: місце для доньки",
+          "en": "Calling a daycare: a place for your daughter"
+        },
+        "partner": "Kita-Leiterin",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Kita Sonnenschein, guten Tag.",
+            "tr": {
+              "uk": "Садочок «Зонненшайн», добрий день.",
+              "en": "Sonnenschein daycare, hello."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Guten Tag. Ich suche einen Kita-Platz für meine Tochter.",
+            "tr": {
+              "uk": "Добрий день. Я шукаю місце в садочку для своєї доньки.",
+              "en": "Hello. I’m looking for a daycare place for my daughter."
+            },
+            "wrong": [
+              "Guten Tag. Ich suche eine Wohnung für meine Tochter.",
+              "Guten Tag. Kann ich mit Karte bezahlen?"
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Wie alt ist Ihre Tochter?",
+            "tr": {
+              "uk": "Скільки років Вашій доньці?",
+              "en": "How old is your daughter?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Sie ist drei Jahre alt.",
+            "tr": {
+              "uk": "Їй три роки.",
+              "en": "She is three years old."
+            },
+            "wrong": [
+              "Sie kostet drei Euro.",
+              "Sie wohnt im zweiten Stock."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Im Moment haben wir eine Warteliste. Ich kann Ihre Tochter eintragen.",
+            "tr": {
+              "uk": "Зараз у нас список очікування. Я можу записати Вашу доньку.",
+              "en": "We have a waiting list at the moment. I can put your daughter on it."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ja, bitte. Wann kann sie anfangen?",
+            "tr": {
+              "uk": "Так, будь ласка. Коли вона може почати?",
+              "en": "Yes, please. When can she start?"
+            },
+            "wrong": [
+              "Nein, danke. Ich habe eine Tasche.",
+              "Die Heizung ist kaputt."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Vielleicht im März. Bringen Sie bitte den Impfpass mit.",
+            "tr": {
+              "uk": "Можливо, у березні. Візьміть, будь ласка, щеплювальний паспорт.",
+              "en": "Maybe in March. Please bring the vaccination record."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Gut, vielen Dank. Auf Wiedersehen!",
+            "tr": {
+              "uk": "Добре, щиро дякую. До побачення!",
+              "en": "Good, thank you very much. Goodbye!"
+            },
+            "wrong": [
+              "Guten Morgen! Wie heißen Sie?",
+              "Ich habe Fieber."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6l2",
+      "title": "In der Schule",
+      "titleTr": {
+        "uk": "У школі",
+        "en": "At school"
+      },
+      "canDo": {
+        "id": "cando-m6l2",
+        "de": "Ich kann mein Kind in der Schule anmelden und nach dem Elternabend fragen.",
+        "tr": {
+          "uk": "Я можу записати дитину до школи і запитати про батьківські збори.",
+          "en": "I can register my child at school and ask about the parents’ evening."
+        }
+      },
+      "mission": {
+        "id": "mission-m6l2",
+        "de": "Wann ist der Elternabend?",
+        "tr": {
+          "uk": "Подивіться в шкільному рюкзаку чи в додатку школи, коли наступні батьківські збори (Elternabend), — і запишіть дату.",
+          "en": "Check the school bag or the school app for the next parents’ evening (Elternabend) and note the date."
+        }
+      },
+      "items": [
+        {
+          "id": "m6l2-schule",
+          "de": "die Schule",
+          "tr": {
+            "uk": "школа",
+            "en": "the school"
+          }
+        },
+        {
+          "id": "m6l2-grundschule",
+          "de": "die Grundschule",
+          "tr": {
+            "uk": "початкова школа",
+            "en": "primary school"
+          },
+          "note": {
+            "uk": "Зазвичай 1–4 клас (у Берліні та Бранденбурзі 1–6).",
+            "en": "Usually years 1–4 (in Berlin and Brandenburg years 1–6)."
+          }
+        },
+        {
+          "id": "m6l2-klasse",
+          "de": "die Klasse",
+          "tr": {
+            "uk": "клас",
+            "en": "the class"
+          }
+        },
+        {
+          "id": "m6l2-lehrerin",
+          "de": "die Lehrerin",
+          "tr": {
+            "uk": "вчителька",
+            "en": "(female) teacher"
+          },
+          "note": {
+            "uk": "Чоловік: der Lehrer.",
+            "en": "Male: der Lehrer."
+          }
+        },
+        {
+          "id": "m6l2-willkommensklasse",
+          "de": "die Willkommensklasse",
+          "tr": {
+            "uk": "клас для новоприбулих дітей",
+            "en": "welcome class for newly arrived children"
+          }
+        },
+        {
+          "id": "m6l2-eltern",
+          "de": "die Eltern",
+          "tr": {
+            "uk": "батьки",
+            "en": "the parents"
+          },
+          "note": {
+            "uk": "Слово існує лише в множині — тому завжди «die».",
+            "en": "This word only exists in the plural — so always “die”."
+          }
+        },
+        {
+          "id": "m6l2-elternabend",
+          "de": "der Elternabend",
+          "tr": {
+            "uk": "батьківські збори",
+            "en": "the parents’ evening"
+          }
+        },
+        {
+          "id": "m6l2-zeugnis",
+          "de": "das Zeugnis",
+          "tr": {
+            "uk": "табель (шкільний звіт)",
+            "en": "the school report"
+          }
+        },
+        {
+          "id": "m6l2-anmelden",
+          "de": "Ich möchte mein Kind in der Schule anmelden.",
+          "tr": {
+            "uk": "Я хочу записати свою дитину до школи.",
+            "en": "I would like to register my child at school."
+          }
+        },
+        {
+          "id": "m6l2-wann",
+          "de": "Wann ist der Elternabend?",
+          "tr": {
+            "uk": "Коли батьківські збори?",
+            "en": "When is the parents’ evening?"
+          }
+        },
+        {
+          "id": "m6l2-erklaeren",
+          "de": "Können Sie mir das bitte erklären?",
+          "tr": {
+            "uk": "Чи могли б Ви мені це пояснити?",
+            "en": "Could you explain that to me, please?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m6l3",
+      "title": "Krank melden & Elterngespräch",
+      "titleTr": {
+        "uk": "Повідомити про хворобу, розмова з учителем",
+        "en": "Reporting sick & parent-teacher talk"
+      },
+      "canDo": {
+        "id": "cando-m6l3",
+        "de": "Ich kann mein Kind in der Schule krankmelden.",
+        "tr": {
+          "uk": "Я можу повідомити школу, що моя дитина захворіла.",
+          "en": "I can tell the school that my child is ill."
+        }
+      },
+      "mission": {
+        "id": "mission-m6l3",
+        "de": "Meine Tochter hat Fieber.",
+        "tr": {
+          "uk": "Збережіть номер секретаріату школи чи садочка в телефоні і зіграйте цей дзвінок із кимось.",
+          "en": "Save the school or daycare office number in your phone and play this call with someone."
+        }
+      },
+      "items": [
+        {
+          "id": "m6l3-sekretariat",
+          "de": "das Sekretariat",
+          "tr": {
+            "uk": "секретаріат (школи)",
+            "en": "the school office"
+          }
+        },
+        {
+          "id": "m6l3-entschuldigung",
+          "de": "die Entschuldigung",
+          "tr": {
+            "uk": "пояснювальна записка про відсутність",
+            "en": "the absence note"
+          },
+          "note": {
+            "uk": "Те саме слово означає «вибачення». У школі це письмове пояснення, чому дитини не було.",
+            "en": "The same word means “apology”. At school it is a written note explaining why your child was absent."
+          }
+        },
+        {
+          "id": "m6l3-klassenlehrerin",
+          "de": "die Klassenlehrerin",
+          "tr": {
+            "uk": "класна керівниця",
+            "en": "(female) class teacher"
+          }
+        },
+        {
+          "id": "m6l3-elterngespraech",
+          "de": "das Elterngespräch",
+          "tr": {
+            "uk": "розмова батьків з учителем",
+            "en": "parent-teacher meeting"
+          }
+        },
+        {
+          "id": "m6l3-dolmetscherin",
+          "de": "die Dolmetscherin",
+          "tr": {
+            "uk": "перекладачка (усна)",
+            "en": "(female) interpreter"
+          }
+        },
+        {
+          "id": "m6l3-fieber",
+          "de": "Meine Tochter hat Fieber.",
+          "tr": {
+            "uk": "У моєї доньки температура.",
+            "en": "My daughter has a fever."
+          }
+        },
+        {
+          "id": "m6l3-zuhause",
+          "de": "Sie bleibt heute zu Hause.",
+          "tr": {
+            "uk": "Сьогодні вона залишиться вдома.",
+            "en": "She is staying at home today."
+          }
+        },
+        {
+          "id": "m6l3-schreibe",
+          "de": "Ich schreibe eine Entschuldigung.",
+          "tr": {
+            "uk": "Я напишу пояснювальну записку.",
+            "en": "I’ll write an absence note."
+          }
+        },
+        {
+          "id": "m6l3-wiegeht",
+          "de": "Wie geht es meinem Sohn in der Schule?",
+          "tr": {
+            "uk": "Як мій син справляється в школі?",
+            "en": "How is my son doing at school?"
+          }
+        },
+        {
+          "id": "m6l3-dolmetscher",
+          "de": "Gibt es einen Dolmetscher?",
+          "tr": {
+            "uk": "Чи буде перекладач?",
+            "en": "Is there an interpreter?"
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "Дзвінок до школи: дитина захворіла",
+          "en": "Calling the school: your child is ill"
+        },
+        "partner": "Sekretariat",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Grundschule am Park, Sekretariat, guten Morgen.",
+            "tr": {
+              "uk": "Початкова школа «Ам Парк», секретаріат, доброго ранку.",
+              "en": "Am Park Primary School, office, good morning."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Guten Morgen. Hier ist Olena Kovalenko, die Mutter von Sofia.",
+            "tr": {
+              "uk": "Доброго ранку. Це Олена Коваленко, мама Софії.",
+              "en": "Good morning. This is Olena Kovalenko, Sofia’s mother."
+            },
+            "wrong": [
+              "Guten Morgen. Ich möchte einen Termin beim Arzt machen.",
+              "Guten Abend. Ich suche eine Wohnung."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Guten Morgen, Frau Kovalenko. Was kann ich für Sie tun?",
+            "tr": {
+              "uk": "Доброго ранку, пані Коваленко. Чим можу допомогти?",
+              "en": "Good morning, Ms Kovalenko. What can I do for you?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Sofia ist krank. Sie hat Fieber.",
+            "tr": {
+              "uk": "Софія захворіла. У неї температура.",
+              "en": "Sofia is ill. She has a fever."
+            },
+            "wrong": [
+              "Sofia kostet drei Euro.",
+              "Sofia hat einen Kita-Platz."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Oh, gute Besserung! In welche Klasse geht Sofia?",
+            "tr": {
+              "uk": "Ой, одужуйте! У якому класі Софія?",
+              "en": "Oh, get well soon! Which class is Sofia in?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "In die Klasse 2b.",
+            "tr": {
+              "uk": "У 2-Б клас.",
+              "en": "In class 2b."
+            },
+            "wrong": [
+              "Aus der Ukraine.",
+              "In Wohnung drei."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Danke. Bitte geben Sie eine Entschuldigung ab, wenn sie wieder da ist.",
+            "tr": {
+              "uk": "Дякую. Будь ласка, принесіть пояснювальну записку, коли вона повернеться.",
+              "en": "Thank you. Please hand in an absence note when she’s back."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ja, mache ich. Vielen Dank!",
+            "tr": {
+              "uk": "Так, зроблю. Щиро дякую!",
+              "en": "Yes, I will. Thank you very much!"
+            },
+            "wrong": [
+              "Nein, ich bezahle bar.",
+              "Wo ist Zimmer zwölf?"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

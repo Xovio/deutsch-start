@@ -1,5 +1,6 @@
 {
-  "plural": ["m2l4-tabletten", "m4l1-eier", "m4l1-kartoffeln", "m4l3-oeffnungszeiten", "m5l2-nebenkosten"],
+  "plural": ["m2l4-tabletten", "m4l1-eier", "m4l1-kartoffeln", "m4l3-oeffnungszeiten", "m5l2-nebenkosten",
+    "m6l2-eltern"],
   "intro": {
     "uk": "Кожен німецький іменник має рід: der (чоловічий), die (жіночий) або das (середній). Рід часто не можна вгадати, тому слово завжди треба вчити разом з артиклем. Але є закінчення та правила, які дуже допомагають.",
     "en": "Every German noun has a gender: der (masculine), die (feminine) or das (neuter). You often can't guess it, so always learn a noun together with its article. But some endings and rules help a lot."

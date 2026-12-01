@@ -52,6 +52,19 @@
         { "id": "h33", "de": "Können Sie mir bitte helfen, das Formular auszufüllen?", "tr": { "uk": "Можете, будь ласка, допомогти заповнити цей бланк?", "en": "Could you please help me fill in this form?" } },
         { "id": "h34", "de": "Bis wann muss ich das abgeben?", "tr": { "uk": "До якого числа мені потрібно це здати?", "en": "By when do I have to hand this in?" } }
       ]
+    },
+    {
+      "id": "h-kind",
+      "icon": "🧸",
+      "title": { "uk": "Дитина захворіла", "en": "My child is ill" },
+      "phrases": [
+        { "id": "h40", "de": "Mein Kind ist krank.", "tr": { "uk": "Моя дитина захворіла.", "en": "My child is ill." } },
+        { "id": "h41", "de": "Mein Kind hat hohes Fieber.", "tr": { "uk": "У моєї дитини висока температура.", "en": "My child has a high fever." } },
+        { "id": "h42", "de": "Mein Kind ist … Jahre alt.", "tr": { "uk": "Моїй дитині … років.", "en": "My child is … years old." } },
+        { "id": "h43", "de": "Mein Kind ist allergisch gegen …", "tr": { "uk": "У моєї дитини алергія на …", "en": "My child is allergic to …" } },
+        { "id": "h44", "de": "Mein Kind kann heute nicht in die Schule kommen.", "tr": { "uk": "Моя дитина сьогодні не може прийти до школи.", "en": "My child can’t come to school today." } },
+        { "id": "h45", "de": "Gibt es hier einen Kinderarzt?", "tr": { "uk": "Тут є дитячий лікар?", "en": "Is there a paediatrician here?" } }
+      ]
     }
   ]
 }

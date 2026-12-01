@@ -1,0 +1,348 @@
+{
+  "id": "m7",
+  "icon": "🧸",
+  "title": "Beim Kinderarzt",
+  "titleTr": {
+    "uk": "У дитячого лікаря",
+    "en": "At the paediatrician"
+  },
+  "info": {
+    "title": {
+      "uk": "Здоров’я дітей у Німеччині",
+      "en": "Children’s health in Germany"
+    },
+    "paragraphs": [
+      {
+        "uk": "Діти зазвичай ходять до окремого дитячого лікаря (Kinderarzt, Kinder- und Jugendarzt). Записуйтеся заздалегідь і завжди беріть медичну картку дитини (Gesundheitskarte).",
+        "en": "Children usually see a separate paediatrician (Kinderarzt, Kinder- und Jugendarzt). Book in advance and always bring your child’s health card (Gesundheitskarte)."
+      },
+      {
+        "uk": "Профілактичні огляди (U1–U9, пізніше J1) безкоштовні. Результати записують у жовту книжечку (gelbes Heft) — беріть її з собою на кожен огляд.",
+        "en": "Check-ups (U1–U9, later J1) are free. Results go into the yellow booklet (gelbes Heft) — bring it to every check-up."
+      },
+      {
+        "uk": "Щеплення, рекомендовані комісією STIKO, для дітей безкоштовні. Лікар перевірить щеплювальний паспорт (Impfpass) і скаже, чого бракує. Якщо паспорта немає, скажіть про це — це звична ситуація.",
+        "en": "Vaccinations recommended by the STIKO commission are free for children. The doctor checks the vaccination record (Impfpass) and tells you what is missing. If you don’t have it, just say so — that is a common situation."
+      },
+      {
+        "uk": "Уночі та у вихідні: черговий лікар 116 117. У невідкладних випадках: 112.",
+        "en": "At night and at weekends: on-call doctor 116 117. In an emergency: 112."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m7l1",
+      "title": "Termin & Vorsorge",
+      "titleTr": {
+        "uk": "Запис і профілактичний огляд",
+        "en": "Appointment & check-up"
+      },
+      "canDo": {
+        "id": "cando-m7l1",
+        "de": "Ich kann einen Termin beim Kinderarzt machen und nach Impfungen fragen.",
+        "tr": {
+          "uk": "Я можу записати дитину до дитячого лікаря і запитати про щеплення.",
+          "en": "I can make an appointment at the paediatrician and ask about vaccinations."
+        }
+      },
+      "mission": {
+        "id": "mission-m7l1",
+        "de": "Welche Impfungen fehlen noch?",
+        "tr": {
+          "uk": "Знайдіть жовту книжечку (gelbes Heft) і щеплювальний паспорт дитини та покладіть їх разом із медичною карткою.",
+          "en": "Find your child’s yellow booklet (gelbes Heft) and vaccination record and keep them together with the health card."
+        }
+      },
+      "items": [
+        {
+          "id": "m7l1-kinderarzt",
+          "de": "der Kinderarzt",
+          "tr": {
+            "uk": "дитячий лікар",
+            "en": "the paediatrician"
+          },
+          "note": {
+            "uk": "Жінка: die Kinderärztin.",
+            "en": "Female: die Kinderärztin."
+          }
+        },
+        {
+          "id": "m7l1-praxis",
+          "de": "die Praxis",
+          "tr": {
+            "uk": "лікарська практика (кабінет)",
+            "en": "the doctor’s practice"
+          }
+        },
+        {
+          "id": "m7l1-vorsorge",
+          "de": "die Vorsorgeuntersuchung",
+          "tr": {
+            "uk": "профілактичний огляд",
+            "en": "the check-up"
+          },
+          "note": {
+            "uk": "Огляди дітей коротко називають «U» з номером: U1 … U9.",
+            "en": "Children’s check-ups are called “U” plus a number: U1 … U9."
+          }
+        },
+        {
+          "id": "m7l1-heft",
+          "de": "das gelbe Heft",
+          "tr": {
+            "uk": "жовта книжечка оглядів дитини",
+            "en": "the yellow check-up booklet"
+          }
+        },
+        {
+          "id": "m7l1-impfung",
+          "de": "die Impfung",
+          "tr": {
+            "uk": "щеплення",
+            "en": "the vaccination"
+          }
+        },
+        {
+          "id": "m7l1-termin",
+          "de": "Ich möchte einen Termin für meinen Sohn.",
+          "tr": {
+            "uk": "Я хочу записати сина на прийом.",
+            "en": "I’d like an appointment for my son."
+          }
+        },
+        {
+          "id": "m7l1-neu",
+          "de": "Mein Kind ist neu in Deutschland.",
+          "tr": {
+            "uk": "Моя дитина нещодавно в Німеччині.",
+            "en": "My child is new in Germany."
+          }
+        },
+        {
+          "id": "m7l1-karte",
+          "de": "Hier ist die Gesundheitskarte von meiner Tochter.",
+          "tr": {
+            "uk": "Ось медична картка моєї доньки.",
+            "en": "Here is my daughter’s health card."
+          }
+        },
+        {
+          "id": "m7l1-fehlen",
+          "de": "Welche Impfungen fehlen noch?",
+          "tr": {
+            "uk": "Яких щеплень ще бракує?",
+            "en": "Which vaccinations are still missing?"
+          }
+        },
+        {
+          "id": "m7l1-keinpass",
+          "de": "Wir haben keinen Impfpass.",
+          "tr": {
+            "uk": "У нас немає щеплювального паспорта.",
+            "en": "We don’t have a vaccination record."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7l2",
+      "title": "Mein Kind ist krank",
+      "titleTr": {
+        "uk": "Моя дитина захворіла",
+        "en": "My child is ill"
+      },
+      "canDo": {
+        "id": "cando-m7l2",
+        "de": "Ich kann beim Kinderarzt sagen, was meinem Kind fehlt.",
+        "tr": {
+          "uk": "Я можу пояснити дитячому лікарю, що турбує мою дитину.",
+          "en": "I can tell the paediatrician what’s wrong with my child."
+        }
+      },
+      "mission": {
+        "id": "mission-m7l2",
+        "de": "Mein Kind hat Fieber.",
+        "tr": {
+          "uk": "Запишіть німецькою на папірці або в телефоні основне про дитину: вік, алергії, ліки — щоб показати лікарю.",
+          "en": "Write down the key facts about your child in German on paper or in your phone: age, allergies, medicines — to show the doctor."
+        }
+      },
+      "items": [
+        {
+          "id": "m7l2-fieber",
+          "de": "Mein Kind hat Fieber.",
+          "tr": {
+            "uk": "У моєї дитини температура.",
+            "en": "My child has a fever."
+          }
+        },
+        {
+          "id": "m7l2-grad",
+          "de": "Sie hat 39 Grad Fieber.",
+          "tr": {
+            "uk": "У неї температура 39.",
+            "en": "She has a temperature of 39 degrees."
+          }
+        },
+        {
+          "id": "m7l2-hustet",
+          "de": "Er hustet seit zwei Tagen.",
+          "tr": {
+            "uk": "Він кашляє вже два дні.",
+            "en": "He has been coughing for two days."
+          }
+        },
+        {
+          "id": "m7l2-durchfall",
+          "de": "Mein Kind hat Durchfall.",
+          "tr": {
+            "uk": "У моєї дитини пронос.",
+            "en": "My child has diarrhoea."
+          }
+        },
+        {
+          "id": "m7l2-ausschlag",
+          "de": "Sie hat einen Ausschlag.",
+          "tr": {
+            "uk": "У неї висип.",
+            "en": "She has a rash."
+          }
+        },
+        {
+          "id": "m7l2-isst",
+          "de": "Er isst und trinkt nicht.",
+          "tr": {
+            "uk": "Він не їсть і не п’є.",
+            "en": "He isn’t eating or drinking."
+          }
+        },
+        {
+          "id": "m7l2-saft",
+          "de": "der Fiebersaft",
+          "tr": {
+            "uk": "жарознижувальний сироп",
+            "en": "the fever syrup"
+          }
+        },
+        {
+          "id": "m7l2-wieoft",
+          "de": "Wie oft soll ich das geben?",
+          "tr": {
+            "uk": "Як часто давати це?",
+            "en": "How often should I give it?"
+          }
+        },
+        {
+          "id": "m7l2-zuhause",
+          "de": "Muss mein Kind zu Hause bleiben?",
+          "tr": {
+            "uk": "Чи має дитина залишатися вдома?",
+            "en": "Does my child have to stay at home?"
+          }
+        },
+        {
+          "id": "m7l2-bescheinigung",
+          "de": "die Bescheinigung",
+          "tr": {
+            "uk": "довідка",
+            "en": "the certificate (note)"
+          },
+          "note": {
+            "uk": "Наприклад, для садочка, школи чи роботодавця, якщо ви вдома з хворою дитиною.",
+            "en": "For example for daycare, school or your employer if you stay home with your sick child."
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "У дитячої лікарки: син захворів",
+          "en": "At the paediatrician: your son is ill"
+        },
+        "partner": "Kinderärztin",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Guten Tag. Was fehlt Ihrem Kind?",
+            "tr": {
+              "uk": "Добрий день. Що турбує Вашу дитину?",
+              "en": "Hello. What’s wrong with your child?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Mein Sohn hat seit gestern Fieber.",
+            "tr": {
+              "uk": "У мого сина з учорашнього дня температура.",
+              "en": "My son has had a fever since yesterday."
+            },
+            "wrong": [
+              "Mein Sohn hat seit gestern eine Wohnung.",
+              "Mein Sohn kostet drei Euro."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Wie hoch ist das Fieber?",
+            "tr": {
+              "uk": "Яка температура?",
+              "en": "How high is the fever?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "39 Grad. Und er hustet.",
+            "tr": {
+              "uk": "39. І він кашляє.",
+              "en": "39 degrees. And he’s coughing."
+            },
+            "wrong": [
+              "Neununddreißig Euro, bitte.",
+              "Im zweiten Stock."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Isst und trinkt er normal?",
+            "tr": {
+              "uk": "Він нормально їсть і п’є?",
+              "en": "Is he eating and drinking normally?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Er trinkt, aber er isst nicht.",
+            "tr": {
+              "uk": "П’є, але не їсть.",
+              "en": "He’s drinking, but not eating."
+            },
+            "wrong": [
+              "Er wohnt in Wohnung drei.",
+              "Er spricht nur wenig Deutsch."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Ich gebe Ihnen einen Fiebersaft. Er bleibt bitte drei Tage zu Hause.",
+            "tr": {
+              "uk": "Я дам Вам жарознижувальний сироп. Будь ласка, хай він три дні побуде вдома.",
+              "en": "I’ll give you a fever syrup. Please keep him at home for three days."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Brauche ich eine Bescheinigung für die Kita?",
+            "tr": {
+              "uk": "Мені потрібна довідка для садочка?",
+              "en": "Do I need a certificate for daycare?"
+            },
+            "wrong": [
+              "Brauchen Sie eine Tüte?",
+              "Haben Sie auch kleinere Größen?"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
