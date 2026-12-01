@@ -1,0 +1,348 @@
+{
+  "id": "m10",
+  "icon": "🏡",
+  "title": "Nachbarn & Small Talk",
+  "titleTr": {
+    "uk": "Сусіди і коротка розмова",
+    "en": "Neighbours & small talk"
+  },
+  "info": {
+    "title": {
+      "uk": "Знайомства поруч із домом",
+      "en": "Getting to know people nearby"
+    },
+    "paragraphs": [
+      {
+        "uk": "Із сусідами вітаються в під’їзді: «Hallo» або «Guten Tag». Хто нещодавно в’їхав, часто коротко представляється. Розмова про погоду, дітей чи будинок — хороший початок. Багато житла і роботи знаходять через знайомих.",
+        "en": "Neighbours greet each other in the stairwell: “Hallo” or “Guten Tag”. People who have just moved in often introduce themselves briefly. Talking about the weather, children or the building is a good start. Many flats and jobs are found through people you know."
+      },
+      {
+        "uk": "Сусіди часто приймають посилки одне для одного. Записка в поштовій скриньці підкаже, де ваша посилка.",
+        "en": "Neighbours often accept parcels for each other. A note in your letterbox tells you where your parcel is."
+      },
+      {
+        "uk": "«du» чи «Sie»? Із сусідами зазвичай «Sie», доки хтось не запропонує «du». Серед молоді та батьків на майданчику часто швидко переходять на «du».",
+        "en": "“du” or “Sie”? With neighbours usually “Sie” until someone offers “du”. Among young people and parents at the playground, people often switch to “du” quickly."
+      },
+      {
+        "uk": "Де знайомитися: сусідський центр (Nachbarschaftstreff), кафе для батьків, спортивний клуб, бібліотека, церковна громада — часто безкоштовно.",
+        "en": "Where to meet people: neighbourhood centre (Nachbarschaftstreff), parents’ café, sports club, library, church community — often free of charge."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m10l1",
+      "title": "Im Treppenhaus",
+      "titleTr": {
+        "uk": "У під’їзді",
+        "en": "In the stairwell"
+      },
+      "canDo": {
+        "id": "cando-m10l1",
+        "de": "Ich kann mich Nachbarn vorstellen und ein kurzes Gespräch führen.",
+        "tr": {
+          "uk": "Я можу представитися сусідам і коротко поговорити.",
+          "en": "I can introduce myself to neighbours and have a short chat."
+        }
+      },
+      "mission": {
+        "id": "mission-m10l1",
+        "de": "Schönes Wochenende!",
+        "tr": {
+          "uk": "Привітайтеся із сусідом чи сусідкою в під’їзді і скажіть одне речення: «Schönes Wetter heute, oder?» або «Schönes Wochenende!»",
+          "en": "Greet a neighbour in the stairwell and say one sentence: “Schönes Wetter heute, oder?” or “Schönes Wochenende!”"
+        }
+      },
+      "items": [
+        {
+          "id": "m10l1-nachbarin",
+          "de": "die Nachbarin",
+          "tr": {
+            "uk": "сусідка",
+            "en": "the (female) neighbour"
+          },
+          "note": {
+            "uk": "Чоловік: der Nachbar.",
+            "en": "Male: der Nachbar."
+          }
+        },
+        {
+          "id": "m10l1-treppenhaus",
+          "de": "das Treppenhaus",
+          "tr": {
+            "uk": "під’їзд, сходова клітка",
+            "en": "the stairwell"
+          }
+        },
+        {
+          "id": "m10l1-paket",
+          "de": "das Paket",
+          "tr": {
+            "uk": "посилка",
+            "en": "the parcel"
+          }
+        },
+        {
+          "id": "m10l1-wetter",
+          "de": "das Wetter",
+          "tr": {
+            "uk": "погода",
+            "en": "the weather"
+          }
+        },
+        {
+          "id": "m10l1-neu",
+          "de": "Ich bin neu hier. Ich wohne im dritten Stock.",
+          "tr": {
+            "uk": "Я тут нова. Я живу на третьому поверсі.",
+            "en": "I’m new here. I live on the third floor."
+          }
+        },
+        {
+          "id": "m10l1-schoen",
+          "de": "Schönes Wetter heute, oder?",
+          "tr": {
+            "uk": "Гарна сьогодні погода, правда?",
+            "en": "Nice weather today, isn’t it?"
+          },
+          "note": {
+            "uk": "«oder?» наприкінці — як «правда?». Так легко почати розмову.",
+            "en": "“oder?” at the end works like “isn’t it?”. An easy way to start a chat."
+          }
+        },
+        {
+          "id": "m10l1-annehmen",
+          "de": "Können Sie ein Paket für mich annehmen?",
+          "tr": {
+            "uk": "Чи можете Ви прийняти посилку для мене?",
+            "en": "Could you accept a parcel for me?"
+          }
+        },
+        {
+          "id": "m10l1-fuersie",
+          "de": "Ich habe ein Paket für Sie.",
+          "tr": {
+            "uk": "У мене є посилка для Вас.",
+            "en": "I have a parcel for you."
+          }
+        },
+        {
+          "id": "m10l1-wielange",
+          "de": "Wie lange wohnen Sie schon hier?",
+          "tr": {
+            "uk": "Як довго Ви вже тут живете?",
+            "en": "How long have you lived here?"
+          }
+        },
+        {
+          "id": "m10l1-wochenende",
+          "de": "Schönes Wochenende!",
+          "tr": {
+            "uk": "Гарних вихідних!",
+            "en": "Have a nice weekend!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m10l2",
+      "title": "Zusammen etwas planen",
+      "titleTr": {
+        "uk": "Разом щось спланувати",
+        "en": "Planning something together"
+      },
+      "canDo": {
+        "id": "cando-m10l2",
+        "de": "Ich kann mit jemandem zusammen etwas planen: Tag, Uhrzeit und wer was macht.",
+        "tr": {
+          "uk": "Я можу з кимось разом щось спланувати: день, час і хто що робить.",
+          "en": "I can plan something together with someone: day, time and who does what."
+        }
+      },
+      "mission": {
+        "id": "mission-m10l2",
+        "de": "Wann haben Sie Zeit?",
+        "tr": {
+          "uk": "Домовтеся з кимось німецькою про щось маленьке — прогулянку, каву чи гру на майданчику: день, час, хто що приносить. Або зіграйте діалог.",
+          "en": "Arrange something small with someone in German — a walk, a coffee or playtime at the playground: day, time, who brings what. Or play the dialogue."
+        }
+      },
+      "items": [
+        {
+          "id": "m10l2-fest",
+          "de": "das Fest",
+          "tr": {
+            "uk": "свято",
+            "en": "the party, celebration"
+          }
+        },
+        {
+          "id": "m10l2-spielplatz",
+          "de": "der Spielplatz",
+          "tr": {
+            "uk": "дитячий майданчик",
+            "en": "the playground"
+          }
+        },
+        {
+          "id": "m10l2-wollen",
+          "de": "Wollen wir zusammen ein Fest machen?",
+          "tr": {
+            "uk": "Давайте разом влаштуємо свято?",
+            "en": "Shall we have a party together?"
+          },
+          "note": {
+            "uk": "Так пропонують ідею — і так само на усній частині іспиту DTZ: «Wollen wir …?», «Wie wäre es mit …?»",
+            "en": "This is how you suggest an idea — also in the DTZ speaking exam: “Wollen wir …?”, “Wie wäre es mit …?”"
+          }
+        },
+        {
+          "id": "m10l2-zeit",
+          "de": "Wann haben Sie Zeit?",
+          "tr": {
+            "uk": "Коли у Вас є час?",
+            "en": "When do you have time?"
+          }
+        },
+        {
+          "id": "m10l2-passt",
+          "de": "Am Samstag passt es mir gut.",
+          "tr": {
+            "uk": "У суботу мені добре підходить.",
+            "en": "Saturday suits me well."
+          }
+        },
+        {
+          "id": "m10l2-kann",
+          "de": "Am Sonntag kann ich leider nicht.",
+          "tr": {
+            "uk": "У неділю я, на жаль, не можу.",
+            "en": "Unfortunately I can’t on Sunday."
+          }
+        },
+        {
+          "id": "m10l2-kuchen",
+          "de": "Ich bringe einen Kuchen mit.",
+          "tr": {
+            "uk": "Я принесу пиріг.",
+            "en": "I’ll bring a cake."
+          }
+        },
+        {
+          "id": "m10l2-getraenke",
+          "de": "Wer kümmert sich um die Getränke?",
+          "tr": {
+            "uk": "Хто подбає про напої?",
+            "en": "Who will take care of the drinks?"
+          }
+        },
+        {
+          "id": "m10l2-idee",
+          "de": "Das ist eine gute Idee!",
+          "tr": {
+            "uk": "Це хороша ідея!",
+            "en": "That’s a good idea!"
+          }
+        },
+        {
+          "id": "m10l2-so",
+          "de": "Dann machen wir das so.",
+          "tr": {
+            "uk": "Тоді так і зробимо.",
+            "en": "Then let’s do it like that."
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "Із сусідкою: плануємо свято у дворі",
+          "en": "With your neighbour: planning a courtyard party"
+        },
+        "partner": "Nachbarin",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Hallo Frau Kovalenko! Im Sommer wollen wir ein Hoffest machen. Machen Sie mit?",
+            "tr": {
+              "uk": "Привіт, пані Коваленко! Влітку ми хочемо влаштувати свято у дворі. Долучитеся?",
+              "en": "Hello Ms Kovalenko! We want to have a courtyard party in summer. Will you join in?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ja, gern! Das ist eine gute Idee.",
+            "tr": {
+              "uk": "Так, залюбки! Це хороша ідея.",
+              "en": "Yes, gladly! That’s a good idea."
+            },
+            "wrong": [
+              "Nein, ich bezahle bar.",
+              "Ja, ich habe Fieber."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Wann haben Sie Zeit? Am Samstag oder am Sonntag?",
+            "tr": {
+              "uk": "Коли у Вас є час? У суботу чи в неділю?",
+              "en": "When do you have time? Saturday or Sunday?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Am Samstag passt es mir gut. Am Sonntag kann ich leider nicht.",
+            "tr": {
+              "uk": "У суботу мені добре підходить. У неділю, на жаль, не можу.",
+              "en": "Saturday suits me well. Unfortunately I can’t on Sunday."
+            },
+            "wrong": [
+              "Um zehn Uhr habe ich einen Arzttermin.",
+              "Ich suche eine Wohnung."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Prima. Was bringen Sie mit?",
+            "tr": {
+              "uk": "Чудово. Що Ви принесете?",
+              "en": "Great. What will you bring?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ich bringe einen Kuchen mit. Wer kümmert sich um die Getränke?",
+            "tr": {
+              "uk": "Я принесу пиріг. А хто подбає про напої?",
+              "en": "I’ll bring a cake. Who will take care of the drinks?"
+            },
+            "wrong": [
+              "Ich bringe meinen Pass mit.",
+              "Ich bringe das Altpapier mit."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Das mache ich. Und die Kinder können auf dem Spielplatz spielen.",
+            "tr": {
+              "uk": "Це я візьму на себе. А діти можуть гратися на майданчику.",
+              "en": "I’ll do that. And the children can play at the playground."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Super. Dann machen wir das so!",
+            "tr": {
+              "uk": "Чудово. Тоді так і зробимо!",
+              "en": "Great. Then let’s do it like that!"
+            },
+            "wrong": [
+              "Mein Bauch tut weh.",
+              "Wo finde ich den Reis?"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

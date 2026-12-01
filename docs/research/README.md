@@ -26,8 +26,8 @@ Grundlagen, auf die sich Design- und Inhaltsentscheidungen stützen. Neue Featur
 | 7 | Trauma-sensibler Inhalts-Check | ✅ 2026-11-30 |
 | 8 | Can-do-Meilensteine, Tage mit Deutsch | ✅ 2026-12-01 (siehe Fortschritt). „Im echten Leben benutzt“ umgesetzt, Wirkung mit Testnutzerin prüfen |
 | 9 | Wenn-dann-Plan, Erinnerung ohne Server | ✅ 2026-12-01 (siehe Wenn-dann-Plan): standardmäßig aus, .ics für den eigenen Kalender. Offen: Test auf echten Handys |
-| 10 | Neue Szenarien nach Bedarf | 🟡 2026-12-01 Runde 1: Kita & Schule, Kinderarzt (+ Sofort-Hilfe „Kind krank“). Runde 2 (Jobcenter/Ausländerbehörde, Arbeit, Nachbarn) und Slot-Variation folgen |
-| 11 | „Brief verstehen“ und DTZ-nahe Formate | ✅ 2026-12-01 (siehe Brief verstehen & E-Mail schreiben): 3 Musterbriefe, 3 E-Mail-Aufgaben. Dialog „gemeinsam planen“ folgt mit dem Nachbarn-Modul |
+| 10 | Neue Szenarien nach Bedarf | ✅ 2026-12-01: Kita & Schule, Kinderarzt, Jobcenter & Ausländerbehörde, Arbeit & Anerkennung, Nachbarn & Small Talk (+ Sofort-Hilfe „Kind krank“). Offen: Satzbausteine mit Slot-Variation als Übungsart |
+| 11 | „Brief verstehen“ und DTZ-nahe Formate | ✅ 2026-12-01 (siehe Brief verstehen & E-Mail schreiben): 3 Musterbriefe, 3 E-Mail-Aufgaben. Dialog „gemeinsam planen“ in m10l2 |
 | 12 | Mittelfristig | offen |
 | 13 | Mini-Missionen und Offline-Teilen | ✅ 2026-12-01 (siehe Fortschritt): Mission pro Lektion, Liste teilen, Spickzettel mit Dialog-Skript fürs Rollenspiel mit echter Person |
 | 14 | Verbreitung über Messenger und Kurse | 🟡 2026-12-01 technisch umgesetzt: Link-Vorschau, Messenger-Hinweis, „Offline bereit“, App teilen (siehe PWA & Deployment). Offen: Test auf echten Handys, Angebot in Kursen, A1/A2-Kennzeichnung |

@@ -1,0 +1,466 @@
+{
+  "id": "m8",
+  "icon": "🏢",
+  "title": "Jobcenter & Ausländerbehörde",
+  "titleTr": {
+    "uk": "Jobcenter і відомство у справах іноземців",
+    "en": "Job centre & immigration office"
+  },
+  "info": {
+    "title": {
+      "uk": "Як діяти з установами",
+      "en": "Dealing with the offices"
+    },
+    "paragraphs": [
+      {
+        "uk": "Багато установ дають записи (Termine) лише онлайн. На сайті міста шукайте «Termin buchen» або «Online-Terminvergabe». Нові терміни часто з’являються рано-вранці. Якщо онлайн не виходить — напишіть e-mail або зателефонуйте і запишіть дату звернення.",
+        "en": "Many offices only give appointments (Termine) online. On the city’s website look for “Termin buchen” or “Online-Terminvergabe”. New slots often appear early in the morning. If it doesn’t work online, write an email or call — and note the date you asked."
+      },
+      {
+        "uk": "Ausländerbehörde (відомство у справах іноземців) відповідає за дозволи на перебування. Подавайте заяву на продовження вчасно, до закінчення строку. Поки рішення не готове, часто видають Fiktionsbescheinigung — довідку, що ваш дозвіл діє далі.",
+        "en": "The Ausländerbehörde (immigration office) handles residence permits. Apply for an extension in good time, before it expires. While the decision is pending you often get a Fiktionsbescheinigung — a certificate that your permit still applies."
+      },
+      {
+        "uk": "Jobcenter допомагає з виплатами для забезпечення життя і з пошуком роботи. Вашу контактну особу часто називають Arbeitsvermittler(in) або Integrationsfachkraft. Питайте про мовні курси.",
+        "en": "The job centre helps with basic income support and with finding work. Your contact person is often called Arbeitsvermittler(in) or Integrationsfachkraft. Ask about language courses."
+      },
+      {
+        "uk": "Беріть із собою копії, оригінали залишайте собі. Просіть підтвердження отримання документів. Безкоштовна допомога: Migrationsberatung für Erwachsene (MBE) і Jugendmigrationsdienst (до 27 років).",
+        "en": "Bring copies and keep the originals. Ask for a confirmation that your documents were received. Free help: Migrationsberatung für Erwachsene (MBE) and Jugendmigrationsdienst (up to age 27)."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m8l1",
+      "title": "Einen Termin bekommen",
+      "titleTr": {
+        "uk": "Отримати запис",
+        "en": "Getting an appointment"
+      },
+      "canDo": {
+        "id": "cando-m8l1",
+        "de": "Ich kann nach einem freien Termin fragen und sagen, dass ich online keinen finde.",
+        "tr": {
+          "uk": "Я можу запитати про вільний термін і сказати, що онлайн вільних термінів немає.",
+          "en": "I can ask for a free appointment and say that I can’t find one online."
+        }
+      },
+      "mission": {
+        "id": "mission-m8l1",
+        "de": "Wann gibt es wieder freie Termine?",
+        "tr": {
+          "uk": "Знайдіть на сайті свого міста сторінку запису до Ausländerbehörde або Bürgeramt (шукайте «Termin buchen») і збережіть посилання в телефоні.",
+          "en": "Find the booking page for the immigration office or citizens’ office on your city’s website (look for “Termin buchen”) and save the link on your phone."
+        }
+      },
+      "items": [
+        {
+          "id": "m8l1-terminvergabe",
+          "de": "die Terminvergabe",
+          "tr": {
+            "uk": "запис на прийом (система)",
+            "en": "appointment booking"
+          }
+        },
+        {
+          "id": "m8l1-sprechzeiten",
+          "de": "die Sprechzeiten",
+          "tr": {
+            "uk": "години прийому",
+            "en": "office hours"
+          },
+          "note": {
+            "uk": "Зазвичай у множині — тому «die».",
+            "en": "Usually plural — so “die”."
+          }
+        },
+        {
+          "id": "m8l1-bestaetigung",
+          "de": "die Bestätigung",
+          "tr": {
+            "uk": "підтвердження",
+            "en": "the confirmation"
+          }
+        },
+        {
+          "id": "m8l1-wartezeit",
+          "de": "die Wartezeit",
+          "tr": {
+            "uk": "час очікування",
+            "en": "the waiting time"
+          }
+        },
+        {
+          "id": "m8l1-email",
+          "de": "die E-Mail-Adresse",
+          "tr": {
+            "uk": "адреса електронної пошти",
+            "en": "the email address"
+          }
+        },
+        {
+          "id": "m8l1-frei",
+          "de": "Gibt es einen freien Termin?",
+          "tr": {
+            "uk": "Чи є вільний термін?",
+            "en": "Is there a free appointment?"
+          }
+        },
+        {
+          "id": "m8l1-online",
+          "de": "Ich finde online keinen Termin.",
+          "tr": {
+            "uk": "Я не можу знайти вільний термін онлайн.",
+            "en": "I can’t find an appointment online."
+          }
+        },
+        {
+          "id": "m8l1-wieder",
+          "de": "Wann gibt es wieder freie Termine?",
+          "tr": {
+            "uk": "Коли знову будуть вільні терміни?",
+            "en": "When will there be free appointments again?"
+          }
+        },
+        {
+          "id": "m8l1-schicken",
+          "de": "Können Sie mir bitte einen Termin per E-Mail schicken?",
+          "tr": {
+            "uk": "Чи можете Ви надіслати мені запис e-mail-ом?",
+            "en": "Could you please send me an appointment by email?"
+          }
+        },
+        {
+          "id": "m8l1-gebucht",
+          "de": "Ich habe online einen Termin gebucht.",
+          "tr": {
+            "uk": "У мене є запис, зроблений онлайн.",
+            "en": "I booked an appointment online."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8l2",
+      "title": "Bei der Ausländerbehörde",
+      "titleTr": {
+        "uk": "У відомстві у справах іноземців",
+        "en": "At the immigration office"
+      },
+      "canDo": {
+        "id": "cando-m8l2",
+        "de": "Ich kann bei der Ausländerbehörde sagen, dass ich meine Aufenthaltserlaubnis verlängern möchte.",
+        "tr": {
+          "uk": "Я можу сказати у відомстві у справах іноземців, що хочу продовжити дозвіл на перебування.",
+          "en": "I can tell the immigration office that I want to extend my residence permit."
+        }
+      },
+      "mission": {
+        "id": "mission-m8l2",
+        "de": "Meine Aufenthaltserlaubnis läuft bald ab.",
+        "tr": {
+          "uk": "Подивіться, до якої дати діє ваш дозвіл на перебування, і запишіть нагадування в календар за 2–3 місяці до цієї дати. Зіграйте діалог із кимось.",
+          "en": "Check until when your residence permit is valid and set a calendar reminder 2–3 months before. Play the dialogue with someone."
+        }
+      },
+      "items": [
+        {
+          "id": "m8l2-erlaubnis",
+          "de": "die Aufenthaltserlaubnis",
+          "tr": {
+            "uk": "дозвіл на перебування",
+            "en": "the residence permit"
+          }
+        },
+        {
+          "id": "m8l2-verlaengerung",
+          "de": "die Verlängerung",
+          "tr": {
+            "uk": "продовження",
+            "en": "the extension"
+          }
+        },
+        {
+          "id": "m8l2-fiktion",
+          "de": "die Fiktionsbescheinigung",
+          "tr": {
+            "uk": "тимчасова довідка про право перебування",
+            "en": "provisional residence certificate"
+          },
+          "note": {
+            "uk": "Підтверджує, що ваш дозвіл діє, поки установа ухвалює рішення.",
+            "en": "Confirms that your permit still applies while the office decides."
+          }
+        },
+        {
+          "id": "m8l2-passfoto",
+          "de": "das Passfoto",
+          "tr": {
+            "uk": "фото на паспорт",
+            "en": "the passport photo"
+          }
+        },
+        {
+          "id": "m8l2-formular",
+          "de": "das Antragsformular",
+          "tr": {
+            "uk": "бланк заяви",
+            "en": "the application form"
+          }
+        },
+        {
+          "id": "m8l2-laeuft",
+          "de": "Meine Aufenthaltserlaubnis läuft bald ab.",
+          "tr": {
+            "uk": "Мій дозвіл на перебування скоро закінчується.",
+            "en": "My residence permit expires soon."
+          },
+          "note": {
+            "uk": "«ablaufen» розділяється: läuft … ab.",
+            "en": "“ablaufen” splits: läuft … ab."
+          }
+        },
+        {
+          "id": "m8l2-verlaengern",
+          "de": "Ich möchte meine Aufenthaltserlaubnis verlängern.",
+          "tr": {
+            "uk": "Я хочу продовжити свій дозвіл на перебування.",
+            "en": "I would like to extend my residence permit."
+          }
+        },
+        {
+          "id": "m8l2-dauert",
+          "de": "Wie lange dauert das?",
+          "tr": {
+            "uk": "Скільки часу це займе?",
+            "en": "How long does it take?"
+          }
+        },
+        {
+          "id": "m8l2-unterlagen",
+          "de": "Welche Unterlagen brauche ich noch?",
+          "tr": {
+            "uk": "Які документи мені ще потрібні?",
+            "en": "Which documents do I still need?"
+          }
+        },
+        {
+          "id": "m8l2-bekomme",
+          "de": "Bekomme ich eine Fiktionsbescheinigung?",
+          "tr": {
+            "uk": "Чи отримаю я тимчасову довідку?",
+            "en": "Will I get a provisional certificate?"
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "У відомстві у справах іноземців: продовжити дозвіл",
+          "en": "At the immigration office: extending your permit"
+        },
+        "partner": "Sachbearbeiterin",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Guten Tag. Was kann ich für Sie tun?",
+            "tr": {
+              "uk": "Добрий день. Чим можу допомогти?",
+              "en": "Hello. What can I do for you?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Guten Tag. Meine Aufenthaltserlaubnis läuft bald ab. Ich möchte sie verlängern.",
+            "tr": {
+              "uk": "Добрий день. Мій дозвіл на перебування скоро закінчується. Я хочу його продовжити.",
+              "en": "Hello. My residence permit expires soon. I would like to extend it."
+            },
+            "wrong": [
+              "Guten Tag. Ich suche einen Kita-Platz.",
+              "Guten Tag. Die Heizung ist kaputt."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Haben Sie Ihren Pass und ein Passfoto dabei?",
+            "tr": {
+              "uk": "У Вас є з собою паспорт і фото?",
+              "en": "Do you have your passport and a photo with you?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ja, hier sind mein Pass und ein Passfoto.",
+            "tr": {
+              "uk": "Так, ось мій паспорт і фото.",
+              "en": "Yes, here are my passport and a photo."
+            },
+            "wrong": [
+              "Nein, danke. Ich habe eine Tasche.",
+              "Ja, ich bezahle bar."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Danke. Füllen Sie bitte dieses Antragsformular aus.",
+            "tr": {
+              "uk": "Дякую. Заповніть, будь ласка, цей бланк заяви.",
+              "en": "Thank you. Please fill in this application form."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Wie lange dauert das?",
+            "tr": {
+              "uk": "Скільки часу це займе?",
+              "en": "How long does it take?"
+            },
+            "wrong": [
+              "Wo finde ich den Reis?",
+              "Wie alt ist Ihre Tochter?"
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Ein paar Wochen. Bis dahin bekommen Sie eine Fiktionsbescheinigung.",
+            "tr": {
+              "uk": "Кілька тижнів. До того часу Ви отримаєте тимчасову довідку.",
+              "en": "A few weeks. Until then you’ll get a provisional certificate."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Gut, vielen Dank für Ihre Hilfe.",
+            "tr": {
+              "uk": "Добре, щиро дякую за допомогу.",
+              "en": "Good, thank you very much for your help."
+            },
+            "wrong": [
+              "Ich habe Kopfschmerzen.",
+              "Brauchen Sie eine Tüte?"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "m8l3",
+      "title": "Beim Jobcenter",
+      "titleTr": {
+        "uk": "У Jobcenter",
+        "en": "At the job centre"
+      },
+      "canDo": {
+        "id": "cando-m8l3",
+        "de": "Ich kann beim Jobcenter sagen, was ich gearbeitet habe und was ich suche.",
+        "tr": {
+          "uk": "Я можу розповісти в Jobcenter, ким я працював(ла) і що шукаю.",
+          "en": "I can tell the job centre what work I did and what I’m looking for."
+        }
+      },
+      "mission": {
+        "id": "mission-m8l3",
+        "de": "Ich möchte einen Deutschkurs machen.",
+        "tr": {
+          "uk": "Перед наступною зустріччю в Jobcenter запишіть німецькою три речення про себе: ким ви працювали, що шукаєте, коли можете працювати.",
+          "en": "Before your next job centre meeting, write three sentences about yourself in German: your work, what you’re looking for, when you can work."
+        }
+      },
+      "items": [
+        {
+          "id": "m8l3-vermittler",
+          "de": "der Arbeitsvermittler",
+          "tr": {
+            "uk": "консультант з працевлаштування",
+            "en": "the job adviser"
+          },
+          "note": {
+            "uk": "Жінка: die Arbeitsvermittlerin.",
+            "en": "Female: die Arbeitsvermittlerin."
+          }
+        },
+        {
+          "id": "m8l3-kooperationsplan",
+          "de": "der Kooperationsplan",
+          "tr": {
+            "uk": "план співпраці (з Jobcenter)",
+            "en": "the cooperation plan"
+          },
+          "note": {
+            "uk": "Тут записують ваші кроки: мовний курс, пошук роботи, навчання.",
+            "en": "Your next steps are written here: language course, job search, training."
+          }
+        },
+        {
+          "id": "m8l3-integrationskurs",
+          "de": "der Integrationskurs",
+          "tr": {
+            "uk": "інтеграційний курс",
+            "en": "the integration course"
+          }
+        },
+        {
+          "id": "m8l3-weiterbildung",
+          "de": "die Weiterbildung",
+          "tr": {
+            "uk": "підвищення кваліфікації, навчання",
+            "en": "further training"
+          }
+        },
+        {
+          "id": "m8l3-deutschkurs",
+          "de": "Ich möchte einen Deutschkurs machen.",
+          "tr": {
+            "uk": "Я хочу піти на курс німецької.",
+            "en": "I would like to take a German course."
+          }
+        },
+        {
+          "id": "m8l3-arbeit",
+          "de": "Ich suche Arbeit.",
+          "tr": {
+            "uk": "Я шукаю роботу.",
+            "en": "I’m looking for work."
+          }
+        },
+        {
+          "id": "m8l3-gearbeitet",
+          "de": "Ich habe in der Ukraine als Buchhalterin gearbeitet.",
+          "tr": {
+            "uk": "В Україні я працювала бухгалтеркою.",
+            "en": "In Ukraine I worked as an accountant."
+          },
+          "note": {
+            "uk": "Чоловік: als Buchhalter. Після «als» артикль не потрібен.",
+            "en": "Male: als Buchhalter. No article after “als”."
+          }
+        },
+        {
+          "id": "m8l3-vormittags",
+          "de": "Ich kann nur vormittags arbeiten.",
+          "tr": {
+            "uk": "Я можу працювати лише до обіду.",
+            "en": "I can only work in the mornings."
+          }
+        },
+        {
+          "id": "m8l3-kind",
+          "de": "Mein Kind ist bis zwei Uhr in der Kita.",
+          "tr": {
+            "uk": "Моя дитина в садочку до другої.",
+            "en": "My child is at daycare until two."
+          }
+        },
+        {
+          "id": "m8l3-mitbringen",
+          "de": "Welche Unterlagen soll ich mitbringen?",
+          "tr": {
+            "uk": "Які документи мені принести?",
+            "en": "Which documents should I bring?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -44,5 +44,6 @@ Ziel: Kontrast ≥ 4,5 : 1 (WCAG AA) für Text. **Geprüft 2026-11-30:** alle Te
 - RTL-Layout vorbereiten (für Arabisch/Farsi).
 
 ## Verlauf
+- 2026-12-01: Kopfzeilen-Titel bis zu zwei Zeilen statt abgeschnitten (lange Modulnamen wie „Jobcenter & Ausländerbehörde“ ab 320 px).
 - 2026-11-30: Grünes Theme, Hell/Dunkel.
 - 2026-11-30: Artikelfarben, `lang="de"`, Flaggen entfernt, Vertrauens-Hinweis, Kontraste geprüft (Recherche-Empfehlungen 3, 4, 7).

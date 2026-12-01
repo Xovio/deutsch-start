@@ -4,7 +4,7 @@
 ## Zweck
 Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und Sätzen, einem „Gut zu wissen“-Abschnitt und optional einem Dialog. Reihenfolge = Priorität im Alltag Neuankommender.
 
-## Aktueller Inhalt (250 Einträge)
+## Aktueller Inhalt (320 Einträge)
 | # | Modul | Datei | Lektionen | Dialog in |
 |---|---|---|---|---|
 | 1 | 👋 Erste Schritte | `m1.json` | Hallo & Tschüss · Sich vorstellen · Ich verstehe nicht · Zahlen 0–12 · Zahlen bis 100 | m1l2 (Sprachkurs) |
@@ -14,6 +14,9 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 | 5 | 🏠 Wohnen | `m5.json` | Die Wohnung · Miete & Vermieter · Müll & Hausordnung | m5l2 (Hausmeister) |
 | 6 | 🎒 Kita & Schule | `m6.json` | Ein Platz in der Kita · In der Schule · Krank melden & Elterngespräch | m6l1 (Kita anrufen), m6l3 (Schule: Kind krank) |
 | 7 | 🧸 Beim Kinderarzt | `m7.json` | Termin & Vorsorge · Mein Kind ist krank | m7l2 (Kinderärztin) |
+| 8 | 🏢 Jobcenter & Ausländerbehörde | `m8.json` | Einen Termin bekommen · Bei der Ausländerbehörde · Beim Jobcenter | m8l2 (Aufenthaltserlaubnis verlängern) |
+| 9 | 💼 Arbeit & Anerkennung | `m9.json` | Beruf & Anerkennung · Am Arbeitsplatz | m9l2 (beim Chef krankmelden) |
+| 10 | 🏡 Nachbarn & Small Talk | `m10.json` | Im Treppenhaus · Zusammen etwas planen | m10l2 (Hoffest planen, DTZ „gemeinsam planen“) |
 
 ## Wie es funktioniert
 - Datenmodell in `src/content/types.ts`: `Module` → `Lesson` → `Item` (`id`, `de`, `tr.{uk,en}`, optional `note`), `Lesson.dialog` optional, `Lesson.canDo` und `Lesson.mission` Pflicht (siehe [Fortschritt](../fortschritt/README.md)).
@@ -42,7 +45,8 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 
 ## Offene Punkte & Ideen
 - Ukrainische Übersetzungen von Muttersprachlerin gegenlesen lassen (alle Module).
-- Weitere Module: Unterwegs (ÖPNV, Deutschlandticket), Arbeit & Jobcenter, Uhrzeit & Termine, Bank & Post.
+- Weitere Module: Unterwegs (ÖPNV, Deutschlandticket), Uhrzeit & Termine, Bank & Post.
+- Modul 3 (Behörden) und Modul 8 überschneiden sich leicht (Jobcenter, Ausländerbehörde als Wörter in m3l1). Bewusst: m3 = Grundwortschatz, m8 = konkrete Gespräche.
 - Satzbausteine mit Slot-Variation („Ich brauche **einen Termin / ein Formular / eine Bescheinigung**“) als eigene Übungsart (Recherche-Empfehlung 10, noch offen).
 - Freischaltlogik? Bewusst keine: alle Module sind frei wählbar.
 - Einstufung: Wer schon etwas kann, sollte Lektionen überspringen können.
@@ -51,5 +55,6 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 2026-11-30: Module 1–2 (MVP), danach Module 3–5 mit Dialogen.
 - 2026-11-30: Kontrastive Grammatikhinweise, Trauma-Check der Inhalte (Recherche-Empfehlungen 6 + 7).
 - 2026-12-01: „Ich kann …“-Satz für jede der 19 Lektionen (Recherche-Empfehlung 8).
+- 2026-12-01: Module 8 (Jobcenter & Ausländerbehörde), 9 (Arbeit & Anerkennung), 10 (Nachbarn & Small Talk), 70 neue Einträge, 3 Dialoge (Recherche-Empfehlung 10, Runde 2).
 - 2026-12-01: Module 6 (Kita & Schule) und 7 (Kinderarzt), 51 neue Einträge, 3 Dialoge (Recherche-Empfehlung 10, Runde 1).
 - 2026-12-01: Mini-Mission für jede Lektion, Spickzettel pro Modul (Recherche-Empfehlung 13).

@@ -71,7 +71,7 @@ h2 { font-size: 1.1rem; }
   padding: calc(8px + env(safe-area-inset-top)) 8px 8px;
   background: var(--bg);
 }
-.topbar-title { flex: 1; font-size: 1.2rem; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar-title { flex: 1; font-size: 1.2rem; line-height: 1.25; text-align: center; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
 .icon-btn, .icon-spacer { width: 44px; height: 44px; flex: none; }
 .icon-btn { border: none; background: transparent; border-radius: 50%; font-size: 1.3rem; }
 .icon-btn:hover { background: var(--primary-soft); }

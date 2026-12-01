@@ -35,4 +35,5 @@ Startseite: zwei Kacheln „Briefe verstehen“ und „E-Mail schreiben“ unter
 - Ukrainische Texte gegenlesen lassen, Musterbriefe von einer Beratungsstelle prüfen lassen.
 
 ## Verlauf
+- 2026-12-01: Musterbrief „Einladung“: „Bürgergeld“ durch „Leistungen“ ersetzt (Name der Leistung nach der Reform offen).
 - 2026-12-01: 3 Musterbriefe, 3 Schreibaufgaben (Recherche-Empfehlung 11).

@@ -1,0 +1,344 @@
+{
+  "id": "m9",
+  "icon": "💼",
+  "title": "Arbeit & Anerkennung",
+  "titleTr": {
+    "uk": "Робота і визнання дипломів",
+    "en": "Work & recognition"
+  },
+  "info": {
+    "title": {
+      "uk": "Робота в Німеччині",
+      "en": "Working in Germany"
+    },
+    "paragraphs": [
+      {
+        "uk": "Диплом або професійну освіту з-за кордону можна визнати (Anerkennung). Для деяких професій це обов’язково (наприклад, лікарка, медсестра, вчителька), для інших — допомагає знайти роботу. Інформація кількома мовами: сайт «Anerkennung in Deutschland» і консультації мережі IQ.",
+        "en": "A degree or vocational qualification from abroad can be recognised (Anerkennung). For some professions it is required (e.g. doctor, nurse, teacher); for others it helps you find work. Information in several languages: the “Anerkennung in Deutschland” website and the IQ network’s counselling."
+      },
+      {
+        "uk": "Свідоцтва й дипломи зазвичай має перекласти присяжний перекладач у Німеччині. Спершу запитайте, чи можуть оплатити ці витрати (наприклад, Jobcenter).",
+        "en": "Certificates and diplomas usually have to be translated by a sworn translator in Germany. Ask first whether the costs can be covered (e.g. by the job centre)."
+      },
+      {
+        "uk": "Уважно читайте трудовий договір (Arbeitsvertrag) перед підписанням: робочий час, зарплата (брутто/нетто), відпустка, випробувальний термін. У Німеччині є законна мінімальна зарплата (Mindestlohn).",
+        "en": "Read the employment contract (Arbeitsvertrag) carefully before signing: working hours, pay (gross/net), holidays, probation period. Germany has a statutory minimum wage (Mindestlohn)."
+      },
+      {
+        "uk": "Якщо ви захворіли, повідомте роботодавця в перший день зранку. Довідка від лікаря (Krankmeldung) часто потрібна з четвертого дня — запитайте на роботі, з якого саме.",
+        "en": "If you are ill, tell your employer on the first morning. A doctor’s note (Krankmeldung) is often needed from the fourth day — ask at work from when exactly."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "m9l1",
+      "title": "Beruf & Anerkennung",
+      "titleTr": {
+        "uk": "Професія і визнання",
+        "en": "Profession & recognition"
+      },
+      "canDo": {
+        "id": "cando-m9l1",
+        "de": "Ich kann meinen Beruf nennen und nach der Anerkennung meines Abschlusses fragen.",
+        "tr": {
+          "uk": "Я можу назвати свою професію і запитати про визнання диплома.",
+          "en": "I can name my profession and ask about getting my qualification recognised."
+        }
+      },
+      "mission": {
+        "id": "mission-m9l1",
+        "de": "Ich möchte meinen Abschluss anerkennen lassen.",
+        "tr": {
+          "uk": "Відкрийте сайт «Anerkennung in Deutschland» і перевірте, чи потрібне визнання для вашої професії. Запишіть німецьку назву своєї професії.",
+          "en": "Open the “Anerkennung in Deutschland” website and check whether your profession needs recognition. Write down the German name of your profession."
+        }
+      },
+      "items": [
+        {
+          "id": "m9l1-anerkennung",
+          "de": "die Anerkennung",
+          "tr": {
+            "uk": "визнання (диплома)",
+            "en": "recognition (of a qualification)"
+          }
+        },
+        {
+          "id": "m9l1-abschluss",
+          "de": "der Abschluss",
+          "tr": {
+            "uk": "освіта, диплом (про закінчення)",
+            "en": "the qualification, degree"
+          }
+        },
+        {
+          "id": "m9l1-diplom",
+          "de": "das Diplom",
+          "tr": {
+            "uk": "диплом",
+            "en": "the diploma"
+          }
+        },
+        {
+          "id": "m9l1-uebersetzung",
+          "de": "die Übersetzung",
+          "tr": {
+            "uk": "переклад",
+            "en": "the translation"
+          }
+        },
+        {
+          "id": "m9l1-bewerbung",
+          "de": "die Bewerbung",
+          "tr": {
+            "uk": "заявка на роботу",
+            "en": "the job application"
+          }
+        },
+        {
+          "id": "m9l1-gespraech",
+          "de": "das Vorstellungsgespräch",
+          "tr": {
+            "uk": "співбесіда",
+            "en": "the job interview"
+          }
+        },
+        {
+          "id": "m9l1-beruf",
+          "de": "Ich bin Lehrerin von Beruf.",
+          "tr": {
+            "uk": "За фахом я вчителька.",
+            "en": "I’m a teacher by profession."
+          },
+          "note": {
+            "uk": "Чоловік: Ich bin Lehrer von Beruf.",
+            "en": "Male: Ich bin Lehrer von Beruf."
+          }
+        },
+        {
+          "id": "m9l1-anerkennen",
+          "de": "Ich möchte meinen Abschluss anerkennen lassen.",
+          "tr": {
+            "uk": "Я хочу, щоб мій диплом визнали.",
+            "en": "I would like to have my qualification recognised."
+          }
+        },
+        {
+          "id": "m9l1-erfahrung",
+          "de": "Ich habe zehn Jahre Berufserfahrung.",
+          "tr": {
+            "uk": "У мене десять років досвіду роботи.",
+            "en": "I have ten years of work experience."
+          }
+        },
+        {
+          "id": "m9l1-beraten",
+          "de": "Wo kann ich mich beraten lassen?",
+          "tr": {
+            "uk": "Де я можу отримати консультацію?",
+            "en": "Where can I get advice?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9l2",
+      "title": "Am Arbeitsplatz",
+      "titleTr": {
+        "uk": "На роботі",
+        "en": "At work"
+      },
+      "canDo": {
+        "id": "cando-m9l2",
+        "de": "Ich kann mich bei der Arbeit krankmelden und Fragen zu meinem Arbeitsvertrag stellen.",
+        "tr": {
+          "uk": "Я можу повідомити на роботі, що захворів(ла), і поставити запитання про трудовий договір.",
+          "en": "I can call in sick at work and ask questions about my employment contract."
+        }
+      },
+      "mission": {
+        "id": "mission-m9l2",
+        "de": "Ich bin leider krank und kann heute nicht zur Arbeit kommen.",
+        "tr": {
+          "uk": "Зіграйте цей дзвінок із кимось. Якщо у вас є трудовий договір — знайдіть у ньому слова Arbeitszeit, Urlaub і Probezeit.",
+          "en": "Play this call with someone. If you have an employment contract, find the words Arbeitszeit, Urlaub and Probezeit in it."
+        }
+      },
+      "items": [
+        {
+          "id": "m9l2-arbeitgeber",
+          "de": "der Arbeitgeber",
+          "tr": {
+            "uk": "роботодавець",
+            "en": "the employer"
+          }
+        },
+        {
+          "id": "m9l2-kollegin",
+          "de": "die Kollegin",
+          "tr": {
+            "uk": "колега (жінка)",
+            "en": "the (female) colleague"
+          },
+          "note": {
+            "uk": "Чоловік: der Kollege.",
+            "en": "Male: der Kollege."
+          }
+        },
+        {
+          "id": "m9l2-vertrag",
+          "de": "der Arbeitsvertrag",
+          "tr": {
+            "uk": "трудовий договір",
+            "en": "the employment contract"
+          }
+        },
+        {
+          "id": "m9l2-arbeitszeit",
+          "de": "die Arbeitszeit",
+          "tr": {
+            "uk": "робочий час",
+            "en": "working hours"
+          }
+        },
+        {
+          "id": "m9l2-lohn",
+          "de": "der Lohn",
+          "tr": {
+            "uk": "зарплата",
+            "en": "the wage"
+          }
+        },
+        {
+          "id": "m9l2-urlaub",
+          "de": "der Urlaub",
+          "tr": {
+            "uk": "відпустка",
+            "en": "the holiday, leave"
+          }
+        },
+        {
+          "id": "m9l2-probezeit",
+          "de": "die Probezeit",
+          "tr": {
+            "uk": "випробувальний термін",
+            "en": "the probation period"
+          }
+        },
+        {
+          "id": "m9l2-krank",
+          "de": "Ich bin leider krank und kann heute nicht zur Arbeit kommen.",
+          "tr": {
+            "uk": "На жаль, я захворів(ла) і сьогодні не можу прийти на роботу.",
+            "en": "Unfortunately I’m ill and can’t come to work today."
+          }
+        },
+        {
+          "id": "m9l2-schicht",
+          "de": "Wann fängt meine Schicht an?",
+          "tr": {
+            "uk": "Коли починається моя зміна?",
+            "en": "When does my shift start?"
+          }
+        },
+        {
+          "id": "m9l2-zeigen",
+          "de": "Können Sie mir das bitte zeigen?",
+          "tr": {
+            "uk": "Чи можете Ви мені це показати?",
+            "en": "Could you show me that, please?"
+          }
+        }
+      ],
+      "dialog": {
+        "scene": {
+          "uk": "Дзвінок керівникові: ви захворіли",
+          "en": "Calling your boss: you’re ill"
+        },
+        "partner": "Chef",
+        "lines": [
+          {
+            "who": "a",
+            "de": "Bäckerei Krause, Krause am Apparat.",
+            "tr": {
+              "uk": "Пекарня «Краузе», Краузе слухає.",
+              "en": "Krause Bakery, Krause speaking."
+            }
+          },
+          {
+            "who": "b",
+            "de": "Guten Morgen, Herr Krause. Hier ist Olena Kovalenko.",
+            "tr": {
+              "uk": "Доброго ранку, пане Краузе. Це Олена Коваленко.",
+              "en": "Good morning, Mr Krause. This is Olena Kovalenko."
+            },
+            "wrong": [
+              "Guten Morgen. Ich suche einen Kita-Platz.",
+              "Guten Abend. Wo ist Zimmer zwölf?"
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Guten Morgen, Frau Kovalenko. Was gibt’s?",
+            "tr": {
+              "uk": "Доброго ранку, пані Коваленко. Що сталося?",
+              "en": "Good morning, Ms Kovalenko. What’s up?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ich bin leider krank und kann heute nicht zur Arbeit kommen.",
+            "tr": {
+              "uk": "На жаль, я захворіла і сьогодні не можу прийти на роботу.",
+              "en": "Unfortunately I’m ill and can’t come to work today."
+            },
+            "wrong": [
+              "Ich bin leider krank und komme heute früher.",
+              "Ich habe heute keine Lust."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Oh, das tut mir leid. Gehen Sie zum Arzt?",
+            "tr": {
+              "uk": "Ой, мені шкода. Ви підете до лікаря?",
+              "en": "Oh, I’m sorry. Are you going to the doctor?"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Ja, ich habe um zehn Uhr einen Termin.",
+            "tr": {
+              "uk": "Так, у мене запис на десяту.",
+              "en": "Yes, I have an appointment at ten."
+            },
+            "wrong": [
+              "Ja, ich habe einen Kita-Platz.",
+              "Nein, ich wohne im zweiten Stock."
+            ]
+          },
+          {
+            "who": "a",
+            "de": "Gut. Schicken Sie mir bitte die Krankmeldung. Gute Besserung!",
+            "tr": {
+              "uk": "Добре. Надішліть мені, будь ласка, лікарняний. Одужуйте!",
+              "en": "Fine. Please send me the sick note. Get well soon!"
+            }
+          },
+          {
+            "who": "b",
+            "de": "Danke, das mache ich. Auf Wiederhören!",
+            "tr": {
+              "uk": "Дякую, зроблю. До побачення!",
+              "en": "Thanks, I will. Goodbye!"
+            },
+            "wrong": [
+              "Tschüss, Schatz!",
+              "Ich bezahle bar."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
