@@ -16,6 +16,8 @@ Gelernte Wörter dann wiederholen, wenn sie fast vergessen sind, damit sie langf
 ## Dateien
 `src/srs.ts`, `src/App.tsx` (Route `/review`), `src/exercises.ts` (`buildReviewQueue`), `src/storage.ts` (`cards`)
 
+- Artikelkarten (`<itemId>#art`) laufen im selben System, werden aber nur im [Artikeltraining](../artikel/README.md) abgefragt.
+
 ## Offene Punkte & Ideen
 - Algorithmus verfeinern (z. B. FSRS), wenn Nutzungsdaten zeigen, dass Leitner zu grob ist.
 - Tageslimit für neue Wörter / Hinweis, wenn sich viele Wiederholungen stauen.

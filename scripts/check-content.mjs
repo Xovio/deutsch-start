@@ -79,6 +79,51 @@ for (const a of kb.articles) {
   for (const s of a.sources ?? []) if (!/^https:\/\//.test(s.url)) err(w, `source must be https: ${s.url}`);
 }
 
+// Article trainer: rules of thumb must hold for the course's own nouns.
+const art = JSON.parse(readFileSync(join(dir, 'articles.json'), 'utf8'));
+checkTr('articles intro', art.intro);
+art.tips.forEach((tip) => {
+  checkId('articles tip', tip.id);
+  checkTr(`articles ${tip.id}`, tip.text);
+});
+const nouns = [];
+for (const file of files)
+  for (const l of JSON.parse(readFileSync(join(dir, file), 'utf8')).lessons)
+    for (const it of l.items) {
+      const m = it.de.match(/^(der|die|das) (.+)$/);
+      if (m) nouns.push({ id: it.id, article: m[1], word: m[2] });
+    }
+for (const id of art.plural) if (!nouns.some((n) => n.id === id)) err('articles plural', `"${id}" is not a course noun`);
+if (art.rules.filter((r) => r.endings.length === 0).length !== 1) err('articles', 'need exactly one compound rule (no endings)');
+for (const r of art.rules) {
+  checkId('articles rule', r.id);
+  checkTr(`articles ${r.id}`, r.text);
+  if (!['always', 'mostly'].includes(r.strength)) err(r.id, 'strength must be "always" or "mostly"');
+  if (r.endings.length && !['der', 'die', 'das'].includes(r.article)) err(r.id, 'article must be der/die/das');
+  if (r.endings.some((e) => e !== e.toLowerCase())) err(r.id, 'endings must be lower case');
+}
+// Same matching as src/articles.ts: known last word first, otherwise the longest ending.
+const singular = nouns.filter((n) => !art.plural.includes(n.id));
+const matches = {};
+for (const n of singular) {
+  const w = n.word.split(' ').pop().toLowerCase();
+  const base = singular
+    .filter((b) => b !== n && !b.word.includes(' ') && b.word.length >= 3 && w.length > b.word.length && w.endsWith(b.word.toLowerCase()))
+    .sort((a, b) => b.word.length - a.word.length)[0];
+  if (base) {
+    if (base.article !== n.article) err(`articles ${n.id}`, `"${n.article} ${n.word}" looks like a compound of "${base.article} ${base.word}" – article differs`);
+    (matches.compound ??= []).push(`${n.word}←${base.word}`);
+    continue;
+  }
+  let best = null;
+  for (const r of art.rules) for (const e of r.endings) if (w.endsWith(e) && (!best || e.length > best.e.length)) best = { r, e };
+  if (!best) continue;
+  if (best.r.strength === 'always' && best.r.article !== n.article)
+    err(`articles ${n.id}`, `"${n.article} ${n.word}" breaks rule ${best.r.id} (-${best.e}); mark the rule "mostly"`);
+  (matches[best.r.id] ??= []).push(best.r.article === n.article ? n.word : `${n.word}(!${n.article})`);
+}
+if (process.argv.includes('--articles')) console.log(matches);
+
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ` + errors.join('\n- '));
   process.exit(1);

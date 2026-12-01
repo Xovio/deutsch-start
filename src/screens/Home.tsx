@@ -1,3 +1,4 @@
+import { articleStats } from '../articles';
 import { knowledge, modules } from '../content';
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
@@ -27,6 +28,7 @@ export function Home({ state, lang, dueCount, go }: Props) {
   // After a break: a warm welcome instead of guilt or a counter that was "lost".
   const away = daysSince(state.lastActiveDay);
   const welcomeBack = away !== null && away >= 3;
+  const artStats = articleStats(state.cards);
 
   return (
     <div className="screen">
@@ -92,6 +94,21 @@ export function Home({ state, lang, dueCount, go }: Props) {
               {t(lang, 'read')}
             </small>
           </span>
+          <span className="chev">›</span>
+        </button>
+
+        <button className="kb-banner" onClick={() => go('/artikel')}>
+          <span className="module-icon" aria-hidden>
+            🔤
+          </span>
+          <span className="module-text">
+            <strong>{t(lang, 'articlesTitle')}</strong>
+            <small className="muted">{t(lang, 'articlesSub')}</small>
+            <small className="muted">
+              {artStats.learned}/{artStats.total} {t(lang, 'learned')}
+            </small>
+          </span>
+          {artStats.due > 0 && <span className="count">{artStats.due}</span>}
           <span className="chev">›</span>
         </button>
 

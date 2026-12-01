@@ -1,5 +1,5 @@
 # Speicher & Einstellungen
-**Stand:** 2026-11-30 · **Status:** live
+**Stand:** 2026-12-01 · **Status:** live
 
 ## Zweck
 Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein Server.
@@ -12,7 +12,7 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
   lang: 'uk' | 'en' | null,          // null → Sprachauswahl beim Start
   slowSpeech: boolean,
   theme: 'system' | 'light' | 'dark',
-  cards: { [itemId]: { box, due } },  // Wiederholung
+  cards: { [itemId]: { box, due } },  // Wiederholung; "<itemId>#art" = Artikelkarte (siehe features/artikel)
   completedLessons: string[],
   readArticles: string[],
   lastActiveDay: string | null      // JJJJ-MM-TT, nur für die Begrüßung nach einer Pause
