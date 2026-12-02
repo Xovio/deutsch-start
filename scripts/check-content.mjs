@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LANGS = ['uk', 'en'];
-const LEVELS = ['A1', 'A2']; // keep in sync with Level in src/content/types.ts
+const LEVELS = ['A1', 'A2', 'B1']; // keep in sync with Level in src/content/types.ts
 const dir = join(import.meta.dirname, '..', 'src', 'content');
 const errors = [];
 const ids = new Map();
@@ -163,6 +163,7 @@ for (const task of writing.tasks) {
   checkId(w, task.id);
   checkTr(`${w} title`, task.title);
   checkTr(`${w} situation`, task.situation);
+  if (!LEVELS.includes(task.level)) err(w, `level must be one of ${LEVELS.join('/')}`);
   if (!task.subject?.trim()) err(w, 'missing German subject');
   if ((task.steps ?? []).length < 3) err(w, 'needs at least 3 steps');
   for (const s of task.steps ?? []) {
@@ -174,6 +175,30 @@ for (const task of writing.tasks) {
       checkTr(`${w} ${s.id} option ${i} why`, o.why);
     });
   }
+}
+
+// DTZ overview (rec. 16).
+const dtz = JSON.parse(readFileSync(join(dir, 'dtz.json'), 'utf8'));
+checkAsOf('dtz', dtz.asOf);
+checkTr('dtz intro', dtz.intro);
+checkTr('dtz note', dtz.note);
+for (const p of dtz.parts) {
+  checkTr(`dtz part ${p.id} title`, p.title);
+  checkTr(`dtz part ${p.id} text`, p.text);
+  if (p.practice && !/^\/[a-z]+(\/[\w-]+)?$/.test(p.practice)) err(`dtz part ${p.id}`, 'practice must be an app route like /schreiben');
+  if (p.practice?.startsWith('/lesson/') && !ids.has(p.practice.slice(8))) err(`dtz part ${p.id}`, `unknown lesson ${p.practice}`);
+}
+for (const g of dtz.phraseGroups) {
+  checkTr(`dtz ${g.id} title`, g.title);
+  for (const ph of g.phrases) {
+    checkId(`dtz ${g.id}`, ph.id);
+    if (!ph.de?.trim()) err(`dtz ${ph.id}`, 'missing German text');
+    checkTr(`dtz ${ph.id}`, ph.tr);
+  }
+}
+for (const l of dtz.links) {
+  checkTr(`dtz link ${l.id}`, l.text);
+  if (!/^https:\/\//.test(l.url)) err(`dtz link ${l.id}`, 'url must start with https://');
 }
 
 // If-then plan suggestions.

@@ -440,6 +440,14 @@ button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
 .email-line.placeholder { color: var(--muted); }
 .writing-option { white-space: pre-line; text-align: left; }
 
+/* DTZ & B1 */
+.dtz-part h3, .dtz-group { margin: 0 0 6px; font-size: 1.05rem; }
+.dtz-group { margin-top: 16px; }
+.dtz-part p { margin: 0 0 10px; }
+.dtz-link { display: flex; flex-direction: column; gap: 4px; min-height: 44px; color: inherit; text-decoration: none; }
+.dtz-link strong { color: var(--primary); }
+.dtz-link:hover { border-color: var(--primary); }
+
 /* Test „Leben in Deutschland“ */
 .lid-select { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; }
 .lid-stat { margin: 0 0 6px; font-size: 1.1rem; }

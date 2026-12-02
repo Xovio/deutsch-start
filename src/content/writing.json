@@ -3,6 +3,7 @@
     {
       "id": "mail-arzt",
       "icon": "🩺",
+      "level": "A2",
       "title": {
         "uk": "Скасувати запис до лікаря",
         "en": "Cancel a doctor’s appointment"
@@ -150,6 +151,7 @@
     {
       "id": "mail-kita",
       "icon": "🎒",
+      "level": "A2",
       "title": {
         "uk": "Повідомити садочок про хворобу",
         "en": "Tell the daycare your child is ill"
@@ -297,6 +299,7 @@
     {
       "id": "mail-vermieter",
       "icon": "🔧",
+      "level": "A2",
       "title": {
         "uk": "Попросити про ремонт",
         "en": "Ask for a repair"
@@ -435,6 +438,648 @@
               "why": {
                 "uk": "Неввічливо і саркастично.",
                 "en": "Rude and sarcastic."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mail-heizung",
+      "icon": "🔥",
+      "level": "B1",
+      "title": {
+        "uk": "Скарга: не працює опалення",
+        "en": "Complaint: the heating is broken"
+      },
+      "situation": {
+        "uk": "Уже тиждень у вашій квартирі не працює опалення. Ви двічі телефонували в управлінську компанію (Hausverwaltung), але ніхто не прийшов. Напишіть e-mail: опишіть проблему, скажіть, що ви вже зробили, чого ви очікуєте і як з вами зв'язатися.",
+        "en": "The heating in your flat has not worked for a week. You called the property management (Hausverwaltung) twice, but nobody came. Write an email: describe the problem, say what you have already done, what you expect and how to reach you."
+      },
+      "subject": "Heizung defekt – Lindenstraße 12, 2. Stock links",
+      "steps": [
+        {
+          "id": "anrede",
+          "label": {
+            "uk": "Звертання",
+            "en": "Greeting"
+          },
+          "options": [
+            {
+              "de": "Sehr geehrte Damen und Herren,",
+              "ok": true,
+              "why": {
+                "uk": "Ви не знаєте, хто прочитає лист, — стандартне офіційне звертання.",
+                "en": "You don’t know who will read it — the standard formal greeting."
+              }
+            },
+            {
+              "de": "Hey Hausverwaltung,",
+              "ok": false,
+              "why": {
+                "uk": "«Hey» — дуже розмовно. Для скарги потрібен офіційний тон.",
+                "en": "“Hey” is very casual. A complaint needs a formal tone."
+              }
+            },
+            {
+              "de": "Liebe Frau Hausverwaltung,",
+              "ok": false,
+              "why": {
+                "uk": "«Hausverwaltung» — це фірма, а не ім’я людини.",
+                "en": "“Hausverwaltung” is a company, not a person’s name."
+              }
+            }
+          ]
+        },
+        {
+          "id": "problem",
+          "label": {
+            "uk": "Проблема",
+            "en": "Problem"
+          },
+          "options": [
+            {
+              "de": "ich wohne in der Lindenstraße 12 im 2. Stock links. Seit einer Woche funktioniert die Heizung in meiner Wohnung nicht. Die Heizkörper bleiben kalt.",
+              "ok": true,
+              "why": {
+                "uk": "Адреса, з якого часу і що саме не працює — так проблему швидко зрозуміють.",
+                "en": "Address, since when and what exactly is wrong — then the problem is understood quickly."
+              }
+            },
+            {
+              "de": "die Heizung ist kaputt.",
+              "ok": false,
+              "why": {
+                "uk": "Занадто коротко: невідомо, яка квартира і з якого часу.",
+                "en": "Too short: it’s unclear which flat and since when."
+              }
+            },
+            {
+              "de": "Ihre Heizung ist schlecht und Sie sind schuld.",
+              "ok": false,
+              "why": {
+                "uk": "Звинувачення звучить агресивно. Краще спокійно описати факти.",
+                "en": "Blaming sounds aggressive. Calmly describing the facts works better."
+              }
+            }
+          ]
+        },
+        {
+          "id": "getan",
+          "label": {
+            "uk": "Що ви вже зробили",
+            "en": "What you have done"
+          },
+          "options": [
+            {
+              "de": "Ich habe schon zweimal bei Ihnen angerufen, aber leider ist bis jetzt niemand gekommen.",
+              "ok": true,
+              "why": {
+                "uk": "Perfekt (habe angerufen, ist gekommen) — для того, що вже сталося. «leider» звучить ввічливо.",
+                "en": "Perfect tense (habe angerufen, ist gekommen) for what already happened. “leider” sounds polite."
+              }
+            },
+            {
+              "de": "Ich habe die Heizung selbst aufgemacht und repariert.",
+              "ok": false,
+              "why": {
+                "uk": "Ремонт — справа орендодавця. Самостійно розбирати опалення не варто.",
+                "en": "Repairs are the landlord’s job. Don’t take the heating apart yourself."
+              }
+            },
+            {
+              "de": "Ich rufe morgen vielleicht an.",
+              "ok": false,
+              "why": {
+                "uk": "За ситуацією ви вже телефонували двічі.",
+                "en": "In this situation you have already called twice."
+              }
+            }
+          ]
+        },
+        {
+          "id": "erwartung",
+          "label": {
+            "uk": "Чого ви очікуєте",
+            "en": "What you expect"
+          },
+          "options": [
+            {
+              "de": "Es ist sehr kalt, besonders für meine kleine Tochter. Bitte schicken Sie so schnell wie möglich einen Handwerker.",
+              "ok": true,
+              "why": {
+                "uk": "Чітке прохання з причиною. «so schnell wie möglich» — «якнайшвидше».",
+                "en": "A clear request with a reason. “so schnell wie möglich” means “as soon as possible”."
+              }
+            },
+            {
+              "de": "Wenn das nicht sofort repariert wird, zahle ich keine Miete mehr.",
+              "ok": false,
+              "why": {
+                "uk": "Погрози шкодять. Самовільно не платити оренду ризиковано — спершу порадьтеся, наприклад, у Mieterverein.",
+                "en": "Threats backfire. Simply not paying rent is risky — get advice first, e.g. from a tenants’ association (Mieterverein)."
+              }
+            },
+            {
+              "de": "Vielleicht können Sie irgendwann mal kommen.",
+              "ok": false,
+              "why": {
+                "uk": "Занадто розмито — так ремонт може затягнутися.",
+                "en": "Too vague — the repair might take ages."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kontakt",
+          "label": {
+            "uk": "Як з вами зв’язатися",
+            "en": "How to reach you"
+          },
+          "options": [
+            {
+              "de": "Sie erreichen mich unter der Telefonnummer 0170 1234567. Vormittags bin ich immer zu Hause.",
+              "ok": true,
+              "why": {
+                "uk": "Номер і час, коли ви вдома, — майстер зможе домовитися про візит.",
+                "en": "A number and when you are at home — the tradesperson can arrange a visit."
+              }
+            },
+            {
+              "de": "Rufen Sie mich bitte nicht an.",
+              "ok": false,
+              "why": {
+                "uk": "Без контакту майстер не зможе домовитися про візит.",
+                "en": "Without contact details nobody can arrange a visit."
+              }
+            },
+            {
+              "de": "Meine Nummer haben Sie ja.",
+              "ok": false,
+              "why": {
+                "uk": "Не покладайтеся на це — краще написати номер ще раз.",
+                "en": "Don’t rely on that — better to write the number again."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gruss",
+          "label": {
+            "uk": "Завершення",
+            "en": "Closing"
+          },
+          "options": [
+            {
+              "de": "Mit freundlichen Grüßen\nOlena Kovalenko",
+              "ok": true,
+              "why": {
+                "uk": "Стандартне завершення офіційного листа і ваше ім’я.",
+                "en": "The standard closing for a formal email plus your name."
+              }
+            },
+            {
+              "de": "Liebe Grüße und Küsschen",
+              "ok": false,
+              "why": {
+                "uk": "Так пишуть близьким людям, а не установі.",
+                "en": "This is for people close to you, not for an office."
+              }
+            },
+            {
+              "de": "Danke im Voraus, tschüss!",
+              "ok": false,
+              "why": {
+                "uk": "«Tschüss» — розмовне прощання для друзів.",
+                "en": "“Tschüss” is a casual goodbye for friends."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mail-vhs",
+      "icon": "🎓",
+      "level": "B1",
+      "title": {
+        "uk": "Запит про курс німецької",
+        "en": "Asking about a German course"
+      },
+      "situation": {
+        "uk": "Ви хочете відвідувати курс німецької рівня B1 у народному університеті (Volkshochschule). Напишіть e-mail: поясніть, чому пишете, запитайте про дні й час, про догляд за дитиною і про реєстрацію.",
+        "en": "You want to attend a B1 German course at the adult education centre (Volkshochschule). Write an email: explain why you are writing, ask about days and times, childcare and registration."
+      },
+      "subject": "Anfrage: Deutschkurs B1",
+      "steps": [
+        {
+          "id": "anrede",
+          "label": {
+            "uk": "Звертання",
+            "en": "Greeting"
+          },
+          "options": [
+            {
+              "de": "Sehr geehrte Damen und Herren,",
+              "ok": true,
+              "why": {
+                "uk": "Офіційне звертання до установи.",
+                "en": "The formal greeting for an institution."
+              }
+            },
+            {
+              "de": "Hallo VHS!!!",
+              "ok": false,
+              "why": {
+                "uk": "Занадто розмовно, і кілька знаків оклику звучать як крик.",
+                "en": "Too casual, and several exclamation marks sound like shouting."
+              }
+            },
+            {
+              "de": "Sehr geehrter Herr Volkshochschule,",
+              "ok": false,
+              "why": {
+                "uk": "«Volkshochschule» — установа, а не людина.",
+                "en": "“Volkshochschule” is an institution, not a person."
+              }
+            }
+          ]
+        },
+        {
+          "id": "grund",
+          "label": {
+            "uk": "Причина листа",
+            "en": "Reason for writing"
+          },
+          "options": [
+            {
+              "de": "ich habe auf Ihrer Internetseite gelesen, dass Sie einen Deutschkurs auf dem Niveau B1 anbieten. Ich interessiere mich sehr für diesen Kurs.",
+              "ok": true,
+              "why": {
+                "uk": "Звідки ви знаєте про курс і чого хочете — гарний початок.",
+                "en": "Where you heard about the course and what you want — a good start."
+              }
+            },
+            {
+              "de": "ich will Deutsch.",
+              "ok": false,
+              "why": {
+                "uk": "Занадто коротко й незрозуміло: який курс?",
+                "en": "Too short and unclear: which course?"
+              }
+            },
+            {
+              "de": "ich schreibe Ihnen, weil mein Auto kaputt ist.",
+              "ok": false,
+              "why": {
+                "uk": "Не стосується теми листа.",
+                "en": "Has nothing to do with the topic."
+              }
+            }
+          ]
+        },
+        {
+          "id": "zeiten",
+          "label": {
+            "uk": "Дні й час",
+            "en": "Days and times"
+          },
+          "options": [
+            {
+              "de": "Könnten Sie mir bitte sagen, an welchen Tagen und zu welchen Uhrzeiten der Kurs stattfindet?",
+              "ok": true,
+              "why": {
+                "uk": "«Könnten Sie … bitte» — дуже ввічливе запитання. Непряме питання: дієслово в кінці (stattfindet).",
+                "en": "“Könnten Sie … bitte” is a very polite question. Indirect question: the verb goes to the end (stattfindet)."
+              }
+            },
+            {
+              "de": "Wann Kurs?",
+              "ok": false,
+              "why": {
+                "uk": "Неповне речення — так у листі не пишуть.",
+                "en": "Not a full sentence — not for an email."
+              }
+            },
+            {
+              "de": "Schicken Sie mir sofort alle Termine.",
+              "ok": false,
+              "why": {
+                "uk": "Наказовий тон звучить грубо.",
+                "en": "The commanding tone sounds rude."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kind",
+          "label": {
+            "uk": "Догляд за дитиною",
+            "en": "Childcare"
+          },
+          "options": [
+            {
+              "de": "Außerdem habe ich einen Sohn im Alter von drei Jahren. Gibt es während des Kurses eine Kinderbetreuung?",
+              "ok": true,
+              "why": {
+                "uk": "«Außerdem» — «крім того»: так зручно переходити до наступного пункту.",
+                "en": "“Außerdem” (“besides”) is a handy way to move to the next point."
+              }
+            },
+            {
+              "de": "Mein Sohn kommt einfach mit und spielt im Kurs.",
+              "ok": false,
+              "why": {
+                "uk": "Краще запитати, ніж ставити перед фактом.",
+                "en": "Better to ask than to announce it."
+              }
+            },
+            {
+              "de": "Außerdem möchte ich wissen, wie das Wetter morgen wird.",
+              "ok": false,
+              "why": {
+                "uk": "Не стосується курсу.",
+                "en": "Has nothing to do with the course."
+              }
+            }
+          ]
+        },
+        {
+          "id": "anmeldung",
+          "label": {
+            "uk": "Реєстрація",
+            "en": "Registration"
+          },
+          "options": [
+            {
+              "de": "Wie und bis wann kann ich mich anmelden? Ich freue mich auf Ihre Antwort.",
+              "ok": true,
+              "why": {
+                "uk": "Останнє запитання й ввічлива фраза перед завершенням.",
+                "en": "The last question and a polite sentence before the closing."
+              }
+            },
+            {
+              "de": "Ich melde mich vielleicht an, vielleicht auch nicht.",
+              "ok": false,
+              "why": {
+                "uk": "Звучить байдуже — краще прямо запитати про реєстрацію.",
+                "en": "Sounds indifferent — better to ask about registration directly."
+              }
+            },
+            {
+              "de": "Bitte antworten Sie nicht.",
+              "ok": false,
+              "why": {
+                "uk": "Ви ж чекаєте на відповідь.",
+                "en": "You are waiting for an answer, after all."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gruss",
+          "label": {
+            "uk": "Завершення",
+            "en": "Closing"
+          },
+          "options": [
+            {
+              "de": "Mit freundlichen Grüßen\nOlena Kovalenko",
+              "ok": true,
+              "why": {
+                "uk": "Стандартне завершення офіційного листа і ваше ім’я.",
+                "en": "The standard closing for a formal email plus your name."
+              }
+            },
+            {
+              "de": "Liebe Grüße und Küsschen",
+              "ok": false,
+              "why": {
+                "uk": "Так пишуть близьким людям, а не установі.",
+                "en": "This is for people close to you, not for an office."
+              }
+            },
+            {
+              "de": "Danke im Voraus, tschüss!",
+              "ok": false,
+              "why": {
+                "uk": "«Tschüss» — розмовне прощання для друзів.",
+                "en": "“Tschüss” is a casual goodbye for friends."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mail-nachbarin",
+      "icon": "🪴",
+      "level": "B1",
+      "title": {
+        "uk": "Попросити сусідку про допомогу",
+        "en": "Asking a neighbour for help"
+      },
+      "situation": {
+        "uk": "Ви на два тижні їдете до родини. Ви знайомі із сусідкою, пані Беккер (Frau Becker). Напишіть їй повідомлення: скажіть, коли вас не буде, попросіть забирати посилки й поливати квіти, подякуйте.",
+        "en": "You are visiting your family for two weeks. You know your neighbour, Ms Becker (Frau Becker). Write her a message: say when you will be away, ask her to take in parcels and water your plants, and thank her."
+      },
+      "subject": "Eine kleine Bitte",
+      "steps": [
+        {
+          "id": "anrede",
+          "label": {
+            "uk": "Звертання",
+            "en": "Greeting"
+          },
+          "options": [
+            {
+              "de": "Liebe Frau Becker,",
+              "ok": true,
+              "why": {
+                "uk": "Напівофіційно: ви знайомі, тому «Liebe» + прізвище. При цьому ви звертаєтеся на «Sie».",
+                "en": "Semi-formal: you know her, so “Liebe” + surname. You still use “Sie”."
+              }
+            },
+            {
+              "de": "Sehr geehrte Damen und Herren,",
+              "ok": false,
+              "why": {
+                "uk": "Занадто офіційно — ви ж знаєте, кому пишете.",
+                "en": "Too formal — you know who you are writing to."
+              }
+            },
+            {
+              "de": "Hi Becker,",
+              "ok": false,
+              "why": {
+                "uk": "Лише прізвище без «Frau» звучить неввічливо.",
+                "en": "Surname without “Frau” sounds rude."
+              }
+            }
+          ]
+        },
+        {
+          "id": "grund",
+          "label": {
+            "uk": "Причина",
+            "en": "Reason"
+          },
+          "options": [
+            {
+              "de": "ich habe eine Bitte an Sie: Vom 20. Dezember bis zum 3. Januar besuche ich meine Familie und bin nicht zu Hause.",
+              "ok": true,
+              "why": {
+                "uk": "Одразу ясно, про що лист і коли вас не буде.",
+                "en": "It’s clear right away what it’s about and when you’ll be away."
+              }
+            },
+            {
+              "de": "ich fahre weg.",
+              "ok": false,
+              "why": {
+                "uk": "Незрозуміло, коли і навіщо ви пишете.",
+                "en": "Unclear when, and why you are writing."
+              }
+            },
+            {
+              "de": "du musst mir helfen.",
+              "ok": false,
+              "why": {
+                "uk": "«du» і наказ — невідповідно до сусідки, з якою ви на «Sie».",
+                "en": "“du” and an order — wrong for a neighbour you call “Sie”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pakete",
+          "label": {
+            "uk": "Посилки",
+            "en": "Parcels"
+          },
+          "options": [
+            {
+              "de": "Könnten Sie in dieser Zeit vielleicht meine Pakete annehmen? Ich erwarte zwei Pakete.",
+              "ok": true,
+              "why": {
+                "uk": "«Könnten Sie vielleicht …» — дуже ввічливе прохання.",
+                "en": "“Könnten Sie vielleicht …” is a very polite request."
+              }
+            },
+            {
+              "de": "Nehmen Sie meine Pakete!",
+              "ok": false,
+              "why": {
+                "uk": "Наказ замість прохання.",
+                "en": "An order instead of a request."
+              }
+            },
+            {
+              "de": "Könnten Sie meine Pakete öffnen und benutzen?",
+              "ok": false,
+              "why": {
+                "uk": "Чужі посилки не відкривають.",
+                "en": "You don’t open other people’s parcels."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blumen",
+          "label": {
+            "uk": "Квіти",
+            "en": "Plants"
+          },
+          "options": [
+            {
+              "de": "Wäre es außerdem möglich, ab und zu meine Blumen zu gießen? Den Schlüssel bringe ich Ihnen gern vorher vorbei.",
+              "ok": true,
+              "why": {
+                "uk": "«Wäre es möglich …» — ввічлива форма. Ключ краще передати особисто.",
+                "en": "“Wäre es möglich …” is a polite form. Better to hand over the key in person."
+              }
+            },
+            {
+              "de": "Den Schlüssel lege ich unter die Fußmatte.",
+              "ok": false,
+              "why": {
+                "uk": "Ключ під килимком — небезпечно.",
+                "en": "A key under the doormat is not safe."
+              }
+            },
+            {
+              "de": "Die Blumen sind mir egal.",
+              "ok": false,
+              "why": {
+                "uk": "Суперечить проханню.",
+                "en": "Contradicts the request."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dank",
+          "label": {
+            "uk": "Подяка",
+            "en": "Thanks"
+          },
+          "options": [
+            {
+              "de": "Vielen Dank im Voraus! Wenn Sie einmal Hilfe brauchen, helfe ich Ihnen auch gern.",
+              "ok": true,
+              "why": {
+                "uk": "Подяка й пропозиція допомогти у відповідь — по-сусідськи.",
+                "en": "Thanks and an offer to help in return — neighbourly."
+              }
+            },
+            {
+              "de": "Das ist doch Ihre Pflicht.",
+              "ok": false,
+              "why": {
+                "uk": "Сусідка не зобов’язана допомагати.",
+                "en": "Your neighbour has no duty to help."
+              }
+            },
+            {
+              "de": "Ich bezahle Sie dafür aber nicht.",
+              "ok": false,
+              "why": {
+                "uk": "Звучить неприязно.",
+                "en": "Sounds unfriendly."
+              }
+            }
+          ]
+        },
+        {
+          "id": "gruss",
+          "label": {
+            "uk": "Завершення",
+            "en": "Closing"
+          },
+          "options": [
+            {
+              "de": "Viele Grüße\nOlena Kovalenko",
+              "ok": true,
+              "why": {
+                "uk": "Напівофіційне завершення: «Viele Grüße» або «Herzliche Grüße».",
+                "en": "Semi-formal closing: “Viele Grüße” or “Herzliche Grüße”."
+              }
+            },
+            {
+              "de": "Hochachtungsvoll\nOlena Kovalenko",
+              "ok": false,
+              "why": {
+                "uk": "Дуже старомодно й надто офіційно.",
+                "en": "Very old-fashioned and far too formal."
+              }
+            },
+            {
+              "de": "Bussi!",
+              "ok": false,
+              "why": {
+                "uk": "«Bussi» — для дуже близьких людей.",
+                "en": "“Bussi” is for very close people."
               }
             }
           ]

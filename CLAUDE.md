@@ -48,6 +48,7 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 | Sprachausgabe | [docs/features/sprachausgabe](docs/features/sprachausgabe/README.md) | `src/speech.ts` |
 | Erklärsprachen, UI-Texte | [docs/features/mehrsprachigkeit](docs/features/mehrsprachigkeit/README.md) | `src/i18n.ts`, `src/content/types.ts` |
 | Offline, Installation, Deploy | [docs/features/pwa-deployment](docs/features/pwa-deployment/README.md) | `vite.config.ts`, `.github/workflows/deploy.yml` |
+| DTZ-Prüfung & B1, Links zu A1–B1-Kursen | [docs/features/dtz](docs/features/dtz/README.md) | `src/content/dtz.json`, `src/screens/Dtz.tsx` |
 | Test „Leben in Deutschland“ / Einbürgerungstest | [docs/features/einbuergerungstest](docs/features/einbuergerungstest/README.md) | `src/content/lid/*.json`, `src/lid.ts`, `src/screens/Lid.tsx` |
 | Ko-Design, Rückmeldung, Ukrainisch gegenlesen, Prüftermine (`asOf`) | [docs/features/ko-design](docs/features/ko-design/README.md) | `src/screens/Feedback.tsx`, `scripts/export-uk.mjs` |
 | Grundlagen-Recherche | [docs/research](docs/research/README.md) | – |

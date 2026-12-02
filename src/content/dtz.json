@@ -1,0 +1,326 @@
+{
+  "asOf": "2026-12",
+  "intro": {
+    "uk": "Наприкінці інтеграційного курсу складають «Deutsch-Test für Zuwanderer» (DTZ). Це один іспит, результат якого — рівень A2 або B1. Письмова частина (аудіювання, читання, письмо) триває близько 100 хвилин, усна — приблизно 15 хвилин у парі з іншою людиною. Рівень B1 потрібен, наприклад, для отримання громадянства.",
+    "en": "At the end of the integration course you take the “Deutsch-Test für Zuwanderer” (DTZ). It is one exam with the result A2 or B1. The written part (listening, reading, writing) takes about 100 minutes, the oral part about 15 minutes together with another person. B1 is required, for example, for citizenship."
+  },
+  "note": {
+    "uk": "Формат іспиту може змінюватися. Актуальні дати, реєстрацію та деталі уточнюйте в організації, що проводить ваш курс, або на сайті BAMF.",
+    "en": "The exam format can change. Ask your course provider or check the BAMF website for current dates, registration and details."
+  },
+  "parts": [
+    {
+      "id": "hoeren",
+      "icon": "🎧",
+      "title": {
+        "uk": "Аудіювання (Hören)",
+        "en": "Listening (Hören)"
+      },
+      "text": {
+        "uk": "Оголошення, телефонні повідомлення, короткі розмови й радіо. Тренуйтеся з вправами на слух у кожному уроці; у налаштуваннях можна сповільнити мовлення.",
+        "en": "Announcements, phone messages, short conversations and radio. Practise with the listening exercises in every lesson; you can slow down the speech in the settings."
+      }
+    },
+    {
+      "id": "lesen",
+      "icon": "📄",
+      "title": {
+        "uk": "Читання (Lesen)",
+        "en": "Reading (Lesen)"
+      },
+      "text": {
+        "uk": "Оголошення, листи, вивіски та інформаційні тексти. Важливо швидко знайти потрібну інформацію.",
+        "en": "Adverts, letters, signs and information texts. The key is finding the information you need quickly."
+      },
+      "practice": "/briefe"
+    },
+    {
+      "id": "schreiben",
+      "icon": "✍️",
+      "title": {
+        "uk": "Письмо (Schreiben)",
+        "en": "Writing (Schreiben)"
+      },
+      "text": {
+        "uk": "Коротке повідомлення або e-mail — напівофіційне чи офіційне. Зазвичай треба розкрити кілька заданих пунктів. Тренуйтеся з завданнями рівня A2 і B1.",
+        "en": "A short message or email — semi-formal or formal. Usually you have to cover several given points. Practise with the A2 and B1 tasks."
+      },
+      "practice": "/schreiben"
+    },
+    {
+      "id": "sprechen",
+      "icon": "🗣️",
+      "title": {
+        "uk": "Говоріння (Sprechen)",
+        "en": "Speaking (Sprechen)"
+      },
+      "text": {
+        "uk": "Разом з іншою людиною з курсу: розповісти про себе, поговорити про картинку чи власний досвід, разом щось спланувати, висловити думку. Порядок частин залежить від формату іспиту.",
+        "en": "Together with another person from the course: talk about yourself, talk about a picture or your experiences, plan something together, give your opinion. The order of the parts depends on the exam format."
+      },
+      "practice": "/lesson/m10l2"
+    }
+  ],
+  "phraseGroups": [
+    {
+      "id": "vorstellen",
+      "icon": "👋",
+      "title": {
+        "uk": "Розповісти про себе",
+        "en": "Talking about yourself"
+      },
+      "phrases": [
+        {
+          "id": "dtz-herkunft",
+          "de": "Ich komme aus der Ukraine und lebe seit zwei Jahren in Deutschland.",
+          "tr": {
+            "uk": "Я з України і живу в Німеччині вже два роки.",
+            "en": "I come from Ukraine and have been living in Germany for two years."
+          }
+        },
+        {
+          "id": "dtz-familie",
+          "de": "Ich wohne mit meiner Familie in einer kleinen Wohnung.",
+          "tr": {
+            "uk": "Я живу з родиною в невеликій квартирі.",
+            "en": "I live with my family in a small flat."
+          }
+        },
+        {
+          "id": "dtz-beruf",
+          "de": "In der Ukraine habe ich im Büro gearbeitet.",
+          "tr": {
+            "uk": "В Україні я працював(ла) в офісі.",
+            "en": "In Ukraine I worked in an office."
+          }
+        },
+        {
+          "id": "dtz-freizeit",
+          "de": "In meiner Freizeit gehe ich gern spazieren.",
+          "tr": {
+            "uk": "У вільний час я люблю гуляти.",
+            "en": "In my free time I like going for walks."
+          }
+        },
+        {
+          "id": "dtz-ziel",
+          "de": "Ich lerne Deutsch, weil ich hier arbeiten möchte.",
+          "tr": {
+            "uk": "Я вчу німецьку, бо хочу тут працювати.",
+            "en": "I am learning German because I want to work here."
+          }
+        },
+        {
+          "id": "dtz-wiederholen",
+          "de": "Können Sie die Frage bitte wiederholen?",
+          "tr": {
+            "uk": "Повторіть, будь ласка, запитання.",
+            "en": "Could you repeat the question, please?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bild",
+      "icon": "🖼️",
+      "title": {
+        "uk": "Картинка й досвід",
+        "en": "A picture and your experiences"
+      },
+      "phrases": [
+        {
+          "id": "dtz-sehe",
+          "de": "Auf dem Bild sehe ich eine Familie beim Einkaufen.",
+          "tr": {
+            "uk": "На картинці я бачу родину, яка робить покупки.",
+            "en": "In the picture I can see a family shopping."
+          }
+        },
+        {
+          "id": "dtz-vordergrund",
+          "de": "Im Vordergrund steht eine Frau mit einem Kinderwagen.",
+          "tr": {
+            "uk": "На передньому плані стоїть жінка з дитячим візком.",
+            "en": "In the foreground there is a woman with a pram."
+          }
+        },
+        {
+          "id": "dtz-glaube",
+          "de": "Ich glaube, die Situation ist im Supermarkt.",
+          "tr": {
+            "uk": "Думаю, ця ситуація відбувається в супермаркеті.",
+            "en": "I think the situation is in a supermarket."
+          }
+        },
+        {
+          "id": "dtz-kenne",
+          "de": "Das kenne ich auch aus meinem Alltag.",
+          "tr": {
+            "uk": "Мені це теж знайомо з мого повсякдення.",
+            "en": "I know this from my everyday life too."
+          }
+        },
+        {
+          "id": "dtz-anders",
+          "de": "In meinem Heimatland ist das ein bisschen anders.",
+          "tr": {
+            "uk": "На моїй батьківщині це трохи інакше.",
+            "en": "In my home country it is a bit different."
+          }
+        },
+        {
+          "id": "dtz-erinnere",
+          "de": "Ich erinnere mich an eine ähnliche Situation.",
+          "tr": {
+            "uk": "Я пам'ятаю схожу ситуацію.",
+            "en": "I remember a similar situation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "planen",
+      "icon": "🗓️",
+      "title": {
+        "uk": "Разом щось спланувати",
+        "en": "Planning something together"
+      },
+      "phrases": [
+        {
+          "id": "dtz-vorschlag",
+          "de": "Ich schlage vor, dass wir uns am Samstag um zehn Uhr treffen.",
+          "tr": {
+            "uk": "Пропоную зустрітися в суботу о десятій.",
+            "en": "I suggest we meet on Saturday at ten."
+          }
+        },
+        {
+          "id": "dtz-wiefinden",
+          "de": "Wie finden Sie das?",
+          "tr": {
+            "uk": "Що ви про це думаєте?",
+            "en": "What do you think about that?"
+          }
+        },
+        {
+          "id": "dtz-gute-idee",
+          "de": "Das ist eine gute Idee.",
+          "tr": {
+            "uk": "Це добра ідея.",
+            "en": "That is a good idea."
+          }
+        },
+        {
+          "id": "dtz-kann-nicht",
+          "de": "Am Samstag kann ich leider nicht. Geht es am Sonntag?",
+          "tr": {
+            "uk": "На жаль, у суботу я не можу. А в неділю можна?",
+            "en": "Unfortunately I can't on Saturday. Is Sunday possible?"
+          }
+        },
+        {
+          "id": "dtz-wer",
+          "de": "Wer kümmert sich um die Getränke?",
+          "tr": {
+            "uk": "Хто подбає про напої?",
+            "en": "Who will take care of the drinks?"
+          }
+        },
+        {
+          "id": "dtz-mitbringen",
+          "de": "Ich kann einen Kuchen mitbringen.",
+          "tr": {
+            "uk": "Я можу принести пиріг.",
+            "en": "I can bring a cake."
+          }
+        },
+        {
+          "id": "dtz-also",
+          "de": "Also, dann machen wir es so.",
+          "tr": {
+            "uk": "Отже, так і зробимо.",
+            "en": "Right, then that's what we'll do."
+          }
+        }
+      ]
+    },
+    {
+      "id": "meinung",
+      "icon": "💬",
+      "title": {
+        "uk": "Висловити думку",
+        "en": "Giving your opinion"
+      },
+      "phrases": [
+        {
+          "id": "dtz-finde",
+          "de": "Ich finde, dass Kinder früh eine zweite Sprache lernen sollten.",
+          "tr": {
+            "uk": "Я вважаю, що діти мають рано вчити другу мову.",
+            "en": "I think children should learn a second language early."
+          }
+        },
+        {
+          "id": "dtz-meinung",
+          "de": "Meiner Meinung nach ist das Leben in der Stadt praktischer.",
+          "tr": {
+            "uk": "На мою думку, жити в місті практичніше.",
+            "en": "In my opinion, life in the city is more practical."
+          }
+        },
+        {
+          "id": "dtz-vorteil",
+          "de": "Ein Vorteil ist, dass man schnell überall ist.",
+          "tr": {
+            "uk": "Перевага в тому, що всюди швидко дістаєшся.",
+            "en": "One advantage is that you can get everywhere quickly."
+          }
+        },
+        {
+          "id": "dtz-nachteil",
+          "de": "Ein Nachteil ist, dass die Mieten hoch sind.",
+          "tr": {
+            "uk": "Недолік у тому, що оренда висока.",
+            "en": "One disadvantage is that rents are high."
+          }
+        },
+        {
+          "id": "dtz-recht",
+          "de": "Da haben Sie recht.",
+          "tr": {
+            "uk": "Тут ви маєте рацію.",
+            "en": "You're right about that."
+          }
+        },
+        {
+          "id": "dtz-anderer",
+          "de": "Da bin ich anderer Meinung.",
+          "tr": {
+            "uk": "Тут я іншої думки.",
+            "en": "I see that differently."
+          }
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "vhs",
+      "name": "vhs-Lernportal",
+      "url": "https://www.vhs-lernportal.de",
+      "text": {
+        "uk": "Безкоштовні онлайн-курси німецької від A1 до B1 від народних університетів (Volkshochschulen), також як застосунок. Потрібна безкоштовна реєстрація. Інтерфейс німецькою.",
+        "en": "Free online German courses from A1 to B1 by the adult education centres (Volkshochschulen), also as an app. Free registration required. Interface in German."
+      }
+    },
+    {
+      "id": "dw",
+      "name": "DW – Nicos Weg",
+      "url": "https://learngerman.dw.com/uk/overview",
+      "text": {
+        "uk": "Безкоштовний відеокурс від A1 до B1 від Deutsche Welle з поясненнями українською.",
+        "en": "Free video course from A1 to B1 by Deutsche Welle with explanations in Ukrainian."
+      }
+    }
+  ]
+}

@@ -73,8 +73,9 @@ export interface Lesson {
 }
 
 /** Rough CEFR level of a module (Common European Framework), shown in the module list. */
-export type Level = 'A1' | 'A2';
-export const LEVELS: Level[] = ['A1', 'A2'];
+export type Level = 'A1' | 'A2' | 'B1';
+/** Course modules are A1/A2; B1 is used for exam-oriented tasks (e.g. writing). */
+export const LEVELS: Level[] = ['A1', 'A2', 'B1'];
 
 export interface Module {
   id: string;
@@ -184,6 +185,7 @@ export interface WritingOption {
 export interface WritingTask {
   id: string;
   icon: string;
+  level: Level;
   title: Tr;
   situation: Tr;
   /** German subject line of the email. */
@@ -243,3 +245,13 @@ export interface LidContent {
 
 /** Translation of the catalogue into one explanation language, keyed by question id. Loaded on demand. */
 export type LidTranslation = Record<string, { q: string; o: string[] }>;
+
+/** DTZ exam overview, speaking phrases and links to full A1–B1 courses (rec. 16). */
+export interface DtzContent {
+  asOf: string;
+  intro: Tr;
+  note: Tr;
+  parts: { id: string; icon: string; title: Tr; text: Tr; /** In-app route to practise this part. */ practice?: string }[];
+  phraseGroups: { id: string; icon: string; title: Tr; phrases: HelpPhrase[] }[];
+  links: { id: string; name: string; url: string; text: Tr }[];
+}

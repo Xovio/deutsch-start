@@ -19,6 +19,7 @@ Hier liegt das Wissen zu jedem Feature: was es tut, wo der Code liegt, wie man e
 | Speicher & Einstellungen | [features/speicher-einstellungen](features/speicher-einstellungen/README.md) | localStorage-Format, Migration, Export/Import |
 | Sprachausgabe | [features/sprachausgabe](features/sprachausgabe/README.md) | Web Speech API, Fallbacks |
 | Mehrsprachigkeit | [features/mehrsprachigkeit](features/mehrsprachigkeit/README.md) | UI-Texte, neue Erklärsprache hinzufügen |
+| DTZ & B1 | [features/dtz](features/dtz/README.md) | Prüfungsaufbau, Redemittel für die mündliche Prüfung, Links zu vhs-Lernportal und DW |
 | Test „Leben in Deutschland“ | [features/einbuergerungstest](features/einbuergerungstest/README.md) | amtlicher Fragenkatalog mit Übersetzung, Üben, Probetest, Länderwahl |
 | Ko-Design & Rückmeldung | [features/ko-design](features/ko-design/README.md) | Rückmeldung ohne Server, ukrainische Texte exportieren, Prüftermine, Gesprächsleitfaden |
 | PWA & Deployment | [features/pwa-deployment](features/pwa-deployment/README.md) | Offline, Installation, GitHub Pages |

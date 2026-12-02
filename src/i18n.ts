@@ -390,6 +390,22 @@ const strings = {
     uk: 'Питання не вдалося завантажити. Перевірте інтернет і спробуйте ще раз — після першого завантаження вони працюють і офлайн.',
     en: 'The questions could not be loaded. Check your internet and try again — after the first load they also work offline.',
   },
+
+  // --- Paket 12 (2026-12-02): DTZ & B1. uk: NOCH NICHT GEGENGELESEN ---
+  dtzTitle: { uk: 'Іспит DTZ і рівень B1', en: 'DTZ exam and level B1' },
+  dtzHomeSub: { uk: 'Як виглядає іспит, фрази для усної частини, курси до B1', en: 'What the exam looks like, phrases for the oral part, courses up to B1' },
+  dtzParts: { uk: 'Частини іспиту', en: 'Parts of the exam' },
+  dtzPractice: { uk: 'Тренуватися в застосунку', en: 'Practise in the app' },
+  dtzPhrases: { uk: 'Фрази для усної частини', en: 'Phrases for the oral part' },
+  dtzPhrasesHint: {
+    uk: 'Торкніться фрази, щоб почути її й показати великим шрифтом. Промовляйте вголос — так фрази запам’ятовуються найкраще.',
+    en: 'Tap a phrase to hear it and show it in large print. Say them out loud — that’s how phrases stick best.',
+  },
+  dtzLinks: { uk: 'Повний курс до B1 — безкоштовно', en: 'Full course up to B1 — free' },
+  dtzLinksHint: {
+    uk: 'Deutsch Start зосереджується на повсякденних ситуаціях. Для повного курсу граматики й лексики від A1 до B1 рекомендуємо ці безкоштовні пропозиції. Вони відкриваються в браузері, потребують інтернету й не належать до Deutsch Start.',
+    en: 'Deutsch Start focuses on everyday situations. For a complete grammar and vocabulary course from A1 to B1 we recommend these free offers. They open in the browser, need internet and are not part of Deutsch Start.',
+  },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

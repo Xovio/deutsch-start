@@ -18,6 +18,11 @@ export function WritingList({ lang, go }: { lang: Lang; go: (p: string) => void 
                 {task.icon}
               </span>
               <span className="module-text">
+                <span>
+                  <span className="level-tag" title={`${t(lang, 'levelLabel')} ${task.level}`}>
+                    {task.level}
+                  </span>
+                </span>
                 <strong>{task.title[lang]}</strong>
               </span>
               <span className="chev">›</span>

@@ -188,6 +188,17 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
           <span className="chev">›</span>
         </button>
 
+        <button className="kb-banner" onClick={() => go('/dtz')}>
+          <span className="module-icon" aria-hidden>
+            🎯
+          </span>
+          <span className="module-text">
+            <strong>{t(lang, 'dtzTitle')}</strong>
+            <small className="muted">{t(lang, 'dtzHomeSub')}</small>
+          </span>
+          <span className="chev">›</span>
+        </button>
+
         <h2 className="section-title">{t(lang, 'modules')}</h2>
         <div className="module-list">
           {modules.map((m) => {

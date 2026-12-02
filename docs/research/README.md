@@ -32,5 +32,6 @@ Grundlagen, auf die sich Design- und Inhaltsentscheidungen stützen. Neue Featur
 | 13 | Mini-Missionen und Offline-Teilen | ✅ 2026-12-01 (siehe Fortschritt): Mission pro Lektion, Liste teilen, Spickzettel mit Dialog-Skript fürs Rollenspiel mit echter Person |
 | 14 | Verbreitung über Messenger und Kurse | 🟡 2026-12-01 technisch umgesetzt: Link-Vorschau, Messenger-Hinweis, „Offline bereit“, App teilen (siehe PWA & Deployment). A1/A2-Kennzeichnung der Module (`level`, siehe Kurs). Offen: Test auf echten Handys, Angebot in Kursen |
 | 15 | Test „Leben in Deutschland“ / Einbürgerungstest | ✅ 2026-12-02 (siehe Einbürgerungstest): amtlicher Katalog (Anlage 1 EinbTestV, § 5 UrhG), 422 Textfragen mit uk/en, Üben + Probetest 33 Fragen, Länderwahl. Offen: 38 Bildfragen, Abgleich mit BAMF-PDF, Erklärungen |
-| 16–19 | Später | offen (Reihenfolge 2026-12-01 abgestimmt: 16, 17, 18, 19) |
+| 16 | Bis B1 erweitern, nicht duplizieren | ✅ 2026-12-02 (siehe DTZ & B1): Seite „Іспит DTZ і рівень B1“ mit Prüfungsteilen und Links zu den Übungen, 25 Redemittel für die mündliche Prüfung, Links zu vhs-Lernportal und DW Nicos Weg. 3 B1-Schreibaufgaben. Offen: Lese-/Hörübungen im DTZ-Format, Bildbeschreibung mit Bildern |
+| 17–19 | Später | offen (Reihenfolge 2026-12-01 abgestimmt: 17, 18, 19) |
 | 20 | Ko-Design statt Analytics | ✅ 2026-12-01 (siehe Ko-Design): Rückmeldung, die die Nutzerin selbst abschickt, Export zum Gegenlesen, Warnung bei alten `asOf`-Daten, Gesprächsleitfaden. Offen: erste Testsitzung, Gegenlesen, Empfängeradresse |

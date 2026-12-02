@@ -1,4 +1,4 @@
-import type { ArticleContent, HelpContent, Item, KnowledgeContent, LetterContent, Lesson, Module, WritingTask } from './types';
+import type { ArticleContent, DtzContent, HelpContent, Item, KnowledgeContent, LetterContent, Lesson, Module, WritingTask } from './types';
 import m0 from './m0.json';
 import m1 from './m1.json';
 import m2 from './m2.json';
@@ -16,6 +16,7 @@ import knowledgeJson from './knowledge.json';
 import articlesJson from './articles.json';
 import lettersJson from './letters.json';
 import writingJson from './writing.json';
+import dtzJson from './dtz.json';
 
 export const modules: Module[] = [m0, m1, m2, m3, m4, m5, m6, m7, m8, m9, m10, m11] as Module[];
 export const help: HelpContent = helpJson;
@@ -23,6 +24,7 @@ export const knowledge: KnowledgeContent = knowledgeJson;
 export const articleContent = articlesJson as ArticleContent;
 export const letterContent = lettersJson as LetterContent;
 export const writingTasks = (writingJson as { tasks: WritingTask[] }).tasks;
+export const dtz = dtzJson as DtzContent;
 
 const itemIndex = new Map<string, { item: Item; lesson: Lesson; module: Module }>();
 for (const module of modules) {
