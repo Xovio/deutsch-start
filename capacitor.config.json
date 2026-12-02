@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.xovio.deutschstart",
+  "appName": "Deutsch Start",
+  "webDir": "dist",
+  "android": {
+    "appendUserAgent": "DeutschStartApp",
+    "backgroundColor": "#f3f7f2"
+  }
+}

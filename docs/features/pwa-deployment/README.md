@@ -1,5 +1,5 @@
-# PWA & Deployment
-**Stand:** 2026-12-02 · **Status:** live · **In Messenger-Browsern auf echten Handys getestet:** nein (Checkliste unten)
+# PWA, Android-App & Deployment
+**Stand:** 2026-12-03 · **Status:** live · **In Messenger-Browsern auf echten Handys getestet:** nein (Checkliste unten)
 
 ## Zweck
 Die App läuft im Browser, lässt sich auf den Homescreen legen und funktioniert offline. Kostenloses Hosting. Der Link soll sich gut per Messenger teilen lassen, denn so kommt er bei der Zielgruppe an.
@@ -20,7 +20,7 @@ Die App läuft im Browser, lässt sich auf den Homescreen legen und funktioniert
 - Messenger cachen Vorschauen. Nach einer Änderung in Telegram über @WebpageBot aktualisieren, Facebook/WhatsApp über den Sharing Debugger.
 
 ### Messenger-Browser, Offline-Status, Teilen (`src/env.ts`, `src/components/EnvNotice.tsx`)
-- `isInAppBrowser()`: Heuristik über den User-Agent (Telegram, WhatsApp, Viber, Facebook, Instagram, Android-WebView `; wv)`, iOS-WebView ohne `Safari/`). Installierte PWA zählt nie als In-App.
+- `isInAppBrowser()`: Heuristik über den User-Agent (Telegram, WhatsApp, Viber, Facebook, Instagram, Android-WebView `; wv)`, iOS-WebView ohne `Safari/`). Installierte PWA und die Android-App (`isNativeApp()`, User-Agent-Zusatz `DeutschStartApp`) zählen nie als In-App.
 - Auf der Startseite erscheint dann ein ruhiger Hinweis: „Im Browser öffnen“, Button **Link kopieren** und **Verstanden** (bleibt für die Sitzung ausgeblendet, `sessionStorage`).
 - `storageWorks()`: Wenn `localStorage` nicht schreibbar ist, zeigt die Startseite statt dessen „Fortschritt wird hier nicht gespeichert“.
 - `useOfflineReady()`: Sobald ein Service Worker aktiv ist (= alles gecacht), steht unten auf Start und in den Einstellungen „✓ Offline bereit“. Im Dev-Server gibt es keinen Service Worker, also auch keine Anzeige, zum Testen `npm run build && npm run preview`.
@@ -32,6 +32,16 @@ Die App läuft im Browser, lässt sich auf den Homescreen legen und funktioniert
 - Live: https://xovio.github.io/deutsch-start/
 - `.github/workflows/deploy.yml`: bei jedem Push auf `main` → `npm ci` → `npm run build` (inkl. Inhaltsprüfung) → GitHub Pages.
 - Fehlerhafter Build = kein Deploy, die alte Version bleibt online.
+
+## Android-App (APK, Capacitor)
+Für Testerinnen, die eine echte App-Datei wollen (z. B. per Telegram geschickt). Die Web-App wird **in die APK gepackt**, läuft also komplett offline und ohne Server.
+
+- **Bauen:** `npm run apk` → `deutsch-start.apk` im Projektordner (nicht in git). Das Skript `scripts/build-apk.mjs` baut die Web-App, kopiert sie mit `npx cap sync android` nach `android/` und ruft `gradlew assembleDebug` auf. JDK und SDK werden automatisch gesucht (`JAVA_HOME`/`ANDROID_HOME` oder Android Studio, hier `D:AndroidStudiojbr` und `%LOCALAPPDATA%AndroidSdk`).
+- **Konfiguration:** `capacitor.config.json` (App-ID `io.github.xovio.deutschstart`, Name „Deutsch Start“, User-Agent-Zusatz). Natives Projekt in `android/` (in git, Build-Ordner nicht).
+- **Icon & Startbild:** adaptives Icon als Vektor (`android/app/src/main/res/drawable/ic_launcher_foreground.xml`, Sprechblase aus `public/icon.svg`, Hintergrund `#1E7A46`), Android-12-Startbildschirm mit App-Icon auf `#F3F7F2` (`values/styles.xml`). Kein Capacitor-Logo.
+- **Signatur:** Debug-Build, signiert mit dem Debug-Schlüssel **dieses Rechners** (`~/.android/debug.keystore`). Updates lassen sich nur drüber installieren, wenn sie auf demselben Rechner gebaut werden; sonst vorher deinstallieren (löscht den Fortschritt – vorher in den Einstellungen sichern).
+- **Installieren:** APK aufs Handy schicken, antippen, einmalig „Installation aus dieser Quelle erlauben“ bestätigen.
+- **Unterschiede zur Web-Version:** Fortschritt liegt getrennt vom Browser (Übertragen über Einstellungen → Sicherung). Androids WebView hat **keine Browser-Sprachausgabe**: alle Lektionswörter haben Audiodateien und spielen normal, Texte ohne Aufnahme bleiben still. Der Service Worker ist harmlos, aber unnötig (alles liegt schon lokal).
 
 ## Lokal
 ```
@@ -54,16 +64,18 @@ Link `https://xovio.github.io/deutsch-start/` sich selbst schicken, jeweils in *
 Ergebnisse hier eintragen (Gerät, App, OK/Problem).
 
 ## Dateien
-`vite.config.ts`, `.github/workflows/deploy.yml`, `index.html`, `public/`, `scripts/make-images.ps1`, `src/env.ts`, `src/components/EnvNotice.tsx`
+`vite.config.ts`, `capacitor.config.json`, `android/`, `scripts/build-apk.mjs`, `.github/workflows/deploy.yml`, `index.html`, `public/`, `scripts/make-images.ps1`, `src/env.ts`, `src/components/EnvNotice.tsx`
 
 ## Offene Punkte & Ideen
 - Checkliste oben auf echten Handys durchgehen (Telegram, WhatsApp, Viber).
 - Installationshinweis in der App („Zum Startbildschirm hinzufügen“), besonders für iOS.
 - App in Integrationskursen und Beratungsstellen als Begleitmaterial anbieten (Rest von Recherche-Empfehlung 14). Module sind seit 2026-12-01 mit A1/A2 gekennzeichnet (siehe Kurs).
-- Später: Store-App per Capacitor.
+- Play Store: Release-Build mit eigenem Schlüssel (`assembleRelease`/AAB, Keystore sicher aufbewahren), Datenschutzerklärung, Store-Eintrag.
+- APK: Sprachausgabe-Plugin für Texte ohne Aufnahme (z. B. Wissensartikel-Wörter), falls nötig.
 - Eigene Domain?
 
 ## Verlauf
 - 2026-11-30: PWA, GitHub-Pages-Deploy.
 - 2026-12-01: Link-Vorschau (Open Graph, `og-image.png`), PNG-/Maskable-/Apple-Icons, Hinweis für Messenger-Browser, Anzeige „Offline bereit“, „App weiterempfehlen“ (Recherche-Empfehlung 14, technischer Teil).
 - 2026-12-02: Runtime-Caching für Audio (Recherche-Empfehlung 17).
+- 2026-12-03: Android-App (APK) per Capacitor, `npm run apk`.

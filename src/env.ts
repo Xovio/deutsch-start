@@ -3,8 +3,14 @@ import { useEffect, useState } from 'react';
 /** Public address of the app – used for sharing and copying the link. */
 export const APP_URL = 'https://xovio.github.io/deutsch-start/';
 
+/** True inside the Android app (Capacitor appends this to the user agent, see capacitor.config.json). */
+export function isNativeApp(): boolean {
+  return /DeutschStartApp/.test(navigator.userAgent);
+}
+
 function isStandalone(): boolean {
   return (
+    isNativeApp() ||
     window.matchMedia?.('(display-mode: standalone)').matches === true ||
     (navigator as Navigator & { standalone?: boolean }).standalone === true
   );
