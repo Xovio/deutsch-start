@@ -1,4 +1,6190 @@
 {
-  "speakers": {},
-  "clips": {}
+ "speakers": {
+  "thorsten": {
+   "name": "Thorsten (Piper)",
+   "license": "CC0-1.0",
+   "by": "Thorsten Müller, Thorsten-Voice",
+   "source": "https://github.com/thorstenMueller/Thorsten-Voice",
+   "synthetic": true
+  },
+  "kerstin": {
+   "name": "Kerstin (Piper)",
+   "license": "CC0-1.0; base model Hi-Fi TTS: CC-BY-4.0",
+   "by": "OHF-Voice voice-datasets; Hi-Fi TTS (Bakhturina et al., NVIDIA), reader Cori Samuel (LibriVox)",
+   "source": "https://github.com/OHF-Voice/voice-datasets",
+   "synthetic": true
+  }
+ },
+ "clips": {
+  "die Post": [
+   {
+    "file": "m0l1-post.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-post.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Haus": [
+   {
+    "file": "m0l1-haus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-haus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Bus": [
+   {
+    "file": "m0l1-bus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-bus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Bank": [
+   {
+    "file": "m0l1-bank.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-bank.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Hand": [
+   {
+    "file": "m0l1-hand.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-hand.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Park": [
+   {
+    "file": "m0l1-park.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-park.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Café": [
+   {
+    "file": "m0l1-cafe.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-cafe.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Uhr": [
+   {
+    "file": "m0l1-uhr.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-uhr.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Taxi": [
+   {
+    "file": "m0l1-taxi.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l1-taxi.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann lateinische Buchstaben lesen, die wie kyrillische aussehen.": [
+   {
+    "file": "cando-m0l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m0l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Fisch": [
+   {
+    "file": "m0l2-fisch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-fisch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Buch": [
+   {
+    "file": "m0l2-buch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-buch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "ich": [
+   {
+    "file": "m0l2-ich.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-ich.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Ei": [
+   {
+    "file": "m0l2-ei.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-ei.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Liebe": [
+   {
+    "file": "m0l2-liebe.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-liebe.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "heute": [
+   {
+    "file": "m0l2-heute.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-heute.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Zeit": [
+   {
+    "file": "m0l2-zeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-zeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Straße": [
+   {
+    "file": "m0l2-strasse.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-strasse.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "schön": [
+   {
+    "file": "m0l2-schoen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-schoen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "müde": [
+   {
+    "file": "m0l2-muede.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-muede.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Woche": [
+   {
+    "file": "m0l2-woche.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-woche.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Vater": [
+   {
+    "file": "m0l2-vater.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l2-vater.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann typische deutsche Laute wie sch, ch, ei und ü aussprechen.": [
+   {
+    "file": "cando-m0l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m0l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Staat": [
+   {
+    "file": "m0l3-staat.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-staat.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Stadt": [
+   {
+    "file": "m0l3-stadt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-stadt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Beet": [
+   {
+    "file": "m0l3-beet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-beet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Bett": [
+   {
+    "file": "m0l3-bett.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-bett.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Ofen": [
+   {
+    "file": "m0l3-ofen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-ofen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "offen": [
+   {
+    "file": "m0l3-offen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-offen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "bieten": [
+   {
+    "file": "m0l3-bieten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-bieten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "bitten": [
+   {
+    "file": "m0l3-bitten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-bitten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "fühlen": [
+   {
+    "file": "m0l3-fuehlen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-fuehlen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "füllen": [
+   {
+    "file": "m0l3-fuellen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m0l3-fuellen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann lange und kurze Vokale hören und unterscheiden.": [
+   {
+    "file": "cando-m0l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m0l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hallo!": [
+   {
+    "file": "m1l1-hallo.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-hallo.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Morgen!": [
+   {
+    "file": "m1l1-morgen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-morgen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag!": [
+   {
+    "file": "m1l1-tag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-tag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Abend!": [
+   {
+    "file": "m1l1-abend.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-abend.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Tschüss!": [
+   {
+    "file": "m1l1-tschuess.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-tschuess.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Auf Wiedersehen!": [
+   {
+    "file": "m1l1-wiedersehen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-wiedersehen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Danke!": [
+   {
+    "file": "m1l1-danke.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-danke.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bitte.": [
+   {
+    "file": "m1l1-bitte.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-bitte.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Entschuldigung!": [
+   {
+    "file": "m1l1-entschuldigung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-entschuldigung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja.": [
+   {
+    "file": "m1l1-ja.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-ja.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Nein.": [
+   {
+    "file": "m1l1-nein.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l1-nein.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann Menschen begrüßen und mich verabschieden.": [
+   {
+    "file": "cando-m1l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m1l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich heiße": [
+   {
+    "file": "m1l2-heisse.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-heisse.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie heißen Sie?": [
+   {
+    "file": "m1l2-wieheissen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-wieheissen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich komme aus der Ukraine.": [
+   {
+    "file": "m1l2-ukraine.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-ukraine.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Woher kommen Sie?": [
+   {
+    "file": "m1l2-woher.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-woher.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich wohne in": [
+   {
+    "file": "m1l2-wohne.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-wohne.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Freut mich!": [
+   {
+    "file": "m1l2-freut.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-freut.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie geht es Ihnen?": [
+   {
+    "file": "m1l2-wiegehts.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-wiegehts.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gut, danke. Und Ihnen?": [
+   {
+    "file": "m1l2-gutdanke.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-gutdanke.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin 30 Jahre alt.": [
+   {
+    "file": "m1l2-alt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-alt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Morgen! Ich heiße Frau Schmidt. Wie heißen Sie?": [
+   {
+    "file": "m1l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Morgen! Ich heiße Olena.": [
+   {
+    "file": "m1l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Freut mich! Woher kommen Sie?": [
+   {
+    "file": "m1l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Und wo wohnen Sie jetzt?": [
+   {
+    "file": "m1l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich wohne in Leipzig.": [
+   {
+    "file": "m1l2-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Schön! Herzlich willkommen im Kurs!": [
+   {
+    "file": "m1l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Danke schön!": [
+   {
+    "file": "m1l2-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l2-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann mich vorstellen: Name, Herkunft und Wohnort.": [
+   {
+    "file": "cando-m1l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m1l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich verstehe nicht.": [
+   {
+    "file": "m1l3-verstehe.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-verstehe.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bitte langsam.": [
+   {
+    "file": "m1l3-langsam.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-langsam.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie das bitte wiederholen?": [
+   {
+    "file": "m1l3-wiederholen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-wiederholen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Sprechen Sie Englisch?": [
+   {
+    "file": "m1l3-englisch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-englisch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich spreche nur wenig Deutsch.": [
+   {
+    "file": "m1l3-wenig.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-wenig.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Was bedeutet das?": [
+   {
+    "file": "m1l3-bedeutet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-bedeutet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie das aufschreiben?": [
+   {
+    "file": "m1l3-aufschreiben.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-aufschreiben.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche einen Dolmetscher.": [
+   {
+    "file": "m1l3-dolmetscher.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-dolmetscher.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich weiß es nicht.": [
+   {
+    "file": "m1l3-weissnicht.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l3-weissnicht.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann sagen, dass ich etwas nicht verstehe, und um Wiederholung bitten.": [
+   {
+    "file": "cando-m1l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m1l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "null": [
+   {
+    "file": "m1l4-0.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-0.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "eins": [
+   {
+    "file": "m1l4-1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "zwei": [
+   {
+    "file": "m1l4-2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "drei": [
+   {
+    "file": "m1l4-3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "vier": [
+   {
+    "file": "m1l4-4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "fünf": [
+   {
+    "file": "m1l4-5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "sechs": [
+   {
+    "file": "m1l4-6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "sieben": [
+   {
+    "file": "m1l4-7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "acht": [
+   {
+    "file": "m1l4-8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "neun": [
+   {
+    "file": "m1l4-9.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-9.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "zehn": [
+   {
+    "file": "m1l4-10.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-10.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "elf": [
+   {
+    "file": "m1l4-11.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-11.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "zwölf": [
+   {
+    "file": "m1l4-12.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l4-12.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann die Zahlen von 0 bis 12 sagen und verstehen.": [
+   {
+    "file": "cando-m1l4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m1l4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "eins, zwei, drei": [
+   {
+    "file": "mission-m1l4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "mission-m1l4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "dreizehn": [
+   {
+    "file": "m1l5-13.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-13.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "sechzehn": [
+   {
+    "file": "m1l5-16.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-16.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "siebzehn": [
+   {
+    "file": "m1l5-17.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-17.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "zwanzig": [
+   {
+    "file": "m1l5-20.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-20.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "einundzwanzig": [
+   {
+    "file": "m1l5-21.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-21.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "dreißig": [
+   {
+    "file": "m1l5-30.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-30.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "fünfundvierzig": [
+   {
+    "file": "m1l5-45.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-45.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "fünfzig": [
+   {
+    "file": "m1l5-50.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-50.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "sechzig": [
+   {
+    "file": "m1l5-60.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-60.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "siebzig": [
+   {
+    "file": "m1l5-70.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-70.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "achtundneunzig": [
+   {
+    "file": "m1l5-98.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-98.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "hundert": [
+   {
+    "file": "m1l5-100.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m1l5-100.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann Zahlen bis 100 sagen und verstehen, zum Beispiel mein Alter.": [
+   {
+    "file": "cando-m1l5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m1l5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hilfe!": [
+   {
+    "file": "m2l1-hilfe.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-hilfe.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Rufen Sie einen Krankenwagen!": [
+   {
+    "file": "m2l1-krankenwagen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-krankenwagen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Rufen Sie die Polizei!": [
+   {
+    "file": "m2l1-polizei.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-polizei.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Es brennt!": [
+   {
+    "file": "m2l1-brennt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-brennt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche einen Arzt.": [
+   {
+    "file": "m2l1-arzt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-arzt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Das ist ein Notfall.": [
+   {
+    "file": "m2l1-notfall.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-notfall.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Meine Adresse ist": [
+   {
+    "file": "m2l1-adresse.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-adresse.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin verletzt.": [
+   {
+    "file": "m2l1-verletzt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-verletzt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Er ist bewusstlos.": [
+   {
+    "file": "m2l1-bewusstlos.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l1-bewusstlos.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann im Notfall um Hilfe bitten und meine Adresse sagen.": [
+   {
+    "file": "cando-m2l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m2l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Kopf": [
+   {
+    "file": "m2l2-kopf.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-kopf.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Bauch": [
+   {
+    "file": "m2l2-bauch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-bauch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Rücken": [
+   {
+    "file": "m2l2-ruecken.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-ruecken.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Hals": [
+   {
+    "file": "m2l2-hals.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-hals.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Zahn": [
+   {
+    "file": "m2l2-zahn.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-zahn.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Ohr": [
+   {
+    "file": "m2l2-ohr.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-ohr.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Auge": [
+   {
+    "file": "m2l2-auge.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-auge.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Herz": [
+   {
+    "file": "m2l2-herz.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-herz.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Arm": [
+   {
+    "file": "m2l2-arm.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-arm.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Bein": [
+   {
+    "file": "m2l2-bein.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-bein.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Brust": [
+   {
+    "file": "m2l2-brust.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l2-brust.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann wichtige Körperteile mit Artikel benennen.": [
+   {
+    "file": "cando-m2l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m2l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Kopf, der Bauch, das Bein": [
+   {
+    "file": "mission-m2l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "mission-m2l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe Schmerzen.": [
+   {
+    "file": "m2l3-schmerzen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-schmerzen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe Kopfschmerzen.": [
+   {
+    "file": "m2l3-kopfschmerzen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-kopfschmerzen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Bauch tut weh.": [
+   {
+    "file": "m2l3-tutweh.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-tutweh.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe Fieber.": [
+   {
+    "file": "m2l3-fieber.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-fieber.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe Husten.": [
+   {
+    "file": "m2l3-husten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-husten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mir ist schlecht.": [
+   {
+    "file": "m2l3-schlecht.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-schlecht.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mir ist schwindlig.": [
+   {
+    "file": "m2l3-schwindlig.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-schwindlig.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Seit drei Tagen.": [
+   {
+    "file": "m2l3-seit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-seit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin schwanger.": [
+   {
+    "file": "m2l3-schwanger.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-schwanger.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin allergisch gegen": [
+   {
+    "file": "m2l3-allergisch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l3-allergisch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann sagen, wo es mir wehtut und seit wann.": [
+   {
+    "file": "cando-m2l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m2l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich möchte einen Termin machen.": [
+   {
+    "file": "m2l4-termin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-termin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Haben Sie heute noch einen Termin frei?": [
+   {
+    "file": "m2l4-heute.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-heute.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin krank.": [
+   {
+    "file": "m2l4-krank.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-krank.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hier ist meine Gesundheitskarte.": [
+   {
+    "file": "m2l4-karte.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-karte.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Rezept": [
+   {
+    "file": "m2l4-rezept.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-rezept.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Krankmeldung": [
+   {
+    "file": "m2l4-krankmeldung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-krankmeldung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Überweisung": [
+   {
+    "file": "m2l4-ueberweisung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-ueberweisung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Apotheke": [
+   {
+    "file": "m2l4-apotheke.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-apotheke.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie oft muss ich das nehmen?": [
+   {
+    "file": "m2l4-wieoft.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-wieoft.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Tabletten": [
+   {
+    "file": "m2l4-tabletten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-tabletten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Praxis Dr. Weber, guten Tag.": [
+   {
+    "file": "m2l4-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag. Ich möchte einen Termin machen.": [
+   {
+    "file": "m2l4-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Was haben Sie denn?": [
+   {
+    "file": "m2l4-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe Fieber und Halsschmerzen.": [
+   {
+    "file": "m2l4-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Seit wann?": [
+   {
+    "file": "m2l4-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie heute um elf Uhr kommen? Bringen Sie bitte Ihre Gesundheitskarte mit.": [
+   {
+    "file": "m2l4-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, gern. Vielen Dank! Auf Wiederhören!": [
+   {
+    "file": "m2l4-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m2l4-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann am Telefon einen Arzttermin vereinbaren.": [
+   {
+    "file": "cando-m2l4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m2l4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Amt": [
+   {
+    "file": "m3l1-amt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-amt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Bürgeramt": [
+   {
+    "file": "m3l1-buergeramt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-buergeramt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Ausländerbehörde": [
+   {
+    "file": "m3l1-auslaenderbehoerde.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-auslaenderbehoerde.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Jobcenter": [
+   {
+    "file": "m3l1-jobcenter.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-jobcenter.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Anmeldung": [
+   {
+    "file": "m3l1-anmeldung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-anmeldung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Termin": [
+   {
+    "file": "m3l1-termin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-termin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe einen Termin um zehn Uhr.": [
+   {
+    "file": "m3l1-terminum.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-terminum.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie kann ich einen Termin machen?": [
+   {
+    "file": "m3l1-terminmachen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-terminmachen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo ist Zimmer zwölf?": [
+   {
+    "file": "m3l1-zimmer.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-zimmer.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Wartenummer": [
+   {
+    "file": "m3l1-wartenummer.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-wartenummer.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wer ist dafür zuständig?": [
+   {
+    "file": "m3l1-zustaendig.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l1-zustaendig.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann nach einem Termin fragen und mich im Amt zurechtfinden.": [
+   {
+    "file": "cando-m3l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m3l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Reisepass": [
+   {
+    "file": "m3l2-reisepass.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-reisepass.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Ausweis": [
+   {
+    "file": "m3l2-ausweis.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-ausweis.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Aufenthaltstitel": [
+   {
+    "file": "m3l2-aufenthaltstitel.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-aufenthaltstitel.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Meldebescheinigung": [
+   {
+    "file": "m3l2-meldebescheinigung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-meldebescheinigung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Geburtsurkunde": [
+   {
+    "file": "m3l2-geburtsurkunde.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-geburtsurkunde.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Mietvertrag": [
+   {
+    "file": "m3l2-mietvertrag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-mietvertrag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Kopie": [
+   {
+    "file": "m3l2-kopie.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-kopie.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Original": [
+   {
+    "file": "m3l2-original.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-original.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe alle Dokumente dabei.": [
+   {
+    "file": "m3l2-dabei.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-dabei.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Welches Dokument fehlt noch?": [
+   {
+    "file": "m3l2-fehlt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-fehlt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag! Was kann ich für Sie tun?": [
+   {
+    "file": "m3l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag! Ich möchte mich anmelden.": [
+   {
+    "file": "m3l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Haben Sie einen Termin?": [
+   {
+    "file": "m3l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, um zehn Uhr.": [
+   {
+    "file": "m3l2-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gut. Ihren Reisepass und die Wohnungsgeberbestätigung, bitte.": [
+   {
+    "file": "m3l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hier, bitte. Ich habe alle Dokumente dabei.": [
+   {
+    "file": "m3l2-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Danke. Hier ist Ihre Meldebescheinigung.": [
+   {
+    "file": "m3l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Vielen Dank! Auf Wiedersehen!": [
+   {
+    "file": "m3l2-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l2-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann mich im Bürgeramt anmelden und die richtigen Dokumente zeigen.": [
+   {
+    "file": "cando-m3l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m3l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Formular": [
+   {
+    "file": "m3l3-formular.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-formular.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Vorname": [
+   {
+    "file": "m3l3-vorname.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-vorname.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Nachname": [
+   {
+    "file": "m3l3-nachname.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-nachname.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Geburtsdatum": [
+   {
+    "file": "m3l3-geburtsdatum.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-geburtsdatum.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Geburtsort": [
+   {
+    "file": "m3l3-geburtsort.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-geburtsort.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Staatsangehörigkeit": [
+   {
+    "file": "m3l3-staatsangehoerigkeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-staatsangehoerigkeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Familienstand": [
+   {
+    "file": "m3l3-familienstand.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-familienstand.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "ledig": [
+   {
+    "file": "m3l3-ledig.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-ledig.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "verheiratet": [
+   {
+    "file": "m3l3-verheiratet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-verheiratet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Unterschrift": [
+   {
+    "file": "m3l3-unterschrift.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-unterschrift.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bitte unterschreiben Sie hier.": [
+   {
+    "file": "m3l3-unterschreiben.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l3-unterschreiben.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann ein einfaches Formular mit meinen Daten ausfüllen.": [
+   {
+    "file": "cando-m3l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m3l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Brief": [
+   {
+    "file": "m3l4-brief.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-brief.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Briefkasten": [
+   {
+    "file": "m3l4-briefkasten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-briefkasten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Frist": [
+   {
+    "file": "m3l4-frist.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-frist.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Bescheid": [
+   {
+    "file": "m3l4-bescheid.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-bescheid.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Antrag": [
+   {
+    "file": "m3l4-antrag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-antrag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Widerspruch": [
+   {
+    "file": "m3l4-widerspruch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-widerspruch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bitte bringen Sie Ihren Pass mit.": [
+   {
+    "file": "m3l4-mitbringen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-mitbringen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe den Brief nicht verstanden.": [
+   {
+    "file": "m3l4-verstanden.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-verstanden.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Was muss ich jetzt tun?": [
+   {
+    "file": "m3l4-wasmuss.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-wasmuss.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bis wann muss ich antworten?": [
+   {
+    "file": "m3l4-biswann.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l4-biswann.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann sagen, dass ich einen Brief nicht verstehe, und nach der Frist fragen.": [
+   {
+    "file": "cando-m3l4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m3l4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche einen Termin.": [
+   {
+    "file": "m3l5-brauche-termin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-brauche-termin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche ein Formular.": [
+   {
+    "file": "m3l5-brauche-formular.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-brauche-formular.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche eine Bescheinigung.": [
+   {
+    "file": "m3l5-brauche-bescheinigung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-brauche-bescheinigung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo bekomme ich die Wartenummer?": [
+   {
+    "file": "m3l5-wo-wartenummer.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-wo-wartenummer.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo bekomme ich das Formular?": [
+   {
+    "file": "m3l5-wo-formular.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-wo-formular.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo bekomme ich den Antrag?": [
+   {
+    "file": "m3l5-wo-antrag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-wo-antrag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe meinen Pass dabei.": [
+   {
+    "file": "m3l5-dabei-pass.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-dabei-pass.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe meine Meldebescheinigung dabei.": [
+   {
+    "file": "m3l5-dabei-meldebescheinigung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-dabei-meldebescheinigung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe mein Passfoto dabei.": [
+   {
+    "file": "m3l5-dabei-passfoto.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m3l5-dabei-passfoto.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann sagen, was ich beim Amt brauche, und fragen, wo ich es bekomme.": [
+   {
+    "file": "cando-m3l5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m3l5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Brot": [
+   {
+    "file": "m4l1-brot.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-brot.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Milch": [
+   {
+    "file": "m4l1-milch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-milch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Wasser": [
+   {
+    "file": "m4l1-wasser.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-wasser.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Eier": [
+   {
+    "file": "m4l1-eier.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-eier.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Käse": [
+   {
+    "file": "m4l1-kaese.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-kaese.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Fleisch": [
+   {
+    "file": "m4l1-fleisch.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-fleisch.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Obst": [
+   {
+    "file": "m4l1-obst.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-obst.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Gemüse": [
+   {
+    "file": "m4l1-gemuese.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-gemuese.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Kartoffeln": [
+   {
+    "file": "m4l1-kartoffeln.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-kartoffeln.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Quark": [
+   {
+    "file": "m4l1-quark.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-quark.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo finde ich den Reis?": [
+   {
+    "file": "m4l1-wofinde.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l1-wofinde.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann Lebensmittel benennen und fragen, wo ich etwas finde.": [
+   {
+    "file": "cando-m4l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m4l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Was kostet das?": [
+   {
+    "file": "m4l2-kostet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-kostet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Das kostet drei Euro fünfzig.": [
+   {
+    "file": "m4l2-preis.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-preis.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Kasse": [
+   {
+    "file": "m4l2-kasse.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-kasse.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Kann ich mit Karte bezahlen?": [
+   {
+    "file": "m4l2-karte.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-karte.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bezahle bar.": [
+   {
+    "file": "m4l2-bar.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-bar.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Kassenbon": [
+   {
+    "file": "m4l2-bon.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-bon.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Brauchen Sie eine Tüte?": [
+   {
+    "file": "m4l2-tuete.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-tuete.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Nein, danke. Ich habe eine Tasche.": [
+   {
+    "file": "m4l2-neindanke.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-neindanke.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "teuer": [
+   {
+    "file": "m4l2-teuer.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-teuer.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "billig": [
+   {
+    "file": "m4l2-billig.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-billig.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Angebot": [
+   {
+    "file": "m4l2-angebot.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-angebot.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hallo! Sammeln Sie Punkte?": [
+   {
+    "file": "m4l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Nein, danke.": [
+   {
+    "file": "m4l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Das macht zwölf Euro achtzig.": [
+   {
+    "file": "m4l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, natürlich. Brauchen Sie den Kassenbon?": [
+   {
+    "file": "m4l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, bitte.": [
+   {
+    "file": "m4l2-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bitte schön. Schönen Tag noch!": [
+   {
+    "file": "m4l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Danke, Ihnen auch! Tschüss!": [
+   {
+    "file": "m4l2-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l2-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann an der Kasse fragen, was etwas kostet, und bezahlen.": [
+   {
+    "file": "cando-m4l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m4l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Pfand": [
+   {
+    "file": "m4l3-pfand.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-pfand.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Flasche": [
+   {
+    "file": "m4l3-flasche.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-flasche.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Pfandautomat": [
+   {
+    "file": "m4l3-automat.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-automat.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "geöffnet": [
+   {
+    "file": "m4l3-geoeffnet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-geoeffnet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "geschlossen": [
+   {
+    "file": "m4l3-geschlossen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-geschlossen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Öffnungszeiten": [
+   {
+    "file": "m4l3-oeffnungszeiten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-oeffnungszeiten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann haben Sie geöffnet?": [
+   {
+    "file": "m4l3-wannauf.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-wannauf.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Am Sonntag ist alles geschlossen.": [
+   {
+    "file": "m4l3-sonntag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-sonntag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Haben Sie auch kleinere Größen?": [
+   {
+    "file": "m4l3-habensie.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-habensie.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Kann ich das umtauschen?": [
+   {
+    "file": "m4l3-umtauschen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m4l3-umtauschen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann Pfandflaschen zurückgeben und nach Öffnungszeiten fragen.": [
+   {
+    "file": "cando-m4l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m4l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Wohnung": [
+   {
+    "file": "m5l1-wohnung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-wohnung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Zimmer": [
+   {
+    "file": "m5l1-zimmer.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-zimmer.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Küche": [
+   {
+    "file": "m5l1-kueche.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-kueche.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Bad": [
+   {
+    "file": "m5l1-bad.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-bad.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Schlafzimmer": [
+   {
+    "file": "m5l1-schlafzimmer.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-schlafzimmer.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Balkon": [
+   {
+    "file": "m5l1-balkon.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-balkon.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Schlüssel": [
+   {
+    "file": "m5l1-schluessel.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-schluessel.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Heizung": [
+   {
+    "file": "m5l1-heizung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-heizung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Fenster": [
+   {
+    "file": "m5l1-fenster.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-fenster.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich wohne im zweiten Stock.": [
+   {
+    "file": "m5l1-stock.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l1-stock.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann meine Wohnung und die Zimmer beschreiben.": [
+   {
+    "file": "cando-m5l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m5l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Küche, das Bad, das Schlafzimmer": [
+   {
+    "file": "mission-m5l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "mission-m5l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Miete": [
+   {
+    "file": "m5l2-miete.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-miete.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Vermieter": [
+   {
+    "file": "m5l2-vermieter.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-vermieter.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Hausmeister": [
+   {
+    "file": "m5l2-hausmeister.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-hausmeister.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Kaltmiete": [
+   {
+    "file": "m5l2-kaltmiete.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-kaltmiete.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Warmmiete": [
+   {
+    "file": "m5l2-warmmiete.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-warmmiete.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Nebenkosten": [
+   {
+    "file": "m5l2-nebenkosten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-nebenkosten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Kaution": [
+   {
+    "file": "m5l2-kaution.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-kaution.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich suche eine Wohnung.": [
+   {
+    "file": "m5l2-suche.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-suche.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Die Heizung ist kaputt.": [
+   {
+    "file": "m5l2-kaputt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-kaputt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann können Sie das reparieren?": [
+   {
+    "file": "m5l2-reparieren.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-reparieren.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Müller, guten Tag.": [
+   {
+    "file": "m5l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag, hier ist Olena Kovalenko aus Wohnung drei.": [
+   {
+    "file": "m5l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Was kann ich für Sie tun?": [
+   {
+    "file": "m5l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Die Heizung ist kaputt. Es ist sehr kalt.": [
+   {
+    "file": "m5l2-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Oh, das tut mir leid. Ich komme morgen um neun Uhr. Geht das?": [
+   {
+    "file": "m5l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, das passt. Vielen Dank!": [
+   {
+    "file": "m5l2-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gern. Bis morgen!": [
+   {
+    "file": "m5l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann dem Hausmeister melden, dass etwas kaputt ist.": [
+   {
+    "file": "cando-m5l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m5l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Müll": [
+   {
+    "file": "m5l3-muell.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-muell.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Mülltonne": [
+   {
+    "file": "m5l3-muelltonne.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-muelltonne.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Restmüll": [
+   {
+    "file": "m5l3-restmuell.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-restmuell.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Biomüll": [
+   {
+    "file": "m5l3-biomuell.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-biomuell.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Altpapier": [
+   {
+    "file": "m5l3-altpapier.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-altpapier.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Gelbe Sack": [
+   {
+    "file": "m5l3-gelbersack.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-gelbersack.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Altglas": [
+   {
+    "file": "m5l3-altglas.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-altglas.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo sind die Mülltonnen?": [
+   {
+    "file": "m5l3-wotonne.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-wotonne.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Ruhezeit": [
+   {
+    "file": "m5l3-ruhezeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-ruhezeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Nachbar": [
+   {
+    "file": "m5l3-nachbar.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-nachbar.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Hausordnung": [
+   {
+    "file": "m5l3-hausordnung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m5l3-hausordnung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann den Müll richtig trennen und kenne die Ruhezeiten.": [
+   {
+    "file": "cando-m5l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m5l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Kita": [
+   {
+    "file": "m6l1-kita.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-kita.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Erzieherin": [
+   {
+    "file": "m6l1-erzieherin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-erzieherin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Kita-Platz": [
+   {
+    "file": "m6l1-platz.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-platz.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Warteliste": [
+   {
+    "file": "m6l1-warteliste.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-warteliste.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Eingewöhnung": [
+   {
+    "file": "m6l1-eingewoehnung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-eingewoehnung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Impfpass": [
+   {
+    "file": "m6l1-impfpass.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-impfpass.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich suche einen Kita-Platz für meine Tochter.": [
+   {
+    "file": "m6l1-suche.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-suche.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Sohn ist drei Jahre alt.": [
+   {
+    "file": "m6l1-alt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-alt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann kann mein Kind anfangen?": [
+   {
+    "file": "m6l1-anfangen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-anfangen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich hole mein Kind um drei Uhr ab.": [
+   {
+    "file": "m6l1-abholen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-abholen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Kita Sonnenschein, guten Tag.": [
+   {
+    "file": "m6l1-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag. Ich suche einen Kita-Platz für meine Tochter.": [
+   {
+    "file": "m6l1-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie alt ist Ihre Tochter?": [
+   {
+    "file": "m6l1-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Sie ist drei Jahre alt.": [
+   {
+    "file": "m6l1-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Im Moment haben wir eine Warteliste. Ich kann Ihre Tochter eintragen.": [
+   {
+    "file": "m6l1-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, bitte. Wann kann sie anfangen?": [
+   {
+    "file": "m6l1-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Vielleicht im März. Bringen Sie bitte den Impfpass mit.": [
+   {
+    "file": "m6l1-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gut, vielen Dank. Auf Wiedersehen!": [
+   {
+    "file": "m6l1-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l1-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann nach einem Kita-Platz fragen und das Alter meines Kindes sagen.": [
+   {
+    "file": "cando-m6l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m6l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich suche einen Kita-Platz.": [
+   {
+    "file": "mission-m6l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "mission-m6l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Schule": [
+   {
+    "file": "m6l2-schule.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-schule.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Grundschule": [
+   {
+    "file": "m6l2-grundschule.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-grundschule.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Klasse": [
+   {
+    "file": "m6l2-klasse.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-klasse.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Lehrerin": [
+   {
+    "file": "m6l2-lehrerin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-lehrerin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Willkommensklasse": [
+   {
+    "file": "m6l2-willkommensklasse.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-willkommensklasse.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Eltern": [
+   {
+    "file": "m6l2-eltern.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-eltern.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Elternabend": [
+   {
+    "file": "m6l2-elternabend.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-elternabend.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Zeugnis": [
+   {
+    "file": "m6l2-zeugnis.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-zeugnis.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich möchte mein Kind in der Schule anmelden.": [
+   {
+    "file": "m6l2-anmelden.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-anmelden.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann ist der Elternabend?": [
+   {
+    "file": "m6l2-wann.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-wann.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie mir das bitte erklären?": [
+   {
+    "file": "m6l2-erklaeren.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l2-erklaeren.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann mein Kind in der Schule anmelden und nach dem Elternabend fragen.": [
+   {
+    "file": "cando-m6l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m6l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Sekretariat": [
+   {
+    "file": "m6l3-sekretariat.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-sekretariat.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Entschuldigung": [
+   {
+    "file": "m6l3-entschuldigung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-entschuldigung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Klassenlehrerin": [
+   {
+    "file": "m6l3-klassenlehrerin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-klassenlehrerin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Elterngespräch": [
+   {
+    "file": "m6l3-elterngespraech.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-elterngespraech.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Dolmetscherin": [
+   {
+    "file": "m6l3-dolmetscherin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-dolmetscherin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Meine Tochter hat Fieber.": [
+   {
+    "file": "m6l3-fieber.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-fieber.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Sie bleibt heute zu Hause.": [
+   {
+    "file": "m6l3-zuhause.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-zuhause.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich schreibe eine Entschuldigung.": [
+   {
+    "file": "m6l3-schreibe.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-schreibe.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie geht es meinem Sohn in der Schule?": [
+   {
+    "file": "m6l3-wiegeht.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-wiegeht.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gibt es einen Dolmetscher?": [
+   {
+    "file": "m6l3-dolmetscher.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-dolmetscher.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Grundschule am Park, Sekretariat, guten Morgen.": [
+   {
+    "file": "m6l3-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Morgen. Hier ist Olena Kovalenko, die Mutter von Sofia.": [
+   {
+    "file": "m6l3-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Morgen, Frau Kovalenko. Was kann ich für Sie tun?": [
+   {
+    "file": "m6l3-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Sofia ist krank. Sie hat Fieber.": [
+   {
+    "file": "m6l3-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Oh, gute Besserung! In welche Klasse geht Sofia?": [
+   {
+    "file": "m6l3-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "In die Klasse 2b.": [
+   {
+    "file": "m6l3-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Danke. Bitte geben Sie eine Entschuldigung ab, wenn sie wieder da ist.": [
+   {
+    "file": "m6l3-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, mache ich. Vielen Dank!": [
+   {
+    "file": "m6l3-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m6l3-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann mein Kind in der Schule krankmelden.": [
+   {
+    "file": "cando-m6l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m6l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Kinderarzt": [
+   {
+    "file": "m7l1-kinderarzt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-kinderarzt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Praxis": [
+   {
+    "file": "m7l1-praxis.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-praxis.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Vorsorgeuntersuchung": [
+   {
+    "file": "m7l1-vorsorge.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-vorsorge.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das gelbe Heft": [
+   {
+    "file": "m7l1-heft.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-heft.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Impfung": [
+   {
+    "file": "m7l1-impfung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-impfung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich möchte einen Termin für meinen Sohn.": [
+   {
+    "file": "m7l1-termin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-termin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind ist neu in Deutschland.": [
+   {
+    "file": "m7l1-neu.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-neu.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hier ist die Gesundheitskarte von meiner Tochter.": [
+   {
+    "file": "m7l1-karte.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-karte.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Welche Impfungen fehlen noch?": [
+   {
+    "file": "m7l1-fehlen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-fehlen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wir haben keinen Impfpass.": [
+   {
+    "file": "m7l1-keinpass.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l1-keinpass.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann einen Termin beim Kinderarzt machen und nach Impfungen fragen.": [
+   {
+    "file": "cando-m7l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m7l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind hat Fieber.": [
+   {
+    "file": "m7l2-fieber.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-fieber.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Sie hat 39 Grad Fieber.": [
+   {
+    "file": "m7l2-grad.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-grad.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Er hustet seit zwei Tagen.": [
+   {
+    "file": "m7l2-hustet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-hustet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind hat Durchfall.": [
+   {
+    "file": "m7l2-durchfall.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-durchfall.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Sie hat einen Ausschlag.": [
+   {
+    "file": "m7l2-ausschlag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-ausschlag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Er isst und trinkt nicht.": [
+   {
+    "file": "m7l2-isst.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-isst.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Fiebersaft": [
+   {
+    "file": "m7l2-saft.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-saft.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie oft soll ich das geben?": [
+   {
+    "file": "m7l2-wieoft.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-wieoft.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Muss mein Kind zu Hause bleiben?": [
+   {
+    "file": "m7l2-zuhause.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-zuhause.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Bescheinigung": [
+   {
+    "file": "m7l2-bescheinigung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-bescheinigung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag. Was fehlt Ihrem Kind?": [
+   {
+    "file": "m7l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Sohn hat seit gestern Fieber.": [
+   {
+    "file": "m7l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie hoch ist das Fieber?": [
+   {
+    "file": "m7l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "39 Grad. Und er hustet.": [
+   {
+    "file": "m7l2-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Isst und trinkt er normal?": [
+   {
+    "file": "m7l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Er trinkt, aber er isst nicht.": [
+   {
+    "file": "m7l2-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich gebe Ihnen einen Fiebersaft. Er bleibt bitte drei Tage zu Hause.": [
+   {
+    "file": "m7l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Brauche ich eine Bescheinigung für die Kita?": [
+   {
+    "file": "m7l2-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m7l2-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann beim Kinderarzt sagen, was meinem Kind fehlt.": [
+   {
+    "file": "cando-m7l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m7l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Terminvergabe": [
+   {
+    "file": "m8l1-terminvergabe.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-terminvergabe.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Sprechzeiten": [
+   {
+    "file": "m8l1-sprechzeiten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-sprechzeiten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Bestätigung": [
+   {
+    "file": "m8l1-bestaetigung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-bestaetigung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Wartezeit": [
+   {
+    "file": "m8l1-wartezeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-wartezeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die E-Mail-Adresse": [
+   {
+    "file": "m8l1-email.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-email.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gibt es einen freien Termin?": [
+   {
+    "file": "m8l1-frei.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-frei.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich finde online keinen Termin.": [
+   {
+    "file": "m8l1-online.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-online.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann gibt es wieder freie Termine?": [
+   {
+    "file": "m8l1-wieder.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-wieder.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie mir bitte einen Termin per E-Mail schicken?": [
+   {
+    "file": "m8l1-schicken.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-schicken.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe online einen Termin gebucht.": [
+   {
+    "file": "m8l1-gebucht.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l1-gebucht.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann nach einem freien Termin fragen und sagen, dass ich online keinen finde.": [
+   {
+    "file": "cando-m8l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m8l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Aufenthaltserlaubnis": [
+   {
+    "file": "m8l2-erlaubnis.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-erlaubnis.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Verlängerung": [
+   {
+    "file": "m8l2-verlaengerung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-verlaengerung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Fiktionsbescheinigung": [
+   {
+    "file": "m8l2-fiktion.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-fiktion.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Passfoto": [
+   {
+    "file": "m8l2-passfoto.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-passfoto.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Antragsformular": [
+   {
+    "file": "m8l2-formular.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-formular.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Meine Aufenthaltserlaubnis läuft bald ab.": [
+   {
+    "file": "m8l2-laeuft.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-laeuft.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich möchte meine Aufenthaltserlaubnis verlängern.": [
+   {
+    "file": "m8l2-verlaengern.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-verlaengern.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie lange dauert das?": [
+   {
+    "file": "m8l2-dauert.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-dauert.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Welche Unterlagen brauche ich noch?": [
+   {
+    "file": "m8l2-unterlagen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-unterlagen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bekomme ich eine Fiktionsbescheinigung?": [
+   {
+    "file": "m8l2-bekomme.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-bekomme.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag. Was kann ich für Sie tun?": [
+   {
+    "file": "m8l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Tag. Meine Aufenthaltserlaubnis läuft bald ab. Ich möchte sie verlängern.": [
+   {
+    "file": "m8l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Haben Sie Ihren Pass und ein Passfoto dabei?": [
+   {
+    "file": "m8l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, hier sind mein Pass und ein Passfoto.": [
+   {
+    "file": "m8l2-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Danke. Füllen Sie bitte dieses Antragsformular aus.": [
+   {
+    "file": "m8l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ein paar Wochen. Bis dahin bekommen Sie eine Fiktionsbescheinigung.": [
+   {
+    "file": "m8l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gut, vielen Dank für Ihre Hilfe.": [
+   {
+    "file": "m8l2-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l2-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann bei der Ausländerbehörde sagen, dass ich meine Aufenthaltserlaubnis verlängern möchte.": [
+   {
+    "file": "cando-m8l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m8l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Arbeitsvermittler": [
+   {
+    "file": "m8l3-vermittler.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-vermittler.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Kooperationsplan": [
+   {
+    "file": "m8l3-kooperationsplan.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-kooperationsplan.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Integrationskurs": [
+   {
+    "file": "m8l3-integrationskurs.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-integrationskurs.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Weiterbildung": [
+   {
+    "file": "m8l3-weiterbildung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-weiterbildung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich möchte einen Deutschkurs machen.": [
+   {
+    "file": "m8l3-deutschkurs.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-deutschkurs.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich suche Arbeit.": [
+   {
+    "file": "m8l3-arbeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-arbeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe in der Ukraine als Buchhalterin gearbeitet.": [
+   {
+    "file": "m8l3-gearbeitet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-gearbeitet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann nur vormittags arbeiten.": [
+   {
+    "file": "m8l3-vormittags.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-vormittags.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind ist bis zwei Uhr in der Kita.": [
+   {
+    "file": "m8l3-kind.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-kind.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Welche Unterlagen soll ich mitbringen?": [
+   {
+    "file": "m8l3-mitbringen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m8l3-mitbringen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann beim Jobcenter sagen, was ich gearbeitet habe und was ich suche.": [
+   {
+    "file": "cando-m8l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m8l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Anerkennung": [
+   {
+    "file": "m9l1-anerkennung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-anerkennung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Abschluss": [
+   {
+    "file": "m9l1-abschluss.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-abschluss.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Diplom": [
+   {
+    "file": "m9l1-diplom.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-diplom.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Übersetzung": [
+   {
+    "file": "m9l1-uebersetzung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-uebersetzung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Bewerbung": [
+   {
+    "file": "m9l1-bewerbung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-bewerbung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Vorstellungsgespräch": [
+   {
+    "file": "m9l1-gespraech.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-gespraech.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin Lehrerin von Beruf.": [
+   {
+    "file": "m9l1-beruf.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-beruf.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich möchte meinen Abschluss anerkennen lassen.": [
+   {
+    "file": "m9l1-anerkennen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-anerkennen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe zehn Jahre Berufserfahrung.": [
+   {
+    "file": "m9l1-erfahrung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-erfahrung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo kann ich mich beraten lassen?": [
+   {
+    "file": "m9l1-beraten.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l1-beraten.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann meinen Beruf nennen und nach der Anerkennung meines Abschlusses fragen.": [
+   {
+    "file": "cando-m9l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m9l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Arbeitgeber": [
+   {
+    "file": "m9l2-arbeitgeber.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-arbeitgeber.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Kollegin": [
+   {
+    "file": "m9l2-kollegin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-kollegin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Arbeitsvertrag": [
+   {
+    "file": "m9l2-vertrag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-vertrag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Arbeitszeit": [
+   {
+    "file": "m9l2-arbeitszeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-arbeitszeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Lohn": [
+   {
+    "file": "m9l2-lohn.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-lohn.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Urlaub": [
+   {
+    "file": "m9l2-urlaub.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-urlaub.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Probezeit": [
+   {
+    "file": "m9l2-probezeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-probezeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin leider krank und kann heute nicht zur Arbeit kommen.": [
+   {
+    "file": "m9l2-krank.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-krank.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann fängt meine Schicht an?": [
+   {
+    "file": "m9l2-schicht.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-schicht.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie mir das bitte zeigen?": [
+   {
+    "file": "m9l2-zeigen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-zeigen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bäckerei Krause, Krause am Apparat.": [
+   {
+    "file": "m9l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Morgen, Herr Krause. Hier ist Olena Kovalenko.": [
+   {
+    "file": "m9l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Guten Morgen, Frau Kovalenko. Was gibt’s?": [
+   {
+    "file": "m9l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Oh, das tut mir leid. Gehen Sie zum Arzt?": [
+   {
+    "file": "m9l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, ich habe um zehn Uhr einen Termin.": [
+   {
+    "file": "m9l2-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gut. Schicken Sie mir bitte die Krankmeldung. Gute Besserung!": [
+   {
+    "file": "m9l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Danke, das mache ich. Auf Wiederhören!": [
+   {
+    "file": "m9l2-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m9l2-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann mich bei der Arbeit krankmelden und Fragen zu meinem Arbeitsvertrag stellen.": [
+   {
+    "file": "cando-m9l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m9l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Nachbarin": [
+   {
+    "file": "m10l1-nachbarin.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-nachbarin.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Treppenhaus": [
+   {
+    "file": "m10l1-treppenhaus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-treppenhaus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Paket": [
+   {
+    "file": "m10l1-paket.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-paket.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Wetter": [
+   {
+    "file": "m10l1-wetter.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-wetter.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bin neu hier. Ich wohne im dritten Stock.": [
+   {
+    "file": "m10l1-neu.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-neu.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Schönes Wetter heute, oder?": [
+   {
+    "file": "m10l1-schoen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-schoen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie ein Paket für mich annehmen?": [
+   {
+    "file": "m10l1-annehmen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-annehmen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe ein Paket für Sie.": [
+   {
+    "file": "m10l1-fuersie.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-fuersie.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie lange wohnen Sie schon hier?": [
+   {
+    "file": "m10l1-wielange.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-wielange.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Schönes Wochenende!": [
+   {
+    "file": "m10l1-wochenende.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l1-wochenende.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann mich Nachbarn vorstellen und ein kurzes Gespräch führen.": [
+   {
+    "file": "cando-m10l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m10l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Fest": [
+   {
+    "file": "m10l2-fest.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-fest.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Spielplatz": [
+   {
+    "file": "m10l2-spielplatz.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-spielplatz.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wollen wir zusammen ein Fest machen?": [
+   {
+    "file": "m10l2-wollen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-wollen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann haben Sie Zeit?": [
+   {
+    "file": "m10l2-zeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-zeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Am Samstag passt es mir gut.": [
+   {
+    "file": "m10l2-passt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-passt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Am Sonntag kann ich leider nicht.": [
+   {
+    "file": "m10l2-kann.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-kann.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bringe einen Kuchen mit.": [
+   {
+    "file": "m10l2-kuchen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-kuchen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wer kümmert sich um die Getränke?": [
+   {
+    "file": "m10l2-getraenke.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-getraenke.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Das ist eine gute Idee!": [
+   {
+    "file": "m10l2-idee.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-idee.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Dann machen wir das so.": [
+   {
+    "file": "m10l2-so.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-so.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hallo Frau Kovalenko! Im Sommer wollen wir ein Hoffest machen. Machen Sie mit?": [
+   {
+    "file": "m10l2-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, gern! Das ist eine gute Idee.": [
+   {
+    "file": "m10l2-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann haben Sie Zeit? Am Samstag oder am Sonntag?": [
+   {
+    "file": "m10l2-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Am Samstag passt es mir gut. Am Sonntag kann ich leider nicht.": [
+   {
+    "file": "m10l2-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Prima. Was bringen Sie mit?": [
+   {
+    "file": "m10l2-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich bringe einen Kuchen mit. Wer kümmert sich um die Getränke?": [
+   {
+    "file": "m10l2-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Das mache ich. Und die Kinder können auf dem Spielplatz spielen.": [
+   {
+    "file": "m10l2-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Super. Dann machen wir das so!": [
+   {
+    "file": "m10l2-d8.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m10l2-d8.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann mit jemandem zusammen etwas planen: Tag, Uhrzeit und wer was macht.": [
+   {
+    "file": "cando-m10l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m10l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Haltestelle": [
+   {
+    "file": "m11l1-haltestelle.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-haltestelle.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Straßenbahn": [
+   {
+    "file": "m11l1-strassenbahn.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-strassenbahn.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die U-Bahn": [
+   {
+    "file": "m11l1-ubahn.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-ubahn.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Bahnhof": [
+   {
+    "file": "m11l1-bahnhof.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-bahnhof.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Gleis": [
+   {
+    "file": "m11l1-gleis.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-gleis.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich fahre mit dem Bus.": [
+   {
+    "file": "m11l1-mit-bus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-mit-bus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich fahre mit der U-Bahn.": [
+   {
+    "file": "m11l1-mit-ubahn.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-mit-ubahn.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich fahre mit dem Zug.": [
+   {
+    "file": "m11l1-mit-zug.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-mit-zug.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Fährt dieser Bus zum Bahnhof?": [
+   {
+    "file": "m11l1-faehrt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-faehrt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo muss ich umsteigen?": [
+   {
+    "file": "m11l1-umsteigen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l1-umsteigen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann sagen, wie ich fahre, und nach dem richtigen Bus fragen.": [
+   {
+    "file": "cando-m11l1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m11l1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Fahrkarte": [
+   {
+    "file": "m11l2-fahrkarte.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-fahrkarte.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Fahrkartenautomat": [
+   {
+    "file": "m11l2-automat.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-automat.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Deutschlandticket": [
+   {
+    "file": "m11l2-dticket.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-dticket.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Abo": [
+   {
+    "file": "m11l2-abo.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-abo.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Fahrkartenkontrolle": [
+   {
+    "file": "m11l2-kontrolle.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-kontrolle.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "gültig": [
+   {
+    "file": "m11l2-gueltig.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-gueltig.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wo kann ich eine Fahrkarte kaufen?": [
+   {
+    "file": "m11l2-wokaufen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-wokaufen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Einmal zum Hauptbahnhof, bitte.": [
+   {
+    "file": "m11l2-einmal.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-einmal.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe ein Deutschlandticket.": [
+   {
+    "file": "m11l2-habedticket.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-habedticket.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gilt mein Ticket auch für den Zug?": [
+   {
+    "file": "m11l2-gilt.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-gilt.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe das Ticket im Handy.": [
+   {
+    "file": "m11l2-handy.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l2-handy.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann eine Fahrkarte kaufen und fragen, ob mein Ticket gilt.": [
+   {
+    "file": "cando-m11l2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m11l2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie komme ich zum Bahnhof?": [
+   {
+    "file": "m11l3-zumbahnhof.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-zumbahnhof.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie komme ich zur Apotheke?": [
+   {
+    "file": "m11l3-zurapotheke.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-zurapotheke.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie komme ich zum Rathaus?": [
+   {
+    "file": "m11l3-zumrathaus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-zumrathaus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "geradeaus": [
+   {
+    "file": "m11l3-geradeaus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-geradeaus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "links": [
+   {
+    "file": "m11l3-links.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-links.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "rechts": [
+   {
+    "file": "m11l3-rechts.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-rechts.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "um die Ecke": [
+   {
+    "file": "m11l3-ecke.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-ecke.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "gegenüber": [
+   {
+    "file": "m11l3-gegenueber.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-gegenueber.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ist das weit?": [
+   {
+    "file": "m11l3-weit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-weit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Kann ich zu Fuß gehen?": [
+   {
+    "file": "m11l3-zufuss.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-zufuss.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe mich verlaufen.": [
+   {
+    "file": "m11l3-verlaufen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-verlaufen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Kann ich Ihnen helfen?": [
+   {
+    "file": "m11l3-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja, bitte. Wie komme ich zur Apotheke?": [
+   {
+    "file": "m11l3-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gehen Sie hier geradeaus und dann links.": [
+   {
+    "file": "m11l3-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Geradeaus und dann links. Ist das weit?": [
+   {
+    "file": "m11l3-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Nein, nur fünf Minuten zu Fuß. Die Apotheke ist gegenüber vom Supermarkt.": [
+   {
+    "file": "m11l3-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Vielen Dank!": [
+   {
+    "file": "m11l3-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gern geschehen!": [
+   {
+    "file": "m11l3-d7.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l3-d7.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann nach dem Weg fragen und einfache Wegbeschreibungen verstehen.": [
+   {
+    "file": "cando-m11l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m11l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Entschuldigung, wie komme ich zum Bahnhof?": [
+   {
+    "file": "mission-m11l3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "mission-m11l3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie spät ist es?": [
+   {
+    "file": "m11l4-wiespaet.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-wiespaet.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Es ist drei Uhr.": [
+   {
+    "file": "m11l4-dreiuhr.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-dreiuhr.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Es ist halb vier.": [
+   {
+    "file": "m11l4-halbvier.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-halbvier.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Es ist Viertel nach zwei.": [
+   {
+    "file": "m11l4-viertelnach.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-viertelnach.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Es ist Viertel vor zwei.": [
+   {
+    "file": "m11l4-viertelvor.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-viertelvor.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wann fährt der nächste Bus?": [
+   {
+    "file": "m11l4-naechsterbus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-naechsterbus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "In zehn Minuten.": [
+   {
+    "file": "m11l4-inzehn.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-inzehn.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Fahrplan": [
+   {
+    "file": "m11l4-fahrplan.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-fahrplan.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Der Zug hat Verspätung.": [
+   {
+    "file": "m11l4-verspaetung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-verspaetung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Der Bus fällt aus.": [
+   {
+    "file": "m11l4-faelltaus.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-faelltaus.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "pünktlich": [
+   {
+    "file": "m11l4-puenktlich.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-puenktlich.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Warten Sie auch auf den Bus Nummer sieben?": [
+   {
+    "file": "m11l4-d1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-d1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ja. Wann fährt der nächste Bus?": [
+   {
+    "file": "m11l4-d2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-d2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Normalerweise um halb vier. Aber heute hat er Verspätung.": [
+   {
+    "file": "m11l4-d3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-d3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie spät ist es jetzt?": [
+   {
+    "file": "m11l4-d4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-d4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Es ist Viertel vor vier. Ah, da kommt der Bus!": [
+   {
+    "file": "m11l4-d5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-d5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Super, danke!": [
+   {
+    "file": "m11l4-d6.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "m11l4-d6.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann nach der Uhrzeit fragen und verstehen, wann mein Bus fährt.": [
+   {
+    "file": "cando-m11l4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "cando-m11l4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bitte sprechen Sie langsam.": [
+   {
+    "file": "h2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Sprechen Sie Englisch oder Ukrainisch?": [
+   {
+    "file": "h4.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h4.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie das bitte aufschreiben?": [
+   {
+    "file": "h5.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h5.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Hilfe! Bitte rufen Sie einen Krankenwagen!": [
+   {
+    "file": "h10.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h10.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bitte rufen Sie die Polizei!": [
+   {
+    "file": "h11.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h11.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche sofort einen Arzt.": [
+   {
+    "file": "h12.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h12.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe starke Schmerzen.": [
+   {
+    "file": "h13.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h13.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind ist krank.": [
+   {
+    "file": "h14.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h14.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe seit Tagen Schmerzen hier.": [
+   {
+    "file": "h21.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h21.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche eine Krankmeldung.": [
+   {
+    "file": "h23.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h23.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe einen Termin um Uhr.": [
+   {
+    "file": "h30.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h30.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe diesen Brief bekommen. Was muss ich tun?": [
+   {
+    "file": "h31.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h31.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Welche Dokumente brauche ich?": [
+   {
+    "file": "h32.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h32.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie mir bitte helfen, das Formular auszufüllen?": [
+   {
+    "file": "h33.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h33.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Bis wann muss ich das abgeben?": [
+   {
+    "file": "h34.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h34.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind hat hohes Fieber.": [
+   {
+    "file": "h41.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h41.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind ist Jahre alt.": [
+   {
+    "file": "h42.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h42.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind ist allergisch gegen": [
+   {
+    "file": "h43.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h43.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Mein Kind kann heute nicht in die Schule kommen.": [
+   {
+    "file": "h44.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h44.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Gibt es hier einen Kinderarzt?": [
+   {
+    "file": "h45.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "h45.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich komme aus der Ukraine und lebe seit zwei Jahren in Deutschland.": [
+   {
+    "file": "dtz-herkunft.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-herkunft.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich wohne mit meiner Familie in einer kleinen Wohnung.": [
+   {
+    "file": "dtz-familie.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-familie.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "In der Ukraine habe ich im Büro gearbeitet.": [
+   {
+    "file": "dtz-beruf.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-beruf.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "In meiner Freizeit gehe ich gern spazieren.": [
+   {
+    "file": "dtz-freizeit.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-freizeit.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich lerne Deutsch, weil ich hier arbeiten möchte.": [
+   {
+    "file": "dtz-ziel.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-ziel.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie die Frage bitte wiederholen?": [
+   {
+    "file": "dtz-wiederholen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-wiederholen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Auf dem Bild sehe ich eine Familie beim Einkaufen.": [
+   {
+    "file": "dtz-sehe.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-sehe.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Im Vordergrund steht eine Frau mit einem Kinderwagen.": [
+   {
+    "file": "dtz-vordergrund.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-vordergrund.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich glaube, die Situation ist im Supermarkt.": [
+   {
+    "file": "dtz-glaube.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-glaube.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Das kenne ich auch aus meinem Alltag.": [
+   {
+    "file": "dtz-kenne.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-kenne.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "In meinem Heimatland ist das ein bisschen anders.": [
+   {
+    "file": "dtz-anders.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-anders.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich erinnere mich an eine ähnliche Situation.": [
+   {
+    "file": "dtz-erinnere.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-erinnere.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich schlage vor, dass wir uns am Samstag um zehn Uhr treffen.": [
+   {
+    "file": "dtz-vorschlag.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-vorschlag.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Wie finden Sie das?": [
+   {
+    "file": "dtz-wiefinden.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-wiefinden.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Das ist eine gute Idee.": [
+   {
+    "file": "dtz-gute-idee.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-gute-idee.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Am Samstag kann ich leider nicht. Geht es am Sonntag?": [
+   {
+    "file": "dtz-kann-nicht.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-kann-nicht.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann einen Kuchen mitbringen.": [
+   {
+    "file": "dtz-mitbringen.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-mitbringen.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Also, dann machen wir es so.": [
+   {
+    "file": "dtz-also.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-also.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich finde, dass Kinder früh eine zweite Sprache lernen sollten.": [
+   {
+    "file": "dtz-finde.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-finde.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Meiner Meinung nach ist das Leben in der Stadt praktischer.": [
+   {
+    "file": "dtz-meinung.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-meinung.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ein Vorteil ist, dass man schnell überall ist.": [
+   {
+    "file": "dtz-vorteil.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-vorteil.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ein Nachteil ist, dass die Mieten hoch sind.": [
+   {
+    "file": "dtz-nachteil.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-nachteil.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Da haben Sie recht.": [
+   {
+    "file": "dtz-recht.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-recht.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Da bin ich anderer Meinung.": [
+   {
+    "file": "dtz-anderer.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "dtz-anderer.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Absender": [
+   {
+    "file": "brief-einladung-absender-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-absender-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Zeichen / das Aktenzeichen": [
+   {
+    "file": "brief-einladung-zeichen-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-zeichen-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Einladung": [
+   {
+    "file": "brief-einladung-betreff-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-betreff-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "das Gespräch": [
+   {
+    "file": "brief-einladung-betreff-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-betreff-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "mitbringen": [
+   {
+    "file": "brief-einladung-mitbringen-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-mitbringen-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Lebenslauf": [
+   {
+    "file": "brief-einladung-mitbringen-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-mitbringen-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "ohne wichtigen Grund": [
+   {
+    "file": "brief-einladung-folgen-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-folgen-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe eine Einladung für Montag bekommen.": [
+   {
+    "file": "brief-einladung-p1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-p1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich kann leider nicht kommen. Mein Kind ist krank.": [
+   {
+    "file": "brief-einladung-p2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-p2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können wir einen neuen Termin machen?": [
+   {
+    "file": "brief-einladung-p3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-einladung-p3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Zeitraum": [
+   {
+    "file": "brief-bescheid-betreff-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-betreff-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "bewilligt": [
+   {
+    "file": "brief-bescheid-entscheidung-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-entscheidung-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "abgelehnt": [
+   {
+    "file": "brief-bescheid-entscheidung-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-entscheidung-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Anlage": [
+   {
+    "file": "brief-bescheid-berechnung-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-berechnung-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Berechnung": [
+   {
+    "file": "brief-bescheid-berechnung-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-berechnung-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Änderung": [
+   {
+    "file": "brief-bescheid-mitwirkung-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-mitwirkung-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Umzug": [
+   {
+    "file": "brief-bescheid-mitwirkung-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-mitwirkung-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "innerhalb eines Monats": [
+   {
+    "file": "brief-bescheid-widerspruch-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-widerspruch-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich habe den Bescheid nicht verstanden.": [
+   {
+    "file": "brief-bescheid-p1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-p1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie mir die Berechnung erklären?": [
+   {
+    "file": "brief-bescheid-p2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-p2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich möchte Widerspruch einlegen.": [
+   {
+    "file": "brief-bescheid-p3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-bescheid-p3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Aufforderung": [
+   {
+    "file": "brief-unterlagen-betreff-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-betreff-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Mitwirkung": [
+   {
+    "file": "brief-unterlagen-betreff-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-betreff-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "die Unterlagen": [
+   {
+    "file": "brief-unterlagen-fehlt-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-fehlt-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "der Kontoauszug": [
+   {
+    "file": "brief-unterlagen-fehlt-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-fehlt-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "einreichen": [
+   {
+    "file": "brief-unterlagen-frist-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-frist-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "bis zum": [
+   {
+    "file": "brief-unterlagen-frist-w2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-frist-w2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "bearbeiten": [
+   {
+    "file": "brief-unterlagen-folgen-w1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-folgen-w1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich schicke Ihnen die Unterlagen heute.": [
+   {
+    "file": "brief-unterlagen-p1.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-p1.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Ich brauche mehr Zeit. Können Sie die Frist verlängern?": [
+   {
+    "file": "brief-unterlagen-p2.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-p2.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ],
+  "Können Sie mir bitte eine Eingangsbestätigung geben?": [
+   {
+    "file": "brief-unterlagen-p3.thorsten.mp3",
+    "speaker": "thorsten"
+   },
+   {
+    "file": "brief-unterlagen-p3.kerstin.mp3",
+    "speaker": "kerstin"
+   }
+  ]
+ }
 }

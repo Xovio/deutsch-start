@@ -1,5 +1,5 @@
 # Sprachausgabe
-**Stand:** 2026-12-02 · **Status:** live (Aufnahmen: Infrastruktur fertig, noch keine Dateien) · **Auf echten Handys getestet:** nein
+**Stand:** 2026-12-02 · **Status:** live (617 Texte vorab mit Piper vertont, 2 Stimmen; echte Aufnahmen noch keine) · **Auf echten Handys getestet:** nein
 
 ## Zweck
 Jedes deutsche Wort und jeden Satz anhören können, normal und langsam. Wo es Audiodateien gibt (echte Aufnahmen oder vorab erzeugte Sprachausgabe), klingen sie auf jedem Handy gleich gut. Mehrere Stimmen wechseln sich ab. HVPT-Gedanke: Wer denselben Satz von verschiedenen Sprechern hört, versteht später auch neue Sprecher besser (Recherche-Empfehlung 17).
@@ -31,13 +31,38 @@ Jedes deutsche Wort und jeden Satz anhören können, normal und langsam. Wo es A
 - **Messenger-WebViews:** Lädt nach 3 s noch keine Stimme, gilt das als „keine Stimme“ (statt stummer Buttons). Kommen die Stimmen später doch, korrigiert `voiceschanged` das. Fehler werden abgefangen.
 - Automatisches Vorlesen bei neuen Wörtern, deutschen Abfragen und Dialogzeilen des Gegenübers.
 
+## Vorab erzeugte Sprachausgabe (Piper)
+- `scripts/make-audio.py` vertont alle kurzen deutschen Texte mit 2 Piper-Stimmen: **Thorsten** und **Kerstin**, jeweils *medium*.
+  - Vertont werden: Lektions-Einträge, Dialogzeilen, „Ich kann …“, Missionen, Sofort-Hilfe, DTZ-Redemittel, Brief-Wörter und -Phrasen.
+  - Nicht vertont werden ganze Brieftexte und LiD-Fragen. Dort liest weiter die Handy-Stimme vor.
+- Ergebnis: `public/audio/<inhalts-id>.<sprecher>.mp3` (MP3 mono, 22,05 kHz, ca. 45 kbit/s, 3–15 KB) und `src/content/audio.json`.
+- Bearbeitung:
+  - Tempo `length_scale` 1,1 (etwas langsamer als Standard).
+  - Stille wird bis auf 60 ms gekürzt.
+  - Lautheit auf RMS −20 dBFS angeglichen, Spitzen höchstens −1 dBFS.
+  - Mehrere Sätze in einem Text bekommen 0,25 s Pause dazwischen.
+- **Nach Inhaltsänderungen** das Skript erneut laufen lassen (Einrichtung siehe Kopf des Skripts; Python 3.14, `piper-tts`, `soundfile`, Stimmen außerhalb des Repos).
+  - Es vertont nur neue oder geänderte Texte und löscht nicht mehr gebrauchte Dateien.
+  - Sonst warnt `check-content` bei geänderten Texten, und dort liest wieder die Handy-Stimme vor.
+- **Lizenzen** (Modellkarten, geprüft 2026-12-02):
+  - Thorsten medium: Datensatz Thorsten-Voice CC0, Basismodell rdh (nl_BE) CC0.
+  - Kerstin medium: Datensatz OHF-Voice CC0, Basismodell Hi-Fi TTS (Sprecherin 92) CC BY 4.0, deshalb mit Namensnennung.
+  - Programm Piper: GPL-3.0. Das betrifft nur das Programm, nicht die erzeugten Dateien. Piper selbst fügt keine Einschränkungen für Stimmen hinzu (`docs/LICENSING.md` im Piper-Repo).
+  - Die Namensnennung steht in der App unter Einstellungen.
+- **Bewusst nicht verwendet:**
+  - Alle *low*-Stimmen (thorsten, kerstin, karlsson, pavoque): Sie bauen auf „Ryan“ auf, das nur nicht-kommerziell genutzt werden darf.
+  - thorsten-*high*: baut auf „Lessac“ auf (Blizzard-Lizenz, nur Forschung).
+  - pavoque: CC BY-NC-SA.
+  - eva_k, karlsson, ramona: M-AILABS-Lizenz unklar.
+  - Basis: `docs/COMMERCIAL_USE.md` im Piper-Repo.
+
 ## Audiodateien hinzufügen
 1. **Quelle und Lizenz klären**, bevor eine Datei ins Repo kommt:
    - Eigene Aufnahmen (Freiwillige): schriftliche Einwilligung mit Lizenz, z. B. CC0-1.0 oder CC-BY-4.0, und gewünschter Namensnennung.
    - Frei lizenzierte Quellen: Lizenz und Namensnennung genau übernehmen. Keine Lizenz mit „NC“ (nicht kommerziell) oder „ND“, weil die App veröffentlicht wird.
    - Vorab erzeugte Sprachausgabe (z. B. Piper): Lizenz **der Stimme** prüfen (Modellkarte). Sie ist oft anders als die Lizenz des Programms.
 2. **Format:**
-   - Opus in Ogg oder WebM, mono, 48 kHz, ca. 24–32 kbit/s. MP3 (mono, 48–64 kbit/s) geht auch, wenn Opus nicht möglich ist. iOS spielt Opus ab iOS 17 in Ogg/WebM ab, im Zweifel MP3 beilegen.
+   - **MP3** mono, 22,05–48 kHz, ca. 48 kbit/s. Läuft auf allen Handys, auch älteren iPhones (Entscheidung 2026-12-02). Opus (Ogg/WebM) ist erlaubt, läuft aber vor iOS 17/18 evtl. nicht. Dann liest die Handy-Stimme vor.
    - Lautheit ca. −16 LUFS, Stille am Anfang und Ende auf unter 0,2 s kürzen.
    - Höchstens 200 KB pro Datei (prüft `check-content`).
 3. **Dateiname:** `public/audio/<inhalts-id>.<sprecher>.<endung>`, z. B. `m1l1-guten-tag.anna.opus` oder `h12.thorsten.opus`. Nur Buchstaben, Ziffern, `.`, `-`, `_`.
@@ -65,22 +90,12 @@ Jedes deutsche Wort und jeden Satz anhören können, normal und langsam. Wo es A
    - Warnungen gibt es, wenn ein Text nicht mehr im Inhalt vorkommt oder eine Datei in `public/audio/` nicht in der Liste steht.
 
 ## Dateien
-`src/speech.ts`, `src/content/audio.json`, `public/audio/`, `src/components.tsx` (`SpeakButton`), `src/exercises.ts` (`randomKind`), `src/screens/Settings.tsx` (Namensnennung), `vite.config.ts` (Runtime-Caching), `scripts/check-content.mjs`
+`src/speech.ts`, `src/content/audio.json`, `public/audio/`, `scripts/make-audio.py`, `src/components.tsx` (`SpeakButton`), `src/exercises.ts` (`randomKind`), `src/screens/Settings.tsx` (Namensnennung), `vite.config.ts` (Runtime-Caching), `scripts/check-content.mjs`
 
 ## Offene Punkte & Ideen
-- **Erste Audiodateien:**
-  - Vorab erzeugte Sprachausgabe mit Piper (lokal, offline), 2–3 deutsche Stimmen. Vor dem Download Stimmen und Lizenzen prüfen und dem Nutzer vorlegen.
-  - Später echte Aufnahmen von Freiwilligen für Kernsätze (Sofort-Hilfe, Dialoge).
-- **Piper-Stimmen, Lizenzen** (Modellkarten auf huggingface.co/rhasspy/piper-voices, gelesen 2026-12-02, noch nichts heruntergeladen):
-  | Stimme | Datensatz-Lizenz | Bewertung |
-  |---|---|---|
-  | `kerstin` (low, medium) | CC0 | geeignet; medium ist auf hifi_tts (CC BY 4.0) nachtrainiert |
-  | `thorsten` (low, medium, high), `thorsten_emotional` | CC0 (Thorsten-Voice) | geeignet; Lizenz der Basismodelle prüfen (medium: nl_BE „rdh“, low/high: US-Englisch „lessac“/„ryan“) |
-  | `mls` (medium) | CC BY 4.0 (OpenSLR 94) | geeignet mit Namensnennung |
-  | `eva_k`, `karlsson`, `ramona` | M-AILABS, „See URL“ | unklar, erst prüfen |
-  | `pavoque` | CC BY-NC-SA 4.0 | **nicht verwenden** (NC) |
-  - Programm: `piper-tts` (OHF-Voice/piper1-gpl, GPL-3.0). Die GPL gilt für das Programm, nicht für erzeugte Audiodateien. `docs/COMMERCIAL_USE.md` und `docs/LICENSING.md` im Repo vor dem Einsatz lesen.
-  - Größen: thorsten-high 114 MB, kerstin-medium 63 MB, mls-medium 77 MB (nur zum Erzeugen auf dem Rechner, nicht in der App).
+- **Aussprache der Piper-Dateien stichprobenartig anhören** (noch nicht geschehen): Minimalpaare in m0 (Beet/Bett, Staat/Stadt, Ofen/offen, bieten/bitten), Zahlen („39 Grad“, „Klasse 2b“), „das Zeichen / das Aktenzeichen“, Fremdwörter (Café, Jobcenter). Falsch klingende Dateien löschen und den Eintrag aus `audio.json` nehmen (oder Text anpassen).
+- **Echte Aufnahmen** von Freiwilligen für Kernsätze (Sofort-Hilfe, Dialoge), als weiterer Sprecher neben den Piper-Stimmen.
+- Weitere freie Stimme: `mls` medium (CC BY 4.0, OpenSLR 94, 77 MB), falls mehr Stimmvielfalt gewünscht.
 - **Auf Android/iOS testen:**
   - Stimmenqualität und Offline-Verfügbarkeit.
   - iOS: Spielt `play()` nach `fetch` noch innerhalb der Nutzergeste ab? Wenn nicht, greift heute der Rückfall auf die Sprachausgabe.
@@ -91,4 +106,5 @@ Jedes deutsche Wort und jeden Satz anhören können, normal und langsam. Wo es A
 ## Verlauf
 - 2026-11-30: Web Speech API, normal/langsam.
 - 2026-12-01: Zeitlimit für Stimmen und Fehlerabfang für Messenger-WebViews (Recherche-Empfehlung 14).
-- 2026-12-02: Audiodateien vor Sprachausgabe, mehrere Sprecher und `de-DE`-Stimmen im Wechsel, langsam per `playbackRate`, Runtime-Caching, Prüfung in `check-content`, Namensnennung in den Einstellungen (Recherche-Empfehlung 17, Kern). Noch keine Audiodateien im Repo.
+- 2026-12-02: Audiodateien vor Sprachausgabe, mehrere Sprecher und `de-DE`-Stimmen im Wechsel, langsam per `playbackRate`, Runtime-Caching, Prüfung in `check-content`, Namensnennung in den Einstellungen (Recherche-Empfehlung 17, Kern).
+- 2026-12-02: 617 Texte mit Piper vertont (Thorsten, Kerstin; MP3), Generator `scripts/make-audio.py`.
