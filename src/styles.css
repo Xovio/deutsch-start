@@ -440,6 +440,18 @@ button.cando-item { cursor: pointer; align-items: center; min-height: 48px; }
 .email-line.placeholder { color: var(--muted); }
 .writing-option { white-space: pre-line; text-align: left; }
 
+/* Test „Leben in Deutschland“ */
+.lid-select { width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; }
+.lid-stat { margin: 0 0 6px; font-size: 1.1rem; }
+.lid-question { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 18px 16px; }
+.lid-q { font-size: 1.15rem; font-weight: 600; line-height: 1.4; }
+.lid-option { text-align: left; }
+.lid-option > span { display: flex; flex-direction: column; gap: 2px; }
+.lid-option-tr { color: var(--muted); font-size: 0.88rem; }
+.option.chosen { border-color: var(--primary); background: var(--primary-soft); }
+.lid-review { display: flex; flex-direction: column; gap: 4px; }
+.lid-right { color: var(--ok); font-weight: 600; }
+
 /* Rückmeldung (Ko-Design) */
 .link-hint.center { text-align: center; margin-top: 8px; }
 .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }

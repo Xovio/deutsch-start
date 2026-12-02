@@ -42,6 +42,8 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-01 | `src/content/m3.json` | Lektion m3l5 (alle ukrainischen Texte, Titel, canDo, mission, Hinweise) |
 | 2026-12-01 | `src/content/m11.json` | alle ukrainischen Texte (besonders die Uhrzeiten „чверть на третю“, „за чверть друга“ prüfen) |
 | 2026-12-01 | `src/i18n.ts`, Block „Paket 10“ | alle `fb*`-Texte (Rückmeldung) |
+| 2026-12-02 | `src/i18n.ts`, Block „Paket 11“ | alle `lid*`-Texte (Test „Leben in Deutschland“) |
+| 2026-12-02 | `src/content/lid/uk.json` | alle 422 Testfragen mit Optionen (`npm run export-uk -- lid`). Amtliche Begriffe prüfen (Bundesrat, Landtag, Schöffe, Ordnungsamt …) |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 
 ## Offene Punkte & Ideen

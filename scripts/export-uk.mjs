@@ -1,7 +1,8 @@
 // Exports every Ukrainian text (content + UI) as a CSV table for proofreading by a native speaker.
 // Columns: where, German, English, Ukrainian, correction, comment – opens in Excel, LibreOffice, Google Sheets.
 // Run: npm run export-uk                 → review/uk-review.csv (all texts)
-//      npm run export-uk -- m6 m7 ui     → only these areas (file names without .json, "ui" = src/i18n.ts)
+//      npm run export-uk -- m6 m7 ui     → only these areas (file names without .json, "ui" = src/i18n.ts,
+//                                           "lid" = test questions in src/content/lid/)
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -35,6 +36,18 @@ const order = (f) => (/^m\d+\.json$/.test(f) ? parseInt(f.slice(1)) : 100);
 for (const file of files.sort((a, b) => order(a) - order(b) || a.localeCompare(b))) {
   const area = file.replace(/\.json$/, '');
   if (want(area)) walk(JSON.parse(readFileSync(join(dir, file), 'utf8')), area, area, undefined);
+}
+
+if (want('lid')) {
+  // Test „Leben in Deutschland“: translations live in their own files, keyed by question id.
+  const lid = JSON.parse(readFileSync(join(dir, 'lid', 'questions.json'), 'utf8'));
+  const [uk, en] = ['uk', 'en'].map((l) => JSON.parse(readFileSync(join(dir, 'lid', `${l}.json`), 'utf8')));
+  for (const q of lid.questions) {
+    if (q.updated) rows.push({ area: 'lid', where: `lid:${q.id}.updated`, de: q.q, en: q.updated.en, uk: q.updated.uk });
+    if (!uk[q.id]) continue;
+    rows.push({ area: 'lid', where: `lid:${q.id}.q`, de: q.q, en: en[q.id].q, uk: uk[q.id].q });
+    q.o.forEach((o, i) => rows.push({ area: 'lid', where: `lid:${q.id}.o${i + 1}`, de: o, en: en[q.id].o[i], uk: uk[q.id].o[i] }));
+  }
 }
 
 if (want('ui')) {

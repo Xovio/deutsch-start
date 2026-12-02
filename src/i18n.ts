@@ -337,6 +337,59 @@ const strings = {
     uk: 'Відгук ніде не зберігається і не надсилається без вас.',
     en: 'Feedback is not stored anywhere and never sent without you.',
   },
+
+  // --- Paket 11 (2026-12-02): Test „Leben in Deutschland“. uk: NOCH NICHT GEGENGELESEN ---
+  lidTitle: { uk: 'Тест «Життя в Німеччині»', en: '“Life in Germany” test' },
+  lidHomeSub: { uk: 'Офіційні питання — для тесту LiD і натуралізації', en: 'Official questions — for the LiD and naturalisation test' },
+  lidIntro: {
+    uk: 'Тест «Leben in Deutschland» складають наприкінці інтеграційного курсу, а для громадянства — тест на натуралізацію. Обидва використовують той самий офіційний каталог: 300 загальних питань і 10 питань про вашу федеральну землю. У тесті 33 питання. Тут можна потренуватися без поспіху.',
+    en: 'The “Leben in Deutschland” test comes at the end of the integration course; for citizenship there is the naturalisation test. Both use the same official catalogue: 300 general questions and 10 about your federal state. The test has 33 questions. Practise here at your own pace.',
+  },
+  lidLand: { uk: 'Ваша федеральна земля', en: 'Your federal state' },
+  lidLandHint: { uk: '10 питань у каталозі стосуються федеральної землі, де ви живете.', en: '10 questions in the catalogue are about the state you live in.' },
+  lidLandChoose: { uk: 'Оберіть землю', en: 'Choose a state' },
+  lidSure: { uk: 'питань ви вже знаєте впевнено', en: 'questions you already know well' },
+  lidSureHint: {
+    uk: 'Питання вважається вивченим, коли ви двічі поспіль відповіли правильно. Помилки повертаються раніше — без жодних штрафів.',
+    en: 'A question counts as learned after two right answers in a row. Mistakes come back sooner — no penalty.',
+  },
+  lidPractice: { uk: 'Тренуватися (10 питань)', en: 'Practise (10 questions)' },
+  lidMock: { uk: 'Пробний тест', en: 'Mock test' },
+  lidMockHint: {
+    uk: 'Як справжній тест: 30 загальних питань і 3 про вашу землю. Результат — у кінці. Без таймера.',
+    en: 'Like the real test: 30 general questions and 3 about your state. Results at the end. No timer.',
+  },
+  lidMockStart: { uk: 'Почати пробний тест', en: 'Start mock test' },
+  lidTranslationHint: {
+    uk: 'На іспиті питання лише німецькою. Переклад допомагає зрозуміти — пізніше можна його вимкнути.',
+    en: 'In the exam the questions are only in German. The translation helps you understand — you can switch it off later.',
+  },
+  lidShowTr: { uk: 'Показувати переклад', en: 'Show translation' },
+  lidSource: { uk: 'Джерело:', en: 'Source:' },
+  lidImages: {
+    uk: 'Питання з картинками (герби, прапори) поки пропущено.',
+    en: 'Questions with pictures (coats of arms, flags) are left out for now.',
+  },
+  lidStateQuestion: { uk: 'питання про землю', en: 'state question' },
+  lidPassBoth: {
+    uk: 'Цього вистачило б для обох тестів. Чудова робота!',
+    en: 'That would be enough for both tests. Great work!',
+  },
+  lidPassLid: {
+    uk: 'Цього вистачило б для тесту «Leben in Deutschland». Для натуралізації потрібно трохи більше.',
+    en: 'That would be enough for the “Leben in Deutschland” test. Naturalisation needs a little more.',
+  },
+  lidNotYet: { uk: 'Ще не зовсім — але кожне тренування допомагає.', en: 'Not quite yet — but every practice round helps.' },
+  lidPassRule: {
+    uk: 'Тест «Leben in Deutschland»: щонайменше 15 правильних відповідей з 33. Тест на натуралізацію: щонайменше 17.',
+    en: '“Leben in Deutschland” test: at least 15 of 33 right. Naturalisation test: at least 17.',
+  },
+  lidReviewWrong: { uk: 'Подивіться ще раз', en: 'Have another look' },
+  lidLoading: { uk: 'Завантаження питань…', en: 'Loading questions…' },
+  lidLoadFailed: {
+    uk: 'Питання не вдалося завантажити. Перевірте інтернет і спробуйте ще раз — після першого завантаження вони працюють і офлайн.',
+    en: 'The questions could not be loaded. Check your internet and try again — after the first load they also work offline.',
+  },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

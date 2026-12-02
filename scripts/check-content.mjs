@@ -231,10 +231,31 @@ for (const n of singular) {
 }
 if (process.argv.includes('--articles')) console.log(matches);
 
+// Test „Leben in Deutschland“: catalogue + one translation file per language.
+const lid = JSON.parse(readFileSync(join(dir, 'lid', 'questions.json'), 'utf8'));
+checkAsOf('lid', lid.asOf);
+const lands = new Set(lid.lands.map((l) => l.id));
+const lidTr = Object.fromEntries(LANGS.map((l) => [l, JSON.parse(readFileSync(join(dir, 'lid', `${l}.json`), 'utf8'))]));
+for (const q of lid.questions) {
+  checkId('lid', q.id);
+  if (q.land !== null && !lands.has(q.land)) err(`lid ${q.id}`, `unknown land ${q.land}`);
+  if (!q.q || q.o.length !== 4 || q.o.some((o) => !o)) err(`lid ${q.id}`, 'needs a question and 4 options');
+  if (q.answer === null ? !q.image : !(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4))
+    err(`lid ${q.id}`, 'answer must be 0–3 (or null for picture questions)');
+  if (q.updated) checkTr(`lid ${q.id} updated`, q.updated);
+  if (q.image) continue;
+  for (const l of LANGS) {
+    const t = lidTr[l][q.id];
+    if (!t?.q || t.o?.length !== 4 || t.o.some((o) => !o)) err(`lid ${q.id}`, `translation ${l} missing or incomplete`);
+  }
+}
+for (const l of LANGS)
+  for (const id of Object.keys(lidTr[l])) if (!lid.questions.some((q) => q.id === id)) err(`lid/${l}.json`, `unknown id ${id}`);
+
 if (warnings.length) console.warn(`Review due (${warnings.length}):\n- ` + warnings.join('\n- '));
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ` + errors.join('\n- '));
   process.exit(1);
 }
 const items = [...ids.keys()].filter((id) => /^m\d+l\d+-/.test(id)).length;
-console.log(`Content OK: ${files.length} modules, ${items} items.`);
+console.log(`Content OK: ${files.length} modules, ${items} items, ${lid.questions.length} test questions.`);

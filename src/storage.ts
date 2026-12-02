@@ -2,7 +2,7 @@ import type { Lang } from './content/types';
 import type { CardState } from './srs';
 
 const KEY = 'deutsch-start';
-const VERSION = 2;
+const VERSION = 3;
 
 export type Theme = 'system' | 'light' | 'dark';
 
@@ -16,6 +16,16 @@ export interface StudyPlan {
   days: number[];
   /** "HH:MM" for a calendar reminder, or "" for none. */
   time: string;
+}
+
+/** v3: Practice for the "Leben in Deutschland" / naturalisation test. Only stored locally. */
+export interface LidProgress {
+  /** Federal state for the 10 state questions (id from src/content/lid/questions.json), null = not chosen yet. */
+  land: string | null;
+  /** Correct answers in a row per question id (0 after a mistake). From 2 on a question counts as "sure". */
+  streak: Record<string, number>;
+  /** Show the translation of questions and options below the German text. */
+  showTr: boolean;
 }
 
 export interface AppState {
@@ -39,10 +49,12 @@ export interface AppState {
   plan: StudyPlan | null;
   /** The learner closed the "When does German fit into your day?" suggestion. */
   planPromptDismissed: boolean;
+  /** v3: Test „Leben in Deutschland“. */
+  lid: LidProgress;
 }
 
 export function defaultState(): AppState {
-  return { version: VERSION, lang: null, slowSpeech: false, theme: 'system', cards: {}, completedLessons: [], readArticles: [], lastActiveDay: null, daysWithGerman: 0, usedInLife: [], plan: null, planPromptDismissed: false };
+  return { version: VERSION, lang: null, slowSpeech: false, theme: 'system', cards: {}, completedLessons: [], readArticles: [], lastActiveDay: null, daysWithGerman: 0, usedInLife: [], plan: null, planPromptDismissed: false, lid: { land: null, streak: {}, showTr: true } };
 }
 
 /** Validates and migrates an unknown value into AppState. Returns null if unusable. */
@@ -70,6 +82,21 @@ export function parseState(raw: unknown): AppState | null {
     usedInLife: Array.isArray(r.usedInLife) ? r.usedInLife.filter((x) => typeof x === 'string') : base.usedInLife,
     plan: parsePlan(r.plan),
     planPromptDismissed: r.planPromptDismissed === true,
+    // v2 → v3: the test practice is new, so older states simply start without progress.
+    lid: parseLid(r.lid, base.lid),
+  };
+}
+
+function parseLid(raw: unknown, base: LidProgress): LidProgress {
+  if (!raw || typeof raw !== 'object') return base;
+  const l = raw as Partial<LidProgress>;
+  const streak: Record<string, number> = {};
+  if (l.streak && typeof l.streak === 'object')
+    for (const [id, n] of Object.entries(l.streak)) if (typeof n === 'number' && n >= 0) streak[id] = Math.min(9, Math.floor(n));
+  return {
+    land: typeof l.land === 'string' && /^[a-z]{2}$/.test(l.land) ? l.land : null,
+    streak,
+    showTr: typeof l.showTr === 'boolean' ? l.showTr : base.showTr,
   };
 }
 

@@ -1,5 +1,5 @@
 # Ko-Design & Rückmeldung
-**Stand:** 2026-12-01 · **Status:** live (Rückmeldung, Gegenlese-Export, Prüftermine), Gespräche geplant
+**Stand:** 2026-12-02 · **Status:** live (Rückmeldung, Gegenlese-Export, Prüftermine), Gespräche geplant
 
 ## Zweck
 Die App wird **mit** den Lernenden entwickelt, nicht anhand von Analytics (Recherche-Empfehlung 20). Es gibt kein Tracking. Stattdessen gibt es drei Wege:
@@ -22,7 +22,7 @@ Dazu kommen **feste Prüftermine** für Infos, die sich ändern (`asOf`).
 ### Ukrainische Texte gegenlesen (`npm run export-uk`)
 - `scripts/export-uk.mjs` sammelt alle `{ uk, en }`-Texte aus `src/content/*.json` und alle UI-Texte aus `src/i18n.ts`, rund 1.250 Zeilen.
 - Ausgabe: `review/uk-review.csv` (UTF-8 mit BOM, öffnet in Excel, LibreOffice, Google Sheets). Spalten: Wo (stabile ID-Pfade, z. B. `m11l3-weit.tr`, `ui:fbTitle`), Deutsch, Englisch, Ukrainisch, Korrektur, Kommentar. Der Ordner `review/` ist in `.gitignore`.
-- Nur bestimmte Bereiche: `npm run export-uk -- m6 m7 ui` (Dateinamen ohne `.json`, `ui` = `src/i18n.ts`). Welche Bereiche noch nicht gegengelesen sind, steht in [Mehrsprachigkeit](../mehrsprachigkeit/README.md).
+- Nur bestimmte Bereiche: `npm run export-uk -- m6 m7 ui` (Dateinamen ohne `.json`, `ui` = `src/i18n.ts`, `lid` = Testfragen „Leben in Deutschland“, etwa 2.100 Zeilen). Welche Bereiche noch nicht gegengelesen sind, steht in [Mehrsprachigkeit](../mehrsprachigkeit/README.md).
 - Rücklauf: Korrekturen von Hand in die JSON-Dateien bzw. `i18n.ts` übernehmen, dann die Zeile in der Mehrsprachigkeits-Liste streichen und den Code-Kommentar `NOCH NICHT GEGENGELESEN` entfernen.
 
 ### Prüftermine (`asOf`)

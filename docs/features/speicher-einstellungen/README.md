@@ -1,5 +1,5 @@
 # Speicher & Einstellungen
-**Stand:** 2026-12-01 · **Status:** live
+**Stand:** 2026-12-02 · **Status:** live
 
 ## Zweck
 Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein Server.
@@ -8,7 +8,7 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
 `localStorage["deutsch-start"]` = JSON:
 ```ts
 {
-  version: 2,
+  version: 3,
   lang: 'uk' | 'en' | null,          // null → Sprachauswahl beim Start
   slowSpeech: boolean,
   theme: 'system' | 'light' | 'dark',
@@ -19,12 +19,14 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
   daysWithGerman: number,           // v2: Tage mit Deutsch, wird nie zurückgesetzt
   usedInLife: string[],             // v2: canDo-IDs „im echten Leben benutzt“
   plan: { anchor, custom, days, time } | null,  // optional, Wenn-dann-Plan (siehe features/plan)
-  planPromptDismissed: boolean      // optional, Plan-Vorschlag auf Start weggeklickt
+  planPromptDismissed: boolean,     // optional, Plan-Vorschlag auf Start weggeklickt
+  lid: { land: string | null, streak: { [questionId]: number }, showTr: boolean }  // v3: Test „Leben in Deutschland“ (siehe features/einbuergerungstest)
 }
 ```
 - `parseState` validiert jedes Feld einzeln und füllt fehlende mit Standardwerten. **Neue optionale Felder brauchen keine Versionserhöhung**, wenn ein sinnvoller Standardwert existiert.
 - Bei inkompatiblen Änderungen: `VERSION` erhöhen und in `parseState` migrieren. Nie Fortschritt stillschweigend löschen.
 - **Migration v1 → v2** (2026-12-01): `daysWithGerman` = 1, wenn `lastActiveDay` gesetzt ist, sonst 0 (mehr Verlauf ist nicht bekannt). `usedInLife` = `[]`. Gilt auch für importierte v1-Sicherungsdateien.
+- **Migration v2 → v3** (2026-12-02): neues Feld `lid` mit Standardwert `{ land: null, streak: {}, showTr: true }`. `parseLid()` prüft jedes Unterfeld und begrenzt Streaks auf 0–9. Sonst ändert sich nichts.
 - Neuere Versionen (z. B. eine Sicherung aus einer späteren App-Version) werden abgelehnt statt überschrieben.
 - Fortschritts-Aktivitäten setzen `lastActiveDay`/`daysWithGerman` immer über `markActive(state)`.
 - Speichern schlägt still fehl (privater Modus), die App läuft dann im Speicher weiter. Die Startseite zeigt dann einen Hinweis (`storageWorks()` in `src/env.ts`).

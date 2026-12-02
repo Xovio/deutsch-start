@@ -214,3 +214,32 @@ export interface ArticleContent {
   tips: { id: string; text: Tr }[];
   rules: ArticleRule[];
 }
+
+/** One question of the official catalogue for „Leben in Deutschland“ / the naturalisation test. German text only. */
+export interface LidQuestion {
+  /** Stable id: lid-001 … lid-300 (general), lid-<state>-01 … -10 (state questions). */
+  id: string;
+  /** State code (e.g. "by") for state questions, null for the 300 general ones. */
+  land: string | null;
+  /** Number in the catalogue. */
+  n: number;
+  q: string;
+  /** Exactly 4 answer options. */
+  o: string[];
+  /** Index (0–3) of the right option; null if the question can only be answered with its picture. */
+  answer: number | null;
+  /** The question refers to a picture that is not included (rights unclear) – left out of practice. */
+  image?: boolean;
+  /** Time-dependent question corrected by hand; explains the change. */
+  updated?: Tr;
+}
+
+export interface LidContent {
+  asOf: string;
+  source: string;
+  lands: { id: string; name: string }[];
+  questions: LidQuestion[];
+}
+
+/** Translation of the catalogue into one explanation language, keyed by question id. Loaded on demand. */
+export type LidTranslation = Record<string, { q: string; o: string[] }>;

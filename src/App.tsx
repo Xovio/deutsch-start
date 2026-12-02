@@ -14,6 +14,7 @@ import { Session, type SessionResult } from './screens/Session';
 import { Help } from './screens/Help';
 import { Settings } from './screens/Settings';
 import { Feedback } from './screens/Feedback';
+import { LidScreen } from './screens/Lid';
 import { KnowledgeArticleView, KnowledgeList } from './screens/Knowledge';
 import { ArticleDrill, ArticlesHome } from './screens/Articles';
 import { CanDoList } from './screens/CanDoList';
@@ -195,6 +196,7 @@ export function App() {
   if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;
   if (route === 'settings') return <Settings state={state} lang={lang} update={update} go={go} />;
   if (route === 'feedback') return <Feedback state={state} lang={lang} go={go} />;
+  if (route === 'test') return <LidScreen state={state} lang={lang} mode={param} update={update} go={go} />;
 
   return <Home state={state} lang={lang} dueCount={dueIds.length} go={go} update={update} />;
 }
