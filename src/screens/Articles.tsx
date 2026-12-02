@@ -27,7 +27,7 @@ export function ArticlesHome({ state, lang, go }: { state: AppState; lang: Lang;
             {stats.due > 0 && ` · ${stats.due} ${t(lang, 'articlesDue')}`}
           </small>
           <button className="btn primary" onClick={() => go('/artikel/ueben')}>
-            {t(lang, 'articlesPractice')} →
+            {t(lang, 'articlesPractice')} <span className="flip" aria-hidden>→</span>
           </button>
         </section>
 
@@ -176,7 +176,7 @@ export function ArticleDrill({ lang, slow, nouns, onFinish, onQuit }: DrillProps
                 {exp.exception ? `⚠️ ${t(lang, 'exception')}. ` : '💡 '}
                 {exp.base && (
                   <>
-                    <De text={exp.base.item.de} /> → <De text={noun.item.de} />.{' '}
+                    <De text={exp.base.item.de} /> <span className="flip" aria-hidden>→</span> <De text={noun.item.de} />.{' '}
                   </>
                 )}
                 {exp.rule.text[lang]}

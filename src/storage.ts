@@ -1,3 +1,4 @@
+import { isLang } from './languages';
 import type { Lang } from './content/types';
 import type { CardState } from './srs';
 
@@ -71,7 +72,7 @@ export function parseState(raw: unknown): AppState | null {
       : typeof r.daysWithGerman === 'number' && r.daysWithGerman >= 0 ? Math.floor(r.daysWithGerman) : base.daysWithGerman;
   return {
     version: VERSION,
-    lang: r.lang === 'uk' || r.lang === 'en' ? r.lang : base.lang,
+    lang: isLang(r.lang) ? r.lang : base.lang,
     slowSpeech: typeof r.slowSpeech === 'boolean' ? r.slowSpeech : base.slowSpeech,
     theme: r.theme === 'light' || r.theme === 'dark' || r.theme === 'system' ? r.theme : base.theme,
     cards: r.cards && typeof r.cards === 'object' ? r.cards : base.cards,

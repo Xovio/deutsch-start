@@ -64,7 +64,7 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
               {next.lesson.dialog && ` · 🎭 ${t(lang, 'withDialog')}`}
             </span>
             <button className="btn" onClick={() => go(`/lesson/${next.lesson.id}`)}>
-              {t(lang, 'continueBtn')} →
+              {t(lang, 'continueBtn')} <span className="flip" aria-hidden>→</span>
             </button>
           </section>
         ) : (

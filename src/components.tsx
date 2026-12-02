@@ -8,7 +8,7 @@ export function Header({ title, onBack, lang, right }: { title: string; onBack?:
     <header className="topbar">
       {onBack ? (
         <button className="icon-btn" onClick={onBack} aria-label={t(lang, 'back')}>
-          ←
+          <span className="flip">←</span>
         </button>
       ) : (
         <span className="icon-spacer" />

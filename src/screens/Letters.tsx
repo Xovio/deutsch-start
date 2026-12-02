@@ -3,10 +3,11 @@ import { letterContent } from '../content';
 import type { Lang, Letter } from '../content/types';
 import { t } from '../i18n';
 import { De, Header, SpeakButton } from '../components';
+import { langInfo } from '../languages';
 
 function asOfLabel(asOf: string, lang: Lang): string {
   const [y, m] = asOf.split('-').map(Number);
-  return new Date(y, m - 1, 1).toLocaleDateString(lang === 'uk' ? 'uk-UA' : 'en-GB', { month: 'long', year: 'numeric' });
+  return new Date(y, m - 1, 1).toLocaleDateString(langInfo(lang).locale, { month: 'long', year: 'numeric' });
 }
 
 export function LettersList({ lang, go }: { lang: Lang; go: (p: string) => void }) {
@@ -88,11 +89,11 @@ export function LetterView({ letter, lang, slow, go }: { letter: Letter; lang: L
             <div className="row">
               {step > 0 && (
                 <button className="btn" onClick={() => setStep(step - 1)}>
-                  ← {t(lang, 'back')}
+                  <span className="flip" aria-hidden>←</span> {t(lang, 'back')}
                 </button>
               )}
               <button className="btn primary" onClick={() => setStep(step + 1)}>
-                {t(lang, 'next')} →
+                {t(lang, 'next')} <span className="flip" aria-hidden>→</span>
               </button>
             </div>
           </section>

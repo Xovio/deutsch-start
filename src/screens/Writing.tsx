@@ -124,7 +124,7 @@ export function WritingTaskView({ task, lang, slow, go, onDone }: { task: Writin
                       setStep(step + 1);
                     }}
                   >
-                    {t(lang, 'next')} →
+                    {t(lang, 'next')} <span className="flip" aria-hidden>→</span>
                   </button>
                 ) : (
                   <p className="small">{t(lang, 'tryOther')}</p>

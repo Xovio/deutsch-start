@@ -3,13 +3,32 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-const LANGS = ['uk', 'en'];
 const LEVELS = ['A1', 'A2', 'B1']; // keep in sync with Level in src/content/types.ts
 const dir = join(import.meta.dirname, '..', 'src', 'content');
 const errors = [];
 const ids = new Map();
 
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
+
+// Explanation languages (rec. 18): src/content/languages.json is the list; the Lang union in types.ts must match.
+const languages = JSON.parse(readFileSync(join(dir, 'languages.json'), 'utf8'));
+const LANGS = languages.map((l) => l.code);
+for (const l of languages) {
+  const w = `languages.json ${l.code}`;
+  if (!/^[a-z]{2,3}$/.test(l.code ?? '')) err(w, 'code must be an ISO 639 code like "uk"');
+  if (!l.name?.trim()) err(w, 'missing name (in the language itself, no flag)');
+  if (!['ltr', 'rtl'].includes(l.dir)) err(w, 'dir must be "ltr" or "rtl"');
+  try {
+    if (Intl.DateTimeFormat.supportedLocalesOf([l.locale]).length === 0) err(w, `locale "${l.locale}" not supported`);
+  } catch {
+    err(w, `invalid locale "${l.locale}"`);
+  }
+}
+if (new Set(LANGS).size !== LANGS.length) err('languages.json', 'duplicate code');
+const langUnion = readFileSync(join(dir, 'types.ts'), 'utf8').match(/export type Lang = ([^;]+);/)?.[1] ?? '';
+const unionCodes = [...langUnion.matchAll(/'([a-z]+)'/g)].map((m) => m[1]);
+if (unionCodes.sort().join() !== [...LANGS].sort().join())
+  err('src/content/types.ts', `Lang union (${unionCodes.join(', ')}) must match languages.json (${LANGS.join(', ')})`);
 // Review dates: information that can change (laws, prices, offices) carries an "asOf" month.
 // Older than REVIEW_MONTHS → a warning (not an error), so someone re-checks it against official sources.
 const REVIEW_MONTHS = 6;
@@ -260,7 +279,13 @@ if (process.argv.includes('--articles')) console.log(matches);
 const lid = JSON.parse(readFileSync(join(dir, 'lid', 'questions.json'), 'utf8'));
 checkAsOf('lid', lid.asOf);
 const lands = new Set(lid.lands.map((l) => l.id));
-const lidTr = Object.fromEntries(LANGS.map((l) => [l, JSON.parse(readFileSync(join(dir, 'lid', `${l}.json`), 'utf8'))]));
+const lidTr = Object.fromEntries(
+  LANGS.map((l) => {
+    const f = join(dir, 'lid', `${l}.json`);
+    if (!existsSync(f)) err(`lid/${l}.json`, 'missing translation file for this language');
+    return [l, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {}];
+  }),
+);
 for (const q of lid.questions) {
   checkId('lid', q.id);
   if (q.land !== null && !lands.has(q.land)) err(`lid ${q.id}`, `unknown land ${q.land}`);

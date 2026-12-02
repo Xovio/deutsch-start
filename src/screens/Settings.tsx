@@ -6,6 +6,7 @@ import { Header } from '../components';
 import { OfflineStatus } from '../components/EnvNotice';
 import { APP_URL, shareApp } from '../env';
 import { loadAudioManifest, type Speaker } from '../speech';
+import { LANGUAGES } from '../languages';
 
 interface Props {
   state: AppState;
@@ -41,9 +42,15 @@ export function Settings({ state, lang, update, go }: Props) {
         <section className="card">
           <h2>{t(lang, 'language')}</h2>
           <div className="segmented">
-            {(['uk', 'en'] as Lang[]).map((l) => (
-              <button key={l} className={state.lang === l ? 'active' : ''} onClick={() => update({ ...state, lang: l })}>
-                {l === 'uk' ? 'Українська' : 'English'}
+            {LANGUAGES.map((l) => (
+              <button
+                key={l.code}
+                lang={l.code}
+                dir={l.dir}
+                className={state.lang === l.code ? 'active' : ''}
+                onClick={() => update({ ...state, lang: l.code })}
+              >
+                {l.name}
               </button>
             ))}
           </div>

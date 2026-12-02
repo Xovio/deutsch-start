@@ -1,23 +1,42 @@
 # Mehrsprachigkeit
-**Stand:** 2026-12-02 · **Status:** live (uk, en)
+**Stand:** 2026-12-02 · **Status:** live (uk, en) · RTL vorbereitet
 
 ## Zweck
 Die App erklärt alles in der Sprache der Lernenden. Neue Erklärsprachen sollen ohne Umbau hinzukommen.
 
 ## Wie es funktioniert
-- `Lang`-Typ und `LANGS` in `src/content/types.ts`. `Tr = Record<Lang, string>`: jeder Text in allen Sprachen.
+- **Sprachliste:** `src/content/languages.json` mit Code, Eigenbezeichnung (`name`, z. B. „Українська“, ohne Flaggen), Schreibrichtung (`dir`: `ltr`/`rtl`) und `locale` für Datumsangaben. `src/languages.ts` liest sie: `LANGUAGES`, `LANGS`, `isLang()`, `langInfo()`. Daraus entstehen:
+  - die Sprachwahl beim Start (`Onboarding.tsx`): Vor der Wahl erscheint jeder Text in allen Sprachen, jede mit eigenem `lang`/`dir`,
+  - die Sprachwahl in den Einstellungen,
+  - die Speicherprüfung (`parseState`),
+  - Datumsangaben in Wissen und Briefen.
+- **Typ `Lang`** in `src/content/types.ts`: die einzige Code-Zeile pro Sprache. Er bleibt eine feste Union, damit der Compiler jede fehlende Übersetzung in `i18n.ts` meldet. `check-content` prüft, dass Union und `languages.json` übereinstimmen.
 - UI-Texte in `src/i18n.ts` (`t(lang, key)`), typgeprüft: fehlende Sprache = Compilerfehler.
-- Inhalte (Module, Hilfe, Wissen) tragen `tr`-Objekte. `scripts/check-content.mjs` prüft, dass alle Sprachen vorhanden sind.
-- `<html lang>` wird auf die gewählte Sprache gesetzt.
+- Inhalte (Module, Hilfe, Wissen …) tragen `tr`-Objekte. `scripts/check-content.mjs` prüft, dass alle Sprachen vorhanden sind (Liste aus `languages.json`). LiD: eine Datei pro Sprache in `src/content/lid/`.
+- **Schreibrichtung (RTL):**
+  - `<html lang dir>` folgt der gewählten Sprache (`App.tsx`).
+  - Deutscher Text (`lang="de"`, auch `De`-Komponente) läuft per CSS immer von links nach rechts und ist abgegrenzt (`direction: ltr; unicode-bidi: isolate`), auch mitten in einem RTL-Satz.
+  - Das CSS nutzt logische Eigenschaften (`margin-inline-start`, `padding-inline-start`, `text-align: start`, `border-end-start-radius` …). Es gibt kein festes links/rechts mehr.
+  - Pfeile `→ ←` haben die Klasse `flip` und werden in RTL gespiegelt. `›` spiegelt der Browser selbst (Unicode-Bidi-Spiegelung), deshalb kein `flip` daran.
+- **RTL-Testmodus (nur Dev-Server):** `http://localhost:5173/?rtl#/` zeigt die App von rechts nach links mit den vorhandenen Texten. Satzzeichen stehen dann „falsch“, weil der Text nicht RTL ist. Das ist erwartet. Im Build ist der Schalter nicht enthalten.
 
-## Neue Sprache hinzufügen (z. B. Russisch `ru`)
-1. `Lang` / `LANGS` in `types.ts` erweitern, `LANGS` in `scripts/check-content.mjs` ergänzen.
-2. Alle Texte in `i18n.ts` übersetzen (der Compiler zeigt jede Lücke).
-3. Alle `tr`/`note`/`title`/… in `src/content/*.json` ergänzen (die Inhaltsprüfung zeigt jede Lücke).
-4. Sprache in `Onboarding.tsx` und `Settings.tsx` anbieten. `parseState` in `storage.ts` muss den neuen Code akzeptieren.
-5. Bei RTL-Sprachen (Arabisch, Farsi): `dir="rtl"` setzen und Layout prüfen.
+## Neue Sprache hinzufügen (z. B. Arabisch `ar`)
+1. Zeile in `src/content/languages.json`: `{ "code": "ar", "name": "العربية", "dir": "rtl", "locale": "ar" }`.
+2. `Lang` in `src/content/types.ts` erweitern: `'uk' | 'en' | 'ar'`.
+3. Alle Texte in `src/i18n.ts` übersetzen. Der Compiler zeigt jede Lücke.
+4. Alle `tr`/`note`/`title`/… in `src/content/*.json` ergänzen, dazu `src/content/lid/<code>.json`. `npm run check-content` zeigt jede Lücke.
+5. Pfeile in übersetzten Texten (z. B. „der Vermieter → die Vermieterin“) in die Leserichtung der Sprache setzen.
+6. **Screenshot-Test mit Muttersprachler:innen** (siehe Checkliste unten), vor allem bei RTL.
 
-> Hinweis: Schritte 4 und 5 sind noch Code-Änderungen. Ziel laut CLAUDE.md: Sprachliste zentral ableiten, sodass nur noch Inhaltsdateien nötig sind.
+**Russisch nur auf ausdrücklichen Wunsch der Zielgruppe** (Recherche-Empfehlung 18): Für viele Ukrainer:innen ist es heikel. Ohne diesen Wunsch nicht anbieten.
+
+### Checkliste Screenshot-Test (neue Sprache, mit Muttersprachler:in)
+- Sprachwahl beim Start: Eigenbezeichnung richtig geschrieben? Alle drei Texte verständlich?
+- Startseite, Lektion (Einführung, Abfrage, Satzbau, Dialog), Abschluss-Bildschirm, Wiederholung.
+- Sofort-Hilfe (Vollbild), ein Wissensartikel, ein Brief, Einstellungen.
+- RTL: Stehen Zurück-Pfeil, „Weiter →“, Chevrons, Fortschrittsbalken und Sprechblasen auf der richtigen Seite? Ist deutscher Text links-nach-rechts und gut lesbar, auch mitten im Satz?
+- Bei 320 px Breite, hell und dunkel. Abgeschnittene oder zu lange Texte notieren.
+- Klingt der Ton der Erklärungen respektvoll und alltagsnah?
 
 ## Noch nicht gegengelesen (Ukrainisch)
 Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN` markiert, bis eine Muttersprachlerin sie geprüft hat. Nach dem Gegenlesen hier streichen und den Code-Kommentar entfernen. Tabelle zum Gegenlesen: `npm run export-uk` (siehe [Ko-Design](../ko-design/README.md)).
@@ -51,6 +70,11 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 
 ## Offene Punkte & Ideen
-- Sprachliste zentralisieren (Onboarding/Settings/parseState aus `LANGS` + Anzeigenamen ableiten).
 - Ukrainisch gegenlesen lassen.
-- Kandidaten: Russisch, Arabisch, Farsi/Dari, Türkisch.
+- **Weitere Sprachen zurückgestellt** (Entscheidung 2026-12-02): Erst soll die App für die erste Testnutzerin gut funktionieren. Kandidaten später: Arabisch, Farsi/Dari, Türkisch; Russisch nur auf Wunsch der Zielgruppe.
+- **Audio-first für gering literalisierte Gruppen** (Recherche-Empfehlung 18): Das geht über Inhaltsdateien hinaus. Denkbar sind vorgelesene Erklärungen in der Erklärsprache, Symbole statt Text und Sprachauswahl per Ton. Dafür braucht es ein eigenes Konzept, noch offen.
+- Einstellungen: Ab mehr als 3 Sprachen die Sprachwahl als Liste statt als Segment-Leiste zeigen.
+
+## Verlauf
+- 2026-11-30: uk + en, typgeprüfte UI-Texte, Inhaltsprüfung.
+- 2026-12-02: Zentrale Sprachliste `languages.json`, RTL vorbereitet (logische CSS-Eigenschaften, `dir` pro Sprache, deutscher Text isoliert, Pfeile spiegeln, Dev-Testmodus `?rtl`), Recherche-Empfehlung 18.

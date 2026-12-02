@@ -5,6 +5,7 @@ import { buildLessonQueue, buildReviewQueue } from './exercises';
 import { t } from './i18n';
 import { answer, isDue, newCard } from './srs';
 import { speechAvailable } from './speech';
+import { langInfo } from './languages';
 import { loadState, markActive, saveState, type AppState } from './storage';
 import { useTheme } from './theme';
 import { Onboarding } from './screens/Onboarding';
@@ -52,6 +53,9 @@ export function App() {
   useTheme(state.theme);
   useEffect(() => {
     document.documentElement.lang = state.lang ?? 'de';
+    // Dev only: http://localhost:5173/?rtl#/ shows the layout right-to-left (English text) to test RTL without a translation.
+    const devRtl = import.meta.env.DEV && new URLSearchParams(location.search).has('rtl');
+    document.documentElement.dir = devRtl ? 'rtl' : state.lang ? langInfo(state.lang).dir : 'ltr';
   }, [state.lang]);
 
   const dueIds = useMemo(

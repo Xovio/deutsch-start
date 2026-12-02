@@ -1,0 +1,4 @@
+[
+  { "code": "uk", "name": "Українська", "dir": "ltr", "locale": "uk-UA" },
+  { "code": "en", "name": "English", "dir": "ltr", "locale": "en-GB" }
+]

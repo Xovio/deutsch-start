@@ -4,10 +4,11 @@ import type { KnowledgeArticle, Lang } from '../content/types';
 import { t } from '../i18n';
 import type { AppState } from '../storage';
 import { De, Header, SpeakButton } from '../components';
+import { langInfo } from '../languages';
 
 function formatAsOf(asOf: string, lang: Lang): string {
   const [y, m] = asOf.split('-').map(Number);
-  return new Date(y, m - 1, 1).toLocaleDateString(lang === 'uk' ? 'uk-UA' : 'en-GB', { month: 'long', year: 'numeric' });
+  return new Date(y, m - 1, 1).toLocaleDateString(langInfo(lang).locale, { month: 'long', year: 'numeric' });
 }
 
 export function KnowledgeList({ state, lang, go }: { state: AppState; lang: Lang; go: (p: string) => void }) {

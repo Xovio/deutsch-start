@@ -1,5 +1,5 @@
+/** Explanation languages. Must match src/content/languages.json (checked by npm run check-content). */
 export type Lang = 'uk' | 'en';
-export const LANGS: Lang[] = ['uk', 'en'];
 
 /** Text in every supported explanation language. */
 export type Tr = Record<Lang, string>;

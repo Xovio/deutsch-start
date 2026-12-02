@@ -46,7 +46,7 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 | Design, Farben, Hell/Dunkel | [docs/features/design](docs/features/design/README.md) | `src/styles.css`, `src/theme.ts` |
 | Speicher, Einstellungen | [docs/features/speicher-einstellungen](docs/features/speicher-einstellungen/README.md) | `src/storage.ts`, `src/screens/Settings.tsx` |
 | Sprachausgabe, Audiodateien, mehrere Stimmen | [docs/features/sprachausgabe](docs/features/sprachausgabe/README.md) | `src/speech.ts`, `src/content/audio.json`, `public/audio/` |
-| Erklärsprachen, UI-Texte | [docs/features/mehrsprachigkeit](docs/features/mehrsprachigkeit/README.md) | `src/i18n.ts`, `src/content/types.ts` |
+| Erklärsprachen, UI-Texte, RTL | [docs/features/mehrsprachigkeit](docs/features/mehrsprachigkeit/README.md) | `src/content/languages.json`, `src/languages.ts`, `src/i18n.ts`, `src/content/types.ts` |
 | Offline, Installation, Deploy | [docs/features/pwa-deployment](docs/features/pwa-deployment/README.md) | `vite.config.ts`, `.github/workflows/deploy.yml` |
 | DTZ-Prüfung & B1, Links zu A1–B1-Kursen | [docs/features/dtz](docs/features/dtz/README.md) | `src/content/dtz.json`, `src/screens/Dtz.tsx` |
 | Test „Leben in Deutschland“ / Einbürgerungstest | [docs/features/einbuergerungstest](docs/features/einbuergerungstest/README.md) | `src/content/lid/*.json`, `src/lid.ts`, `src/screens/Lid.tsx` |
