@@ -71,6 +71,16 @@ Jedes deutsche Wort und jeden Satz anhören können, normal und langsam. Wo es A
 - **Erste Audiodateien:**
   - Vorab erzeugte Sprachausgabe mit Piper (lokal, offline), 2–3 deutsche Stimmen. Vor dem Download Stimmen und Lizenzen prüfen und dem Nutzer vorlegen.
   - Später echte Aufnahmen von Freiwilligen für Kernsätze (Sofort-Hilfe, Dialoge).
+- **Piper-Stimmen, Lizenzen** (Modellkarten auf huggingface.co/rhasspy/piper-voices, gelesen 2026-12-02, noch nichts heruntergeladen):
+  | Stimme | Datensatz-Lizenz | Bewertung |
+  |---|---|---|
+  | `kerstin` (low, medium) | CC0 | geeignet; medium ist auf hifi_tts (CC BY 4.0) nachtrainiert |
+  | `thorsten` (low, medium, high), `thorsten_emotional` | CC0 (Thorsten-Voice) | geeignet; Lizenz der Basismodelle prüfen (medium: nl_BE „rdh“, low/high: US-Englisch „lessac“/„ryan“) |
+  | `mls` (medium) | CC BY 4.0 (OpenSLR 94) | geeignet mit Namensnennung |
+  | `eva_k`, `karlsson`, `ramona` | M-AILABS, „See URL“ | unklar, erst prüfen |
+  | `pavoque` | CC BY-NC-SA 4.0 | **nicht verwenden** (NC) |
+  - Programm: `piper-tts` (OHF-Voice/piper1-gpl, GPL-3.0). Die GPL gilt für das Programm, nicht für erzeugte Audiodateien. `docs/COMMERCIAL_USE.md` und `docs/LICENSING.md` im Repo vor dem Einsatz lesen.
+  - Größen: thorsten-high 114 MB, kerstin-medium 63 MB, mls-medium 77 MB (nur zum Erzeugen auf dem Rechner, nicht in der App).
 - **Auf Android/iOS testen:**
   - Stimmenqualität und Offline-Verfügbarkeit.
   - iOS: Spielt `play()` nach `fetch` noch innerhalb der Nutzergeste ab? Wenn nicht, greift heute der Rückfall auf die Sprachausgabe.
