@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { CanDo, Item, Lang, Mission } from '../content/types';
 import { isProductive, quiz, randomKind, type Exercise, type QuizKind } from '../exercises';
 import { t } from '../i18n';
@@ -31,11 +31,14 @@ interface Props {
   canDo?: CanDo;
   /** Lessons only: optional real-life mini-mission. */
   mission?: Mission;
+  /** Called once, as soon as the last exercise is done – saves progress even if the learner then closes the app. */
   onFinish: (result: SessionResult) => void;
+  /** The button on the finish screen: only navigates. */
+  onClose: () => void;
   onQuit: () => void;
 }
 
-export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mission, onFinish, onQuit }: Props) {
+export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mission, onFinish, onClose, onQuit }: Props) {
   const [queue, setQueue] = useState(initialQueue);
   const [pos, setPos] = useState(0);
   /** Multiple-choice: id of the picked option. */
@@ -45,6 +48,16 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
   const [firstTry, setFirstTry] = useState<Record<string, ItemResult>>({});
   const [done, setDone] = useState(false);
   const canListen = useMemo(() => speechAvailable(), []);
+
+  // Save the moment the session is over, not on the button: the phone's back button,
+  // closing the app or the OS killing it would otherwise lose the lesson.
+  const saved = useRef(false);
+  useEffect(() => {
+    if (done && !saved.current) {
+      saved.current = true;
+      onFinish({ firstTry });
+    }
+  }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const ex = queue[pos];
 
@@ -79,7 +92,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
           )}
           {mission && <MissionBox mission={mission} lang={lang} slow={slow} />}
           <p>{finishText}</p>
-          <button className="btn primary" onClick={() => onFinish({ firstTry })}>
+          <button className="btn primary" onClick={onClose}>
             {t(lang, 'toOverview')}
           </button>
         </div>

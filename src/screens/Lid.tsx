@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Lang, LidContent, LidQuestion, LidTranslation } from '../content/types';
-import { t } from '../i18n';
+import { plural, t } from '../i18n';
 import {
   applyResults,
   lidStats,
@@ -104,7 +104,7 @@ function LidHome({ c, state, lang, update, go }: { c: LidContent; state: AppStat
           <>
             <section className="card">
               <p className="lid-stat">
-                <strong>{stats.sure}</strong> / {stats.total} {t(lang, 'lidSure')}
+                <strong>{stats.sure}</strong> / {stats.total} {plural(lang, 'lidSureOf', stats.total)}
               </p>
               <span className="mini-progress" aria-hidden>
                 <div style={{ width: `${(stats.sure / stats.total) * 100}%` }} />

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ARTICLES, articleStats, explain, type Noun } from '../articles';
 import { articleContent } from '../content';
 import type { Lang } from '../content/types';
@@ -68,18 +68,28 @@ interface DrillProps {
   lang: Lang;
   slow: boolean;
   nouns: Noun[];
+  /** Called once when the drill is over (saves progress); the finish button only navigates via onClose. */
   onFinish: (firstTry: Record<string, Grade>) => void;
+  onClose: () => void;
   onQuit: () => void;
 }
 
 /** The drill: see a noun without article, pick der/die/das, get the matching rule of thumb. */
-export function ArticleDrill({ lang, slow, nouns, onFinish, onQuit }: DrillProps) {
+export function ArticleDrill({ lang, slow, nouns, onFinish, onClose, onQuit }: DrillProps) {
   const [queue, setQueue] = useState(nouns);
   const [pos, setPos] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [firstTry, setFirstTry] = useState<Record<string, Grade>>({});
   const [done, setDone] = useState(false);
   const noun = queue[pos];
+  const over = done || !noun;
+  const saved = useRef(false);
+  useEffect(() => {
+    if (over && !saved.current) {
+      saved.current = true;
+      onFinish(firstTry);
+    }
+  }, [over]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (picked) speak(noun.item.de, slow);
@@ -98,7 +108,7 @@ export function ArticleDrill({ lang, slow, nouns, onFinish, onQuit }: DrillProps
             </p>
           )}
           <p>{t(lang, 'finishedArticles')}</p>
-          <button className="btn primary" onClick={() => onFinish(firstTry)}>
+          <button className="btn primary" onClick={onClose}>
             {t(lang, 'toOverview')}
           </button>
         </div>

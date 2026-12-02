@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { findItem, findLesson, findModule, knowledge, letterContent, writingTasks } from './content';
 import type { Item } from './content/types';
 import { buildLessonQueue, buildReviewQueue } from './exercises';
@@ -20,6 +20,7 @@ import { Dtz } from './screens/Dtz';
 import { KnowledgeArticleView, KnowledgeList } from './screens/Knowledge';
 import { ArticleDrill, ArticlesHome } from './screens/Articles';
 import { CanDoList } from './screens/CanDoList';
+import { ModuleIntro } from './screens/ModuleIntro';
 import { Plan } from './screens/Plan';
 import { LetterView, LettersList } from './screens/Letters';
 import { WritingList, WritingTaskView } from './screens/Writing';
@@ -44,6 +45,10 @@ function useHashPath(): [string, (p: string) => void] {
 export function App() {
   const [state, setState] = useState<AppState>(loadState);
   const [path, go] = useHashPath();
+  /** Due cards of the running review (see route 'review'). */
+  const reviewIds = useRef<string[] | null>(null);
+  /** Lesson id whose module intro ("good to know") was just confirmed. */
+  const [introSeen, setIntroSeen] = useState<string | null>(null);
 
   const update = (s: AppState) => {
     setState(s);
@@ -67,6 +72,7 @@ export function App() {
   if (!state.lang) return <Onboarding onChoose={(lang) => update({ ...state, lang })} />;
   const lang = state.lang;
   const [, route, param] = path.split('/');
+  if (route !== 'review') reviewIds.current = null;
 
   if (route === 'module' && param) {
     const module = findModule(param);
@@ -79,6 +85,10 @@ export function App() {
       const { lesson, module } = found;
       const pool = module.lessons.flatMap((l) => l.items);
       const lessonPool = lesson.items.length >= 4 ? lesson.items : pool;
+      // Before the first lesson of a module: show its "good to know" once (until a lesson there is done).
+      const moduleStarted = module.lessons.some((l) => state.completedLessons.includes(l.id));
+      if (!moduleStarted && introSeen !== lesson.id)
+        return <ModuleIntro module={module} lang={lang} onStart={() => setIntroSeen(lesson.id)} onBack={() => go(`/module/${module.id}`)} />;
       return (
         <Session
           key={lesson.id}
@@ -97,18 +107,18 @@ export function App() {
               ? state.completedLessons
               : [...state.completedLessons, lesson.id];
             update({ ...state, cards, completedLessons, ...markActive(state) });
-            go(`/module/${module.id}`);
           }}
+          onClose={() => go(`/module/${module.id}`)}
         />
       );
     }
   }
 
   if (route === 'review') {
-    const items = dueIds
-      .sort((a, b) => state.cards[a].due - state.cards[b].due)
-      .slice(0, REVIEW_LIMIT)
-      .map((id) => findItem(id)!.item);
+    // Fixed when the review starts: saving at the end makes these cards no longer due,
+    // and the finish screen must not disappear because of that.
+    reviewIds.current ??= [...dueIds].sort((a, b) => state.cards[a].due - state.cards[b].due).slice(0, REVIEW_LIMIT);
+    const items = reviewIds.current.flatMap((id) => findItem(id)?.item ?? []);
     if (items.length > 0) {
       // Distractors only come from words the learner has already met; fall back to the
       // items' own lessons if that is too few to build four options.
@@ -130,8 +140,8 @@ export function App() {
             for (const [id, res] of Object.entries(r.firstTry))
               if (cards[id]) cards[id] = answer(cards[id], res.grade, res.productive);
             update({ ...state, cards, ...markActive(state) });
-            go('/');
           }}
+          onClose={() => go('/')}
         />
       );
     }
@@ -169,8 +179,8 @@ export function App() {
             // Choosing the article *is* recalling it, so it counts as productive.
             for (const [key, grade] of Object.entries(firstTry)) cards[key] = answer(cards[key] ?? newCard(), grade, true);
             update({ ...state, cards, ...markActive(state) });
-            go('/artikel');
           }}
+          onClose={() => go('/artikel')}
         />
       );
     return <ArticlesHome state={state} lang={lang} go={go} />;

@@ -1,7 +1,7 @@
 import { articleStats } from '../articles';
 import { knowledge, modules } from '../content';
 import type { Lang } from '../content/types';
-import { t } from '../i18n';
+import { plural, t } from '../i18n';
 import { LEARNED_BOX } from '../srs';
 import { daysSince, type AppState } from '../storage';
 import { Header } from '../components';
@@ -60,7 +60,7 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
               <span aria-hidden>{next.module.icon}</span> <span lang="de">{next.lesson.title}</span>
             </span>
             <span className="continue-sub">
-              {next.lesson.titleTr[lang]} · {next.lesson.items.length} {t(lang, 'words')}
+              {next.lesson.titleTr[lang]} · {next.lesson.items.length} {plural(lang, 'words', next.lesson.items.length)}
               {next.lesson.dialog && ` · 🎭 ${t(lang, 'withDialog')}`}
             </span>
             <button className="btn" onClick={() => go(`/lesson/${next.lesson.id}`)}>
@@ -125,7 +125,7 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
               {t(lang, 'review')}
               {dueCount > 0 && <span className="count">{dueCount}</span>}
             </strong>
-            <small>{dueCount > 0 ? t(lang, 'reviewDue') : t(lang, 'reviewNone')}</small>
+            <small>{dueCount > 0 ? plural(lang, 'reviewDue', dueCount) : t(lang, 'reviewNone')}</small>
           </button>
           <button className="quick sos" onClick={() => go('/help')}>
             <span className="quick-icon">🆘</span>
@@ -221,7 +221,7 @@ export function Home({ state, lang, dueCount, go, update }: Props) {
                   </small>
                   <strong lang="de">{m.title}</strong>
                   <small className="muted">
-                    {lessonsDone}/{m.lessons.length} {t(lang, 'lessons').toLowerCase()} · {learned}/{items.length}{' '}
+                    {lessonsDone}/{m.lessons.length} {plural(lang, 'lessonsOf', m.lessons.length)} · {learned}/{items.length}{' '}
                     {t(lang, 'learned')}
                   </small>
                   <span className="mini-progress" aria-hidden>

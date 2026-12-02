@@ -1,5 +1,5 @@
 # Übungen
-**Stand:** 2026-12-02 · **Status:** live
+**Stand:** 2026-12-03 · **Status:** live
 
 ## Zweck
 Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind ohne Strafe, falsche Antworten kommen später in anderer Form noch einmal.
@@ -20,7 +20,9 @@ Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind o
 - `src/exercises.ts` → `buildLessonQueue`: je 3 Einträge `intro` und dann `mc-de`, danach eine gemischte Runde über alle Einträge (zufällige Art außer `mc-de`), zum Schluss der Dialog.
 - `buildReviewQueue`: jeder fällige Eintrag einmal. Ab Box 3 immer produktiv (`speak` oder `build`), sonst zufällige Art.
 - Ablenker (`buildOptions`): andere Einträge aus dem Pool mit verschiedenem Deutsch **und** verschiedener Übersetzung. Hat ein Eintrag einen Minimalpaar-Partner (`pair`), ist dieser immer eine der Optionen; `randomKind` wählt für solche Einträge häufiger `listen`. Pool: in Lektionen die Lektion selbst, in der Wiederholung nur bereits gelernte Wörter.
-- `src/screens/Session.tsx` steuert den Ablauf. Falsche Antwort → derselbe Eintrag wird in anderer Übungsart neu eingereiht, **vor** einem abschließenden Dialog. Bewertet wird nur der erste Versuch (`firstTry`: `grade` = right/almost/wrong + `productive`), das fließt in die [Wiederholung](../wiederholung/README.md). `build` und `speak` gelten als *produktiv* (`isProductive`). Sprechen wird nach der Selbstbewertung ohne Rot/Grün-Banner direkt weitergeschaltet.
+- `src/screens/Session.tsx` steuert den Ablauf. Falsche Antwort → derselbe Eintrag wird in anderer Übungsart neu eingereiht, **vor** einem abschließenden Dialog. Bewertet wird nur der erste Versuch (`firstTry`: `grade` = right/almost/wrong + `productive`), das fließt in die [Wiederholung](../wiederholung/README.md).
+- **Speichern beim Abschluss:** `onFinish` wird genau einmal aufgerufen, sobald der Abschluss-Bildschirm erscheint (Effekt mit `useRef`-Sperre, auch in StrictMode nur einmal). Der Knopf „Продовжити / Continue“ ruft nur `onClose` auf und navigiert. So geht nichts verloren, wenn jemand die Zurück-Taste nutzt oder die App schließt. Gleiches gilt für das Artikeltraining (`ArticleDrill`).
+- Wiederholung: Die fälligen Karten werden beim Start festgehalten (`reviewIds` in `App.tsx`). Sonst würde der Abschluss-Bildschirm verschwinden, sobald das Speichern sie „nicht mehr fällig“ macht. `build` und `speak` gelten als *produktiv* (`isProductive`). Sprechen wird nach der Selbstbewertung ohne Rot/Grün-Banner direkt weitergeschaltet.
 - Satzbausteine: `slotFrame` (de mit `___` statt Slot) bestimmt die Gruppe, `slotSiblings` sucht die Varianten über `findItem` in der eigenen Lektion. Deshalb funktioniert die Slot-Übung auch in der Wiederholung, wenn noch nicht alle Varianten gelernt sind. Antwortoptionen = Eintrag + bis zu 3 Varianten. Nach der Antwort wird die Lücke gefüllt und der ganze Satz vorgelesen. `slot` zählt nicht als produktiv (es ist Auswählen), die Varianten kommen aber auch als `build`/`speak` dran. Kann ein Eintrag nicht als Slot geübt werden, fällt `quiz` auf `mc-tr` zurück.
 - Hören (`listen`): nur wenn eine deutsche Stimme da ist **oder** es zum Eintrag eine Audiodatei gibt (`hasRecording`, siehe [Sprachausgabe](../sprachausgabe/README.md)).
 - Satzbau: `BuildExercise.tsx`, Satzzeichen am Ende bleiben fest, Vergleich wortgenau (Groß-/Kleinschreibung zählt).
@@ -46,3 +48,4 @@ Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind o
 - 2026-12-01: Minimalpaare (`Item.pair`) für das Modul „Buchstaben & Laute“ (Recherche-Empfehlung 12).
 - 2026-12-01: Übungsart `slot` für Satzbausteine mit Slot-Variation (`Item.slot`, Recherche-Empfehlung 10).
 - 2026-12-02: `listen` auch ohne Stimme, wenn es eine Audiodatei gibt (Recherche-Empfehlung 17).
+- 2026-12-03: Fortschritt wird beim Erreichen des Abschluss-Bildschirms gespeichert, nicht erst beim Knopf (Fehler aus dem App-Check: Zurück-Taste/App schließen verlor Lektion bzw. Wiederholung). Knopf heißt jetzt „Продовжити / Continue“ statt „До огляду“.

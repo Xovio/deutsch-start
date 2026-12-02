@@ -1,5 +1,5 @@
 # Kurs (Module & Lektionen)
-**Stand:** 2026-12-01 · **Status:** live
+**Stand:** 2026-12-03 · **Status:** live
 
 ## Zweck
 Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und Sätzen, einem „Gut zu wissen“-Abschnitt und optional einem Dialog. Reihenfolge = Priorität im Alltag Neuankommender.
@@ -27,7 +27,9 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - Modulansicht: Button „Spickzettel teilen“ (alle Sätze + Dialoge als Text).
 - `src/content/index.ts` lädt alle Module (Reihenfolge = Anzeige), baut einen Index `findItem / findLesson / findModule`.
 - Startseite schlägt per „Weiterlernen“-Karte die erste nicht abgeschlossene Lektion in Kursreihenfolge vor. **Optionale Module** (`"optional": true`, derzeit nur m0) werden dabei übersprungen, stehen ohne Nummer mit Schild „Optional“ in der Liste, und neue Nutzer:innen sehen unter der Startkarte einen Link dorthin.
-- Eine Lektion gilt als abgeschlossen, wenn sie einmal durchgespielt wurde (`completedLessons`). Ihre Wörter kommen dann in die [Wiederholung](../wiederholung/README.md).
+- Eine Lektion gilt als abgeschlossen, wenn sie einmal durchgespielt wurde (`completedLessons`). Ihre Wörter kommen dann in die [Wiederholung](../wiederholung/README.md). Gespeichert wird **sofort beim Erreichen des Abschluss-Bildschirms**, nicht erst beim Knopf (seit 2026-12-03, siehe [Übungen](../uebungen/README.md)).
+- **„Корисно знати“ vor der ersten Lektion:** Solange in einem Modul noch keine Lektion abgeschlossen ist, zeigt der Start einer Lektion zuerst das `info` des Moduls (`src/screens/ModuleIntro.tsx`) mit „Почати урок →“. Auf der Modulseite bleibt es eingeklappt. Kein Speicherfeld: Wer abbricht, sieht es beim nächsten Start noch einmal.
+- Mengenangaben („11 слів“, „0/5 уроків“) mit richtigen Pluralformen über `plural()` (siehe [Mehrsprachigkeit](../mehrsprachigkeit/README.md)).
 
 ## Dateien
 `src/content/m*.json`, `src/content/index.ts`, `src/content/types.ts`, `src/screens/Home.tsx`, `src/screens/ModuleView.tsx`, `scripts/check-content.mjs`
@@ -71,3 +73,4 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 2026-12-01: GER-Niveau `level` (A1/A2) für alle Module, geprüft und angezeigt (Rest von Recherche-Empfehlung 14).
 - 2026-12-01: Satzbausteine mit Slot-Variation (`Item.slot`), neue Lektion m3l5 „Satzbausteine: Ich brauche …“ mit 3 Rahmen à 3 Varianten (Rest von Recherche-Empfehlung 10). Wer m3 schon abgeschlossen hat, bekommt m3l5 als nächste Lektion vorgeschlagen.
 - 2026-12-01: Modul 11 „Unterwegs“ (ÖPNV, Deutschlandticket ohne Preise, nach dem Weg fragen, Uhrzeit), 44 Einträge, 2 Dialoge, Satzbausteine mit/zum/zur und Uhrzeit (Recherche-Empfehlung 10, Runde 3).
+- 2026-12-03: App-Check aus Sicht der Testnutzerin: Modul-Info vor der ersten Lektion eines Moduls, Pluralformen bei Wort- und Lektionszahlen.

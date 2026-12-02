@@ -1,3 +1,4 @@
+import { langInfo } from './languages';
 import type { Lang } from './content/types';
 
 const strings = {
@@ -10,7 +11,6 @@ const strings = {
   start: { uk: 'Почати', en: 'Start' },
   modules: { uk: 'Курс', en: 'Course' },
   review: { uk: 'Повторення', en: 'Review' },
-  reviewDue: { uk: 'слів чекають на повторення', en: 'words are ready for review' },
   reviewNone: { uk: 'Зараз нічого повторювати. Чудово!', en: 'Nothing to review right now. Great!' },
   startReview: { uk: 'Повторити', en: 'Review now' },
   help: { uk: 'Швидка допомога', en: 'Quick help' },
@@ -22,7 +22,6 @@ const strings = {
   back: { uk: 'Назад', en: 'Back' },
   goodToKnow: { uk: 'Корисно знати', en: 'Good to know' },
   lessons: { uk: 'Уроки', en: 'Lessons' },
-  words: { uk: 'слів', en: 'words' },
   done: { uk: 'Пройдено', en: 'Done' },
   learned: { uk: 'вивчено', en: 'learned' },
   newWord: { uk: 'Нове', en: 'New' },
@@ -67,7 +66,7 @@ const strings = {
   },
   finishedReview: { uk: 'Повторення завершено.', en: 'Review finished.' },
   score: { uk: 'Правильних відповідей', en: 'Correct answers' },
-  toOverview: { uk: 'До огляду', en: 'Back to overview' },
+  toOverview: { uk: 'Продовжити', en: 'Continue' }, // uk geändert 2026-12-03: NOCH NICHT GEGENGELESEN
   showBig: { uk: 'Показати великим', en: 'Show large' },
   tapToClose: { uk: 'Натисніть, щоб закрити', en: 'Tap to close' },
   emergencyNumbers: { uk: 'Екстрені номери', en: 'Emergency numbers' },
@@ -348,7 +347,6 @@ const strings = {
   lidLand: { uk: 'Ваша федеральна земля', en: 'Your federal state' },
   lidLandHint: { uk: '10 питань у каталозі стосуються федеральної землі, де ви живете.', en: '10 questions in the catalogue are about the state you live in.' },
   lidLandChoose: { uk: 'Оберіть землю', en: 'Choose a state' },
-  lidSure: { uk: 'питань ви вже знаєте впевнено', en: 'questions you already know well' },
   lidSureHint: {
     uk: 'Питання вважається вивченим, коли ви двічі поспіль відповіли правильно. Помилки повертаються раніше — без жодних штрафів.',
     en: 'A question counts as learned after two right answers in a row. Mistakes come back sooner — no penalty.',
@@ -420,4 +418,32 @@ export type StringKey = keyof typeof strings;
 
 export function t(lang: Lang, key: StringKey): string {
   return strings[key][lang];
+}
+
+// --- Plural forms (2026-12-03). uk: NOCH NICHT GEGENGELESEN ---
+// Ukrainian needs one/few/many ("1 слово", "3 слова", "5 слів"); categories come from Intl.PluralRules.
+// "other" is the fallback (fractions, and every count in English except 1).
+type PluralForms = Partial<Record<Intl.LDMLPluralRule, string>> & { other: string };
+const plurals = {
+  words: { uk: { one: 'слово', few: 'слова', many: 'слів', other: 'слова' }, en: { one: 'word', other: 'words' } },
+  // "0/3 …" is read as "0 з 3 …" → genitive: з 1 уроку, з 3/5 уроків.
+  lessonsOf: { uk: { one: 'уроку', few: 'уроків', many: 'уроків', other: 'уроків' }, en: { one: 'lesson', other: 'lessons' } },
+  reviewDue: {
+    uk: { one: 'слово чекає на повторення', few: 'слова чекають на повторення', many: 'слів чекають на повторення', other: 'слова чекають на повторення' },
+    en: { one: 'word is ready for review', other: 'words are ready for review' },
+  },
+  lidSureOf: {
+    uk: { one: 'питання ви вже знаєте впевнено', few: 'питань ви вже знаєте впевнено', many: 'питань ви вже знаєте впевнено', other: 'питань ви вже знаєте впевнено' },
+    en: { one: 'question you already know well', other: 'questions you already know well' },
+  },
+} satisfies Record<string, Record<Lang, PluralForms>>;
+
+const pluralRules = new Map<Lang, Intl.PluralRules>();
+
+/** The word form that fits the number n, e.g. plural('uk', 'words', 3) → "слова". */
+export function plural(lang: Lang, key: keyof typeof plurals, n: number): string {
+  let rules = pluralRules.get(lang);
+  if (!rules) pluralRules.set(lang, (rules = new Intl.PluralRules(langInfo(lang).locale)));
+  const forms: PluralForms = plurals[key][lang];
+  return forms[rules.select(n)] ?? forms.other;
 }

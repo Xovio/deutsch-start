@@ -1,5 +1,5 @@
 # Mehrsprachigkeit
-**Stand:** 2026-12-02 · **Status:** live (uk, en) · RTL vorbereitet
+**Stand:** 2026-12-03 · **Status:** live (uk, en) · RTL vorbereitet
 
 ## Zweck
 Die App erklärt alles in der Sprache der Lernenden. Neue Erklärsprachen sollen ohne Umbau hinzukommen.
@@ -12,6 +12,7 @@ Die App erklärt alles in der Sprache der Lernenden. Neue Erklärsprachen sollen
   - Datumsangaben in Wissen und Briefen.
 - **Typ `Lang`** in `src/content/types.ts`: die einzige Code-Zeile pro Sprache. Er bleibt eine feste Union, damit der Compiler jede fehlende Übersetzung in `i18n.ts` meldet. `check-content` prüft, dass Union und `languages.json` übereinstimmen.
 - UI-Texte in `src/i18n.ts` (`t(lang, key)`), typgeprüft: fehlende Sprache = Compilerfehler.
+- **Pluralformen:** `plural(lang, key, n)` in `src/i18n.ts` wählt die Wortform über `Intl.PluralRules` (Kategorien `one`/`few`/`many`/`other`). Ukrainisch: 1 слово, 3 слова, 5 слів. Bei Brüchen wie „0/5“ (gelesen „0 з 5“) steht der Genitiv: „0/3 уроків“, die Form richtet sich nach der Gesamtzahl. Neue Sprachen brauchen hier ihre Formen. Englisch braucht nur `one`/`other`, Arabisch hat bis zu sechs Kategorien.
 - Inhalte (Module, Hilfe, Wissen …) tragen `tr`-Objekte. `scripts/check-content.mjs` prüft, dass alle Sprachen vorhanden sind (Liste aus `languages.json`). LiD: eine Datei pro Sprache in `src/content/lid/`.
 - **Schreibrichtung (RTL):**
   - `<html lang dir>` folgt der gewählten Sprache (`App.tsx`).
@@ -66,6 +67,7 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-02 | `src/i18n.ts`, Block „Paket 12“ | alle `dtz*`-Texte |
 | 2026-12-02 | `src/content/dtz.json` | alle ukrainischen Texte (Redemittel, Prüfungsteile, Links) |
 | 2026-12-02 | `src/content/writing.json` | Aufgaben `mail-heizung`, `mail-vhs`, `mail-nachbarin` |
+| 2026-12-03 | `src/i18n.ts`, Block „Plural forms“ und `toOverview` | alle ukrainischen Pluralformen (`words`, `lessonsOf`, `reviewDue`, `lidSureOf`), Knopf „Продовжити“ |
 | 2026-12-02 | `src/i18n.ts`, Block „Paket 13“ | `audioCredits`, `audioCreditsHint`, `audioSynthetic`, `audioSource` |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 
@@ -78,3 +80,4 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 ## Verlauf
 - 2026-11-30: uk + en, typgeprüfte UI-Texte, Inhaltsprüfung.
 - 2026-12-02: Zentrale Sprachliste `languages.json`, RTL vorbereitet (logische CSS-Eigenschaften, `dir` pro Sprache, deutscher Text isoliert, Pfeile spiegeln, Dev-Testmodus `?rtl`), Recherche-Empfehlung 18.
+- 2026-12-03: Pluralformen über `Intl.PluralRules` (`plural()`), vorher immer „слів“/„уроки“.

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Lang, Module } from '../content/types';
-import { t } from '../i18n';
+import { plural, t } from '../i18n';
 import type { AppState } from '../storage';
 import { Header } from '../components';
 import { ShareButton } from '../components/ShareButton';
@@ -53,7 +53,7 @@ export function ModuleView({ module, state, lang, go }: Props) {
                 <span className="module-text">
                   <strong lang="de">{l.title}</strong>
                   <small className="muted">
-                    {l.titleTr[lang]} · {l.items.length} {t(lang, 'words')}
+                    {l.titleTr[lang]} · {l.items.length} {plural(lang, 'words', l.items.length)}
                   </small>
                   {l.dialog && <span className="dialog-tag">🎭 {t(lang, 'withDialog')}</span>}
                   <small className={`lesson-goal${done ? ' reached' : ''}`}>
