@@ -77,7 +77,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
           <h2>{t(lang, 'finishedTitle')}</h2>
           {all.length > 0 && (
             <p className="finish-score">
-              {t(lang, 'score')}: <strong>{right} / {all.length}</strong>
+              {t(lang, 'firstTry')}: <strong>{right} {t(lang, 'of')} {all.length}</strong>
             </p>
           )}
           {canDo && (

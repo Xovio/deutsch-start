@@ -412,6 +412,9 @@ const strings = {
   },
   audioSynthetic: { uk: 'комп’ютерний голос', en: 'computer voice' },
   audioSource: { uk: 'Джерело', en: 'Source' },
+  // --- 2026-12-03: calmer result line ("5 of 11 right first time" instead of a score). uk: NOCH NICHT GEGENGELESEN ---
+  firstTry: { uk: 'З першого разу', en: 'Right first time' },
+  of: { uk: 'із', en: 'of' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

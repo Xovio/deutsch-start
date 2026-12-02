@@ -5,7 +5,7 @@
 Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und Sätzen, einem „Gut zu wissen“-Abschnitt und optional einem Dialog. Reihenfolge = Priorität im Alltag Neuankommender.
 
 ## Aktueller Inhalt (404 Einträge)
-| # | Modul | Niveau | Datei | Lektionen | Dialog in |
+| # (Anzeige) | Modul | Niveau | Datei | Lektionen | Dialog in |
 |---|---|---|---|---|---|
 | – | 🔤 Buchstaben & Laute (optional) | A1 | `m0.json` | Gleich aussehen, anders klingen · Typisch deutsche Laute · Lang oder kurz? (Minimalpaare) | – |
 | 1 | 👋 Erste Schritte | A1 | `m1.json` | Hallo & Tschüss · Sich vorstellen · Ich verstehe nicht · Zahlen 0–12 · Zahlen bis 100 | m1l2 (Sprachkurs) |
@@ -13,12 +13,12 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 | 3 | 🏛️ Behörden | A1 | `m3.json` | Ämter & Termine · Dokumente · Formulare ausfüllen · Briefe vom Amt · Satzbausteine: Ich brauche … (Slot-Variation) | m3l2 (Bürgeramt) |
 | 4 | 🛒 Einkaufen & Geld | A1 | `m4.json` | Im Supermarkt · Preise & Bezahlen · Pfand & Öffnungszeiten | m4l2 (Kasse) |
 | 5 | 🏠 Wohnen | A1 | `m5.json` | Die Wohnung · Miete & Vermieter · Müll & Hausordnung | m5l2 (Hausmeister) |
-| 6 | 🎒 Kita & Schule | A1 | `m6.json` | Ein Platz in der Kita · In der Schule · Krank melden & Elterngespräch | m6l1 (Kita anrufen), m6l3 (Schule: Kind krank) |
-| 7 | 🧸 Beim Kinderarzt | A1 | `m7.json` | Termin & Vorsorge · Mein Kind ist krank | m7l2 (Kinderärztin) |
-| 8 | 🏢 Jobcenter & Ausländerbehörde | A2 | `m8.json` | Einen Termin bekommen · Bei der Ausländerbehörde · Beim Jobcenter | m8l2 (Aufenthaltserlaubnis verlängern) |
-| 9 | 💼 Arbeit & Anerkennung | A2 | `m9.json` | Beruf & Anerkennung · Am Arbeitsplatz | m9l2 (beim Chef krankmelden) |
-| 10 | 🏡 Nachbarn & Small Talk | A2 | `m10.json` | Im Treppenhaus · Zusammen etwas planen | m10l2 (Hoffest planen, DTZ „gemeinsam planen“) |
-| 11 | 🚌 Unterwegs | A1 | `m11.json` | Bus & Bahn · Fahrkarten & Deutschlandticket · Nach dem Weg fragen · Uhrzeit & Fahrplan | m11l3 (nach dem Weg fragen), m11l4 (an der Haltestelle) |
+| 6 | 🚌 Unterwegs | A1 | `m11.json` | Bus & Bahn · Fahrkarten & Deutschlandticket · Nach dem Weg fragen · Uhrzeit & Fahrplan | m11l3 (nach dem Weg fragen), m11l4 (an der Haltestelle) |
+| 7 | 🎒 Kita & Schule | A1 | `m6.json` | Ein Platz in der Kita · In der Schule · Krank melden & Elterngespräch | m6l1 (Kita anrufen), m6l3 (Schule: Kind krank) |
+| 8 | 🧸 Beim Kinderarzt | A1 | `m7.json` | Termin & Vorsorge · Mein Kind ist krank | m7l2 (Kinderärztin) |
+| 9 | 🏢 Jobcenter & Ausländerbehörde | A2 | `m8.json` | Einen Termin bekommen · Bei der Ausländerbehörde · Beim Jobcenter | m8l2 (Aufenthaltserlaubnis verlängern) |
+| 10 | 💼 Arbeit & Anerkennung | A2 | `m9.json` | Beruf & Anerkennung · Am Arbeitsplatz | m9l2 (beim Chef krankmelden) |
+| 11 | 🏡 Nachbarn & Small Talk | A2 | `m10.json` | Im Treppenhaus · Zusammen etwas planen | m10l2 (Hoffest planen, DTZ „gemeinsam planen“) |
 
 ## Wie es funktioniert
 - Datenmodell in `src/content/types.ts`: `Module` → `Lesson` → `Item` (`id`, `de`, `tr.{uk,en}`, optional `note`), `Lesson.dialog` optional, `Lesson.canDo` und `Lesson.mission` Pflicht (siehe [Fortschritt](../fortschritt/README.md)).
@@ -54,7 +54,7 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 ## Offene Punkte & Ideen
 - Ukrainische Übersetzungen von Muttersprachlerin gegenlesen lassen (alle Module).
 - Weitere Module: Uhrzeit & Termine (Wochentage, Datum), Bank & Post, Buchstabieren.
-- „Unterwegs“ (m11) ist A1 und sehr alltagsnah, steht aber am Ende der Liste. Eventuell nach vorne ziehen (nur Reihenfolge in `index.ts`, IDs bleiben). Wochentage fehlen noch.
+- Wochentage fehlen noch (passt zu „Unterwegs“ oder einem Modul „Uhrzeit & Termine“).
 - m11 nennt bewusst keine Ticketpreise (Deutschlandticket-Preis ändert sich jährlich). Info-Text „Stand: Dezember 2026“, bei der nächsten `asOf`-Prüfung mitprüfen.
 - Modul 3 (Behörden) und Modul 8 überschneiden sich leicht (Jobcenter, Ausländerbehörde als Wörter in m3l1). Bewusst: m3 = Grundwortschatz, m8 = konkrete Gespräche.
 - Weitere Satzbausteine in anderen Modulen, z. B. „Ich hätte gern …“ (Einkaufen), „Mein Kind hat …“ (Kinderarzt).
@@ -74,3 +74,4 @@ Der Lernpfad: Module zu Alltagssituationen, jedes mit Lektionen aus Wörtern und
 - 2026-12-01: Satzbausteine mit Slot-Variation (`Item.slot`), neue Lektion m3l5 „Satzbausteine: Ich brauche …“ mit 3 Rahmen à 3 Varianten (Rest von Recherche-Empfehlung 10). Wer m3 schon abgeschlossen hat, bekommt m3l5 als nächste Lektion vorgeschlagen.
 - 2026-12-01: Modul 11 „Unterwegs“ (ÖPNV, Deutschlandticket ohne Preise, nach dem Weg fragen, Uhrzeit), 44 Einträge, 2 Dialoge, Satzbausteine mit/zum/zur und Uhrzeit (Recherche-Empfehlung 10, Runde 3).
 - 2026-12-03: App-Check aus Sicht der Testnutzerin: Modul-Info vor der ersten Lektion eines Moduls, Pluralformen bei Wort- und Lektionszahlen.
+- 2026-12-03: „Unterwegs“ (m11, A1) in der Anzeige nach „Wohnen“ gezogen (Nummer 6; IDs unverändert). Damit ist die Liste A1 vor A2 und folgt dem Bedarf der ersten Wochen. Die Weiterlernen-Karte folgt dieser Reihenfolge.

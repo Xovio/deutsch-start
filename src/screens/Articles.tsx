@@ -104,7 +104,7 @@ export function ArticleDrill({ lang, slow, nouns, onFinish, onClose, onQuit }: D
           <h2>{t(lang, 'finishedTitle')}</h2>
           {all.length > 0 && (
             <p className="finish-score">
-              {t(lang, 'score')}: <strong>{all.filter((g) => g === 'right').length} / {all.length}</strong>
+              {t(lang, 'firstTry')}: <strong>{all.filter((g) => g === 'right').length} {t(lang, 'of')} {all.length}</strong>
             </p>
           )}
           <p>{t(lang, 'finishedArticles')}</p>

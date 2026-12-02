@@ -18,7 +18,8 @@ import lettersJson from './letters.json';
 import writingJson from './writing.json';
 import dtzJson from './dtz.json';
 
-export const modules: Module[] = [m0, m1, m2, m3, m4, m5, m6, m7, m8, m9, m10, m11] as Module[];
+// Display order = priority in the first weeks (ids stay; m11 "Unterwegs" is A1 and needed early).
+export const modules: Module[] = [m0, m1, m2, m3, m4, m5, m11, m6, m7, m8, m9, m10] as Module[];
 export const help: HelpContent = helpJson;
 export const knowledge: KnowledgeContent = knowledgeJson;
 export const articleContent = articlesJson as ArticleContent;

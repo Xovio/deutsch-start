@@ -49,3 +49,4 @@ Wörter und Sätze aktiv üben: erst erkennen, dann selbst bilden. Fehler sind o
 - 2026-12-01: Übungsart `slot` für Satzbausteine mit Slot-Variation (`Item.slot`, Recherche-Empfehlung 10).
 - 2026-12-02: `listen` auch ohne Stimme, wenn es eine Audiodatei gibt (Recherche-Empfehlung 17).
 - 2026-12-03: Fortschritt wird beim Erreichen des Abschluss-Bildschirms gespeichert, nicht erst beim Knopf (Fehler aus dem App-Check: Zurück-Taste/App schließen verlor Lektion bzw. Wiederholung). Knopf heißt jetzt „Продовжити / Continue“ statt „До огляду“.
+- 2026-12-03: Abschluss zeigt „З першого разу: 5 із 11“ / „Right first time: 5 of 11“ statt „Правильних відповідей: 5 / 11“ (wirkt weniger wie eine Note). Gilt für Lektion, Wiederholung und Artikeltraining. Der LiD-Probetest behält „Правильних відповідей“, weil dort die Punktzahl zählt.
