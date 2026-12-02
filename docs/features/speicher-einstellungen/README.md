@@ -33,7 +33,7 @@ Fortschritt und Einstellungen nur auf dem Gerät speichern. Kein Account, kein S
 - Außerhalb des Speicherformats: `sessionStorage["deutsch-start-inapp-dismissed"]` merkt sich nur für die Sitzung, dass der Messenger-Hinweis weggeklickt wurde.
 
 ## Einstellungen (Bildschirm)
-Erklärsprache · Design (System/Hell/Dunkel) · Sprechtempo · Mein Plan (→ `#/plan`) · Fortschritt als Datei sichern/laden · App weiterempfehlen (`navigator.share`, sonst Link kopieren) · Alles zurücksetzen (mit Bestätigung) · „✓ Offline bereit“
+Erklärsprache · Design (System/Hell/Dunkel) · Sprechtempo · Mein Plan (→ `#/plan`) · Fortschritt als Datei sichern/laden · App weiterempfehlen (`navigator.share`, sonst Link kopieren) · Rückmeldung · „Голоси та записи“ (Namensnennung für Audiodateien, nur sichtbar wenn `audio.json` Sprecher hat; kein Speicherfeld) · Alles zurücksetzen (mit Bestätigung) · „✓ Offline bereit“
 
 ## Dateien
 `src/storage.ts`, `src/screens/Settings.tsx`, `src/App.tsx` (`update`)
@@ -48,3 +48,4 @@ Erklärsprache · Design (System/Hell/Dunkel) · Sprechtempo · Mein Plan (→ `
 - 2026-12-01: Optionale Felder `plan`, `planPromptDismissed` (Recherche-Empfehlung 9).
 - 2026-12-01: Speicherformat v2 (`daysWithGerman`, `usedInLife`) mit Migration (Recherche-Empfehlung 8).
 - 2026-12-01: „App weiterempfehlen“, Offline-Status, Hinweis wenn nicht gespeichert werden kann (Recherche-Empfehlung 14).
+- 2026-12-02: Abschnitt Namensnennung für Audiodateien (Recherche-Empfehlung 17). Speicherformat unverändert (v3).

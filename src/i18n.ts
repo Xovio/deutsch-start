@@ -406,6 +406,14 @@ const strings = {
     uk: 'Deutsch Start зосереджується на повсякденних ситуаціях. Для повного курсу граматики й лексики від A1 до B1 рекомендуємо ці безкоштовні пропозиції. Вони відкриваються в браузері, потребують інтернету й не належать до Deutsch Start.',
     en: 'Deutsch Start focuses on everyday situations. For a complete grammar and vocabulary course from A1 to B1 we recommend these free offers. They open in the browser, need internet and are not part of Deutsch Start.',
   },
+  // --- Paket 13 (2026-12-02): Aufnahmen & Stimmen. uk: NOCH NICHT GEGENGELESEN ---
+  audioCredits: { uk: 'Голоси та записи', en: 'Voices and recordings' },
+  audioCreditsHint: {
+    uk: 'Частина вимови — це аудіофайли з вільною ліцензією. Якщо файлу немає, читає голос вашого телефона.',
+    en: 'Some pronunciations are audio files under a free licence. Where there is none, your phone’s voice reads aloud.',
+  },
+  audioSynthetic: { uk: 'комп’ютерний голос', en: 'computer voice' },
+  audioSource: { uk: 'Джерело', en: 'Source' },
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

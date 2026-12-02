@@ -1,11 +1,12 @@
 # PWA & Deployment
-**Stand:** 2026-12-01 · **Status:** live · **In Messenger-Browsern auf echten Handys getestet:** nein (Checkliste unten)
+**Stand:** 2026-12-02 · **Status:** live · **In Messenger-Browsern auf echten Handys getestet:** nein (Checkliste unten)
 
 ## Zweck
 Die App läuft im Browser, lässt sich auf den Homescreen legen und funktioniert offline. Kostenloses Hosting. Der Link soll sich gut per Messenger teilen lassen, denn so kommt er bei der Zielgruppe an.
 
 ## Wie es funktioniert
 - `vite-plugin-pwa` (`vite.config.ts`): Manifest, Service Worker (Workbox, `generateSW`), `registerType: 'autoUpdate'`. Alle Assets inkl. JSON werden vorab gecacht, **außer `og-image.png`** (braucht nur der Messenger).
+- Audio (`public/audio/`) wird **nie vorab gecacht**: Runtime-Caching `CacheFirst` im Cache `audio` (max. 400 Dateien, 180 Tage). Eine Datei wird erst beim ersten Abspielen gespeichert. Die Liste `audio.json` ist ein eigener kleiner JS-Chunk und wird vorab gecacht (siehe [Sprachausgabe](../sprachausgabe/README.md)).
 - Icons: `icon.svg`, PNG 192/512, `icon-maskable-512.png` (Motiv in der sicheren Zone), `apple-touch-icon.png` (180 px).
 - `base: './'`: relative Pfade, funktioniert unter `/deutsch-start/`.
 - Routing über Hash (`#/…`), dadurch keine Server-Konfiguration nötig.
@@ -65,3 +66,4 @@ Ergebnisse hier eintragen (Gerät, App, OK/Problem).
 ## Verlauf
 - 2026-11-30: PWA, GitHub-Pages-Deploy.
 - 2026-12-01: Link-Vorschau (Open Graph, `og-image.png`), PNG-/Maskable-/Apple-Icons, Hinweis für Messenger-Browser, Anzeige „Offline bereit“, „App weiterempfehlen“ (Recherche-Empfehlung 14, technischer Teil).
+- 2026-12-02: Runtime-Caching für Audio (Recherche-Empfehlung 17).

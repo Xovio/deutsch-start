@@ -45,7 +45,7 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 | Wissensdatenbank | [docs/features/wissensdatenbank](docs/features/wissensdatenbank/README.md) | `src/content/knowledge.json`, `src/screens/Knowledge.tsx` |
 | Design, Farben, Hell/Dunkel | [docs/features/design](docs/features/design/README.md) | `src/styles.css`, `src/theme.ts` |
 | Speicher, Einstellungen | [docs/features/speicher-einstellungen](docs/features/speicher-einstellungen/README.md) | `src/storage.ts`, `src/screens/Settings.tsx` |
-| Sprachausgabe | [docs/features/sprachausgabe](docs/features/sprachausgabe/README.md) | `src/speech.ts` |
+| Sprachausgabe, Audiodateien, mehrere Stimmen | [docs/features/sprachausgabe](docs/features/sprachausgabe/README.md) | `src/speech.ts`, `src/content/audio.json`, `public/audio/` |
 | Erklärsprachen, UI-Texte | [docs/features/mehrsprachigkeit](docs/features/mehrsprachigkeit/README.md) | `src/i18n.ts`, `src/content/types.ts` |
 | Offline, Installation, Deploy | [docs/features/pwa-deployment](docs/features/pwa-deployment/README.md) | `vite.config.ts`, `.github/workflows/deploy.yml` |
 | DTZ-Prüfung & B1, Links zu A1–B1-Kursen | [docs/features/dtz](docs/features/dtz/README.md) | `src/content/dtz.json`, `src/screens/Dtz.tsx` |

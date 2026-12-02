@@ -1,6 +1,7 @@
 import { findItem } from './content';
 import type { Dialog, Item, Lang } from './content/types';
 import { LEARNED_BOX } from './srs';
+import { hasRecording } from './speech';
 
 export type QuizKind = 'mc-de' | 'mc-tr' | 'listen' | 'build' | 'speak' | 'slot';
 
@@ -98,8 +99,10 @@ export function quiz(item: Item, pool: Item[], lang: Lang, kind: QuizKind): Exer
 
 export function randomKind(item: Item, canListen: boolean, exclude?: QuizKind): QuizKind {
   const kinds: QuizKind[] = ['mc-de', 'mc-tr', 'speak'];
-  if (canListen) kinds.push('listen');
-  if (canListen && item.pair) kinds.push('listen', 'listen'); // minimal pairs are a listening drill
+  // Listening works with a German voice or with a recording of this item.
+  const listen = canListen || hasRecording(item.de);
+  if (listen) kinds.push('listen');
+  if (listen && item.pair) kinds.push('listen', 'listen'); // minimal pairs are a listening drill
   if (canBuild(item)) kinds.push('build', 'build'); // weighted: production practice is valuable
   if (canSlot(item)) kinds.push('slot', 'slot'); // chunks: same frame, different filler
   const allowed = kinds.filter((k) => k !== exclude);

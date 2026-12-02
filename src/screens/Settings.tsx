@@ -1,10 +1,11 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import { defaultState, exportState, parseState, type AppState } from '../storage';
 import { Header } from '../components';
 import { OfflineStatus } from '../components/EnvNotice';
 import { APP_URL, shareApp } from '../env';
+import { loadAudioManifest, type Speaker } from '../speech';
 
 interface Props {
   state: AppState;
@@ -17,6 +18,10 @@ export function Settings({ state, lang, update, go }: Props) {
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<string | null>(null);
   const [shareMsg, setShareMsg] = useState<'copied' | 'failed' | null>(null);
+  const [speakers, setSpeakers] = useState<Speaker[]>([]);
+  useEffect(() => {
+    void loadAudioManifest().then((m) => setSpeakers(Object.values(m.speakers)));
+  }, []);
 
   const onImport = async (file: File) => {
     try {
@@ -133,6 +138,29 @@ export function Settings({ state, lang, update, go }: Props) {
             {t(lang, 'fbOpen')} ›
           </button>
         </section>
+
+        {speakers.length > 0 && (
+          <section className="card">
+            <h2>🎙️ {t(lang, 'audioCredits')}</h2>
+            <p className="muted">{t(lang, 'audioCreditsHint')}</p>
+            <ul className="credits">
+              {speakers.map((sp) => (
+                <li key={sp.name}>
+                  <strong>{sp.name}</strong>
+                  {sp.synthetic && <> ({t(lang, 'audioSynthetic')})</>} – {sp.by}, {sp.license}
+                  {sp.source && (
+                    <>
+                      {' · '}
+                      <a href={sp.source} target="_blank" rel="noopener noreferrer">
+                        {t(lang, 'audioSource')}
+                      </a>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="card">
           <button

@@ -1,5 +1,5 @@
 # Mehrsprachigkeit
-**Stand:** 2026-12-01 · **Status:** live (uk, en)
+**Stand:** 2026-12-02 · **Status:** live (uk, en)
 
 ## Zweck
 Die App erklärt alles in der Sprache der Lernenden. Neue Erklärsprachen sollen ohne Umbau hinzukommen.
@@ -47,6 +47,7 @@ Neue ukrainische Texte werden hier und im Code mit `uk: NOCH NICHT GEGENGELESEN`
 | 2026-12-02 | `src/i18n.ts`, Block „Paket 12“ | alle `dtz*`-Texte |
 | 2026-12-02 | `src/content/dtz.json` | alle ukrainischen Texte (Redemittel, Prüfungsteile, Links) |
 | 2026-12-02 | `src/content/writing.json` | Aufgaben `mail-heizung`, `mail-vhs`, `mail-nachbarin` |
+| 2026-12-02 | `src/i18n.ts`, Block „Paket 13“ | `audioCredits`, `audioCreditsHint`, `audioSynthetic`, `audioSource` |
 | 2026-12-01 | `public/og-image.png` (Quelle: `scripts/make-images.ps1`) | „Німецька для щоденного життя“, „безкоштовно · без реєстрації · офлайн“ |
 
 ## Offene Punkte & Ideen

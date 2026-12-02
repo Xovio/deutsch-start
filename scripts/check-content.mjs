@@ -1,6 +1,6 @@
 // Validates course content: unique ids, every text in every language, dialog structure.
 // Run: npm run check-content (also part of npm run build).
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LANGS = ['uk', 'en'];
@@ -277,10 +277,56 @@ for (const q of lid.questions) {
 for (const l of LANGS)
   for (const id of Object.keys(lidTr[l])) if (!lid.questions.some((q) => q.id === id)) err(`lid/${l}.json`, `unknown id ${id}`);
 
+
+// Recordings / pre-generated audio (rec. 17): src/content/audio.json, files in public/audio/.
+// Every speaker needs a licence and credit; every file must exist; every text should still occur in the content.
+const audio = JSON.parse(readFileSync(join(dir, 'audio.json'), 'utf8'));
+const audioDir = join(import.meta.dirname, '..', 'public', 'audio');
+const cleanDe = (t) => t.replace(/…/g, '').replace(/\s+/g, ' ').trim(); // same as clean() in src/speech.ts
+const texts = new Set();
+const collect = (v) => {
+  if (typeof v === 'string') texts.add(cleanDe(v));
+  else if (Array.isArray(v)) v.forEach(collect);
+  else if (v && typeof v === 'object') Object.values(v).forEach(collect);
+};
+const walk = (d) =>
+  readdirSync(d, { withFileTypes: true }).forEach((e) => {
+    if (e.isDirectory()) walk(join(d, e.name));
+    else if (e.name.endsWith('.json') && e.name !== 'audio.json') collect(JSON.parse(readFileSync(join(d, e.name), 'utf8')));
+  });
+walk(dir);
+for (const [id, sp] of Object.entries(audio.speakers ?? {})) {
+  const w = `audio speaker ${id}`;
+  if (!sp.name?.trim()) err(w, 'missing name');
+  if (!sp.license?.trim()) err(w, 'missing license (e.g. "CC0-1.0", "CC-BY-4.0")');
+  if (!sp.by?.trim()) err(w, 'missing "by" (who to credit)');
+  if (sp.source !== undefined && !/^https:\/\//.test(sp.source)) err(w, 'source must start with https://');
+}
+const AUDIO_EXT = /^[\w.-]+\.(opus|ogg|webm|mp3|m4a)$/;
+const usedFiles = new Set();
+let clipCount = 0;
+for (const [text, clips] of Object.entries(audio.clips ?? {})) {
+  const w = `audio "${text}"`;
+  if (text !== cleanDe(text)) err(w, 'key must be the cleaned German text (no "…", single spaces)');
+  else if (!texts.has(text)) warnings.push(`${w}: text no longer occurs in the content – remove or re-record`);
+  if (!Array.isArray(clips) || !clips.length) err(w, 'needs at least one clip');
+  for (const c of clips ?? []) {
+    clipCount++;
+    if (!audio.speakers?.[c.speaker]) err(w, `unknown speaker "${c.speaker}"`);
+    if (!AUDIO_EXT.test(c.file ?? '')) err(w, `file name "${c.file}" must be a plain name with .opus/.ogg/.webm/.mp3/.m4a`);
+    else if (!existsSync(join(audioDir, c.file))) err(w, `file public/audio/${c.file} is missing`);
+    else if (statSync(join(audioDir, c.file)).size > 200_000) err(w, `public/audio/${c.file} is larger than 200 KB`);
+    if (usedFiles.has(c.file)) err(w, `file ${c.file} is used twice`);
+    usedFiles.add(c.file);
+  }
+}
+if (existsSync(audioDir))
+  for (const f of readdirSync(audioDir)) if (!usedFiles.has(f)) warnings.push(`public/audio/${f} is not listed in audio.json`);
+
 if (warnings.length) console.warn(`Review due (${warnings.length}):\n- ` + warnings.join('\n- '));
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ` + errors.join('\n- '));
   process.exit(1);
 }
 const items = [...ids.keys()].filter((id) => /^m\d+l\d+-/.test(id)).length;
-console.log(`Content OK: ${files.length} modules, ${items} items, ${lid.questions.length} test questions.`);
+console.log(`Content OK: ${files.length} modules, ${items} items, ${lid.questions.length} test questions, ${clipCount} audio clips.`);
