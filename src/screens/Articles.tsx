@@ -7,13 +7,14 @@ import { speak } from '../speech';
 import type { Grade } from '../srs';
 import type { AppState } from '../storage';
 import { De, Header, ProgressBar } from '../components';
+import { Icon } from '../icons';
 
 /** Overview: what articles are, memory tricks, ending rules, start button. */
 export function ArticlesHome({ state, lang, go }: { state: AppState; lang: Lang; go: (path: string) => void }) {
   const stats = articleStats(state.cards);
   return (
     <div className="screen">
-      <Header title={t(lang, 'articlesTitle')} lang={lang} onBack={() => go('/')} />
+      <Header title={t(lang, 'articlesTitle')} lang={lang} onBack={() => go('/ueben')} />
       <main className="content">
         <p className="article-intro">{articleContent.intro[lang]}</p>
 
@@ -27,7 +28,7 @@ export function ArticlesHome({ state, lang, go }: { state: AppState; lang: Lang;
             {stats.due > 0 && ` · ${stats.due} ${t(lang, 'articlesDue')}`}
           </small>
           <button className="btn primary" onClick={() => go('/artikel/ueben')}>
-            {t(lang, 'articlesPractice')} <span className="flip" aria-hidden>→</span>
+            {t(lang, 'articlesPractice')} <Icon name="arrow-right" className="flip" size={20} />
           </button>
         </section>
 
@@ -100,7 +101,7 @@ export function ArticleDrill({ lang, slow, nouns, onFinish, onClose, onQuit }: D
     return (
       <div className="screen session">
         <div className="finish">
-          <div className="finish-emoji">🎉</div>
+          <div className="finish-icon"><Icon name="party-popper" size={44} /></div>
           <h2>{t(lang, 'finishedTitle')}</h2>
           {all.length > 0 && (
             <p className="finish-score">
@@ -136,7 +137,7 @@ export function ArticleDrill({ lang, slow, nouns, onFinish, onClose, onQuit }: D
     <div className="screen session">
       <div className="session-top">
         <button className="icon-btn" onClick={onQuit} aria-label={t(lang, 'quit')}>
-          ✕
+          <Icon name="x" />
         </button>
         <ProgressBar value={pos / queue.length} />
       </div>
@@ -183,13 +184,15 @@ export function ArticleDrill({ lang, slow, nouns, onFinish, onClose, onQuit }: D
             )}
             {exp && (
               <div className="note">
-                {exp.exception ? `⚠️ ${t(lang, 'exception')}. ` : '💡 '}
+                {exp.exception ? <Icon name="triangle-alert" size={18} /> : <Icon name="lightbulb" size={18} />}
+                <span>{exp.exception && `${t(lang, 'exception')}. `}
                 {exp.base && (
                   <>
                     <De text={exp.base.item.de} /> <span className="flip" aria-hidden>→</span> <De text={noun.item.de} />.{' '}
                   </>
                 )}
                 {exp.rule.text[lang]}
+                </span>
               </div>
             )}
           </div>

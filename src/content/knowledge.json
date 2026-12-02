@@ -9,7 +9,7 @@
   "articles": [
     {
       "id": "k-post",
-      "icon": "✉️",
+      "icon": "mail",
       "category": "amt",
       "title": { "uk": "Листи замість додатків", "en": "Letters instead of apps" },
       "summary": {
@@ -41,7 +41,7 @@
     },
     {
       "id": "k-anmeldung",
-      "icon": "🏠",
+      "icon": "house",
       "category": "amt",
       "title": { "uk": "Реєстрація місця проживання", "en": "Registering your address" },
       "summary": {
@@ -71,7 +71,7 @@
     },
     {
       "id": "k-termine",
-      "icon": "📅",
+      "icon": "calendar",
       "category": "amt",
       "title": { "uk": "Без запису ніяк", "en": "Nothing without an appointment" },
       "summary": {
@@ -97,7 +97,7 @@
     },
     {
       "id": "k-rundfunk",
-      "icon": "📺",
+      "icon": "tv",
       "category": "amt",
       "title": { "uk": "Рундфункбайтраг — внесок за ТБ і радіо", "en": "Rundfunkbeitrag — the broadcasting fee" },
       "summary": {
@@ -127,7 +127,7 @@
     },
     {
       "id": "k-gesundheit",
-      "icon": "🩺",
+      "icon": "stethoscope",
       "category": "gesundheit",
       "title": { "uk": "Лікарняна каса і сімейний лікар", "en": "Health insurance and family doctor" },
       "summary": {
@@ -162,7 +162,7 @@
     },
     {
       "id": "k-konto",
-      "icon": "💶",
+      "icon": "euro",
       "category": "geld",
       "title": { "uk": "Готівка, картка і банківський рахунок", "en": "Cash, cards and bank accounts" },
       "summary": {
@@ -191,7 +191,7 @@
     },
     {
       "id": "k-schufa",
-      "icon": "📊",
+      "icon": "chart-column",
       "category": "geld",
       "title": { "uk": "SCHUFA — кредитна історія", "en": "SCHUFA — your credit record" },
       "summary": {
@@ -221,7 +221,7 @@
     },
     {
       "id": "k-vertraege",
-      "icon": "📝",
+      "icon": "file-pen",
       "category": "geld",
       "title": { "uk": "Договори і їх розірвання", "en": "Contracts and cancelling them" },
       "summary": {
@@ -252,7 +252,7 @@
     },
     {
       "id": "k-sonntag",
-      "icon": "🔕",
+      "icon": "bell-off",
       "category": "alltag",
       "title": { "uk": "Неділя і свята — день тиші", "en": "Sundays and holidays — days of rest" },
       "summary": {
@@ -281,7 +281,7 @@
     },
     {
       "id": "k-muell",
-      "icon": "♻️",
+      "icon": "recycle",
       "category": "alltag",
       "title": { "uk": "Сортування сміття і застава за пляшки", "en": "Sorting waste and bottle deposits" },
       "summary": {
@@ -310,7 +310,7 @@
     },
     {
       "id": "k-umgang",
-      "icon": "🤝",
+      "icon": "handshake",
       "category": "alltag",
       "title": { "uk": "Як спілкуються німці", "en": "How Germans communicate" },
       "summary": {

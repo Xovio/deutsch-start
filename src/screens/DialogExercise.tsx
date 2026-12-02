@@ -57,7 +57,7 @@ export function DialogExercise({ dialog, lang, slow, onDone }: Props) {
   return (
     <div className="dialog">
       <p className="prompt-label">
-        🎭 {t(lang, 'dialog')}: {dialog.scene[lang]}
+        {t(lang, 'dialog')}: {dialog.scene[lang]}
       </p>
       <p className="muted small">{t(lang, 'dialogHint')}</p>
 

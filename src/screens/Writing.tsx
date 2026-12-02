@@ -2,21 +2,20 @@ import { useEffect, useMemo, useState } from 'react';
 import { writingTasks } from '../content';
 import type { Lang, WritingOption, WritingTask } from '../content/types';
 import { t } from '../i18n';
-import { Header, SpeakButton } from '../components';
+import { Header, SpeakButton, Chevron } from '../components';
 import { ShareButton } from '../components/ShareButton';
+import { Icon } from '../icons';
 
 export function WritingList({ lang, go }: { lang: Lang; go: (p: string) => void }) {
   return (
     <div className="screen">
-      <Header title={t(lang, 'writingTitle')} lang={lang} onBack={() => go('/')} />
+      <Header title={t(lang, 'writingTitle')} lang={lang} onBack={() => go('/ueben')} />
       <main className="content">
         <p className="module-sub">{t(lang, 'writingIntro')}</p>
         <div className="lesson-list">
           {writingTasks.map((task) => (
             <button key={task.id} className="lesson-card" onClick={() => go(`/schreiben/${task.id}`)}>
-              <span className="module-icon kb-icon" aria-hidden>
-                {task.icon}
-              </span>
+              <span className="module-icon"><Icon name={task.icon} /></span>
               <span className="module-text">
                 <span>
                   <span className="level-tag" title={`${t(lang, 'levelLabel')} ${task.level}`}>
@@ -25,7 +24,7 @@ export function WritingList({ lang, go }: { lang: Lang; go: (p: string) => void 
                 </span>
                 <strong>{task.title[lang]}</strong>
               </span>
-              <span className="chev">›</span>
+              <Chevron />
             </button>
           ))}
         </div>
@@ -113,7 +112,7 @@ export function WritingTaskView({ task, lang, slow, go, onDone }: { task: Writin
             {picked && (
               <div className={`feedback ${picked.ok ? 'ok' : 'bad'}`} role="status">
                 <p>
-                  {picked.ok ? '✓ ' : '↺ '}
+                  {picked.ok ? '✓ ' : ''}
                   {picked.why[lang]}
                 </p>
                 {picked.ok ? (
@@ -124,7 +123,7 @@ export function WritingTaskView({ task, lang, slow, go, onDone }: { task: Writin
                       setStep(step + 1);
                     }}
                   >
-                    {t(lang, 'next')} <span className="flip" aria-hidden>→</span>
+                    {t(lang, 'next')} <Icon name="arrow-right" className="flip" size={20} />
                   </button>
                 ) : (
                   <p className="small">{t(lang, 'tryOther')}</p>
@@ -134,7 +133,7 @@ export function WritingTaskView({ task, lang, slow, go, onDone }: { task: Writin
           </section>
         ) : (
           <section className="card">
-            <h2>✉️ {t(lang, 'writingDone')}</h2>
+            <h2 className="with-icon"><Icon name="mail" /> {t(lang, 'writingDone')}</h2>
             <p className="muted">{t(lang, 'writingDoneHint')}</p>
             <div className="row">
               <SpeakButton text={chosenSoFar.join(' ')} lang={lang} slow={slow} />

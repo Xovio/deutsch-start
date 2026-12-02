@@ -15,6 +15,7 @@ import {
 } from '../lid';
 import { markActive, type AppState } from '../storage';
 import { De, Header, ProgressBar, SpeakButton } from '../components';
+import { Icon } from '../icons';
 
 interface Props {
   state: AppState;
@@ -42,7 +43,7 @@ export function LidScreen({ state, lang, mode, update, go }: Props) {
   if (!data)
     return (
       <div className="screen">
-        <Header title={t(lang, 'lidTitle')} lang={lang} onBack={() => go('/')} />
+        <Header title={t(lang, 'lidTitle')} lang={lang} onBack={() => go('/ueben')} />
         <main className="content">
           <p className="muted center">{t(lang, failed ? 'lidLoadFailed' : 'lidLoading')}</p>
         </main>
@@ -76,7 +77,7 @@ function LidHome({ c, state, lang, update, go }: { c: LidContent; state: AppStat
   const skipped = c.questions.filter((q) => q.image && (q.land === null || q.land === land)).length;
   return (
     <div className="screen">
-      <Header title={t(lang, 'lidTitle')} lang={lang} onBack={() => go('/')} />
+      <Header title={t(lang, 'lidTitle')} lang={lang} onBack={() => go('/ueben')} />
       <main className="content">
         <p className="muted">{t(lang, 'lidIntro')}</p>
 
@@ -230,7 +231,7 @@ function LidRound({ pick, tr, exam, state, lang, onQuit, onFinish, onDone }: Rou
     <div className="screen session">
       <div className="session-top">
         <button className="icon-btn" onClick={onQuit} aria-label={t(lang, 'quit')}>
-          ✕
+          <Icon name="x" />
         </button>
         <ProgressBar value={pos / questions.length} />
       </div>
@@ -271,7 +272,7 @@ function LidRound({ pick, tr, exam, state, lang, onQuit, onFinish, onDone }: Rou
                   <De text={q.o[q.answer!]} articles={false} />
                 </div>
               )}
-              {q.updated && <div className="note">💡 {q.updated[lang]}</div>}
+              {q.updated && <div className="note"><Icon name="lightbulb" size={18} /> <span>{q.updated[lang]}</span></div>}
             </div>
           )}
           <button className="btn primary" onClick={next} autoFocus>

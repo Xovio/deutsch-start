@@ -13,6 +13,7 @@ import { Home } from './screens/Home';
 import { ModuleView } from './screens/ModuleView';
 import { Session, type SessionResult } from './screens/Session';
 import { Help } from './screens/Help';
+import { Practice } from './screens/Practice';
 import { Settings } from './screens/Settings';
 import { Feedback } from './screens/Feedback';
 import { LidScreen } from './screens/Lid';
@@ -162,7 +163,7 @@ export function App() {
           }}
         />
       );
-    return <KnowledgeList state={state} lang={lang} go={go} />;
+    return <KnowledgeList state={state} lang={lang} go={go} dueCount={dueIds.length} />;
   }
 
   if (route === 'artikel') {
@@ -208,7 +209,8 @@ export function App() {
   }
   if (route === 'plan') return <Plan state={state} lang={lang} update={update} go={go} />;
   if (route === 'koennen') return <CanDoList state={state} lang={lang} update={update} go={go} />;
-  if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} />;
+  if (route === 'help') return <Help lang={lang} slow={state.slowSpeech} go={go} dueCount={dueIds.length} />;
+  if (route === 'ueben') return <Practice state={state} lang={lang} dueCount={dueIds.length} go={go} />;
   if (route === 'settings') return <Settings state={state} lang={lang} update={update} go={go} />;
   if (route === 'feedback') return <Feedback state={state} lang={lang} go={go} />;
   if (route === 'dtz') return <Dtz lang={lang} slow={state.slowSpeech} go={go} />;

@@ -9,6 +9,7 @@ import { MissionBox } from '../components/MissionBox';
 import { BuildExercise } from './BuildExercise';
 import { DialogExercise } from './DialogExercise';
 import { SpeakExercise } from './SpeakExercise';
+import { Icon } from '../icons';
 
 /** First-try outcome per item, used to update spaced repetition. */
 export interface ItemResult {
@@ -73,7 +74,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
     return (
       <div className="screen session">
         <div className="finish">
-          <div className="finish-emoji">🎉</div>
+          <div className="finish-icon"><Icon name="party-popper" size={44} /></div>
           <h2>{t(lang, 'finishedTitle')}</h2>
           {all.length > 0 && (
             <p className="finish-score">
@@ -142,7 +143,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
     <div className="screen session">
       <div className="session-top">
         <button className="icon-btn" onClick={onQuit} aria-label={t(lang, 'quit')}>
-          ✕
+          <Icon name="x" />
         </button>
         <ProgressBar value={pos / queue.length} />
       </div>
@@ -154,7 +155,7 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
             <De text={ex.item.de} className="de big" />
             <SpeakButton text={ex.item.de} lang={lang} large />
             <div className="tr">{ex.item.tr[lang]}</div>
-            {ex.item.note && <p className="note">💡 {ex.item.note[lang]}</p>}
+            {ex.item.note && <p className="note"><Icon name="lightbulb" size={18} /> <span>{ex.item.note[lang]}</span></p>}
           </div>
         )}
 
@@ -236,10 +237,10 @@ export function Session({ lang, slow, initialQueue, pool, finishText, canDo, mis
                   <De text={ex.item.de} /> — {ex.item.tr[lang]}
                 </div>
               )}
-              {ex.item.note && <div className="note">💡 {ex.item.note[lang]}</div>}
+              {ex.item.note && <div className="note"><Icon name="lightbulb" size={18} /> <span>{ex.item.note[lang]}</span></div>}
             </div>
           )}
-          {ex.kind === 'dialog' && <strong className="feedback-text">✅ {t(lang, 'dialogDone')}</strong>}
+          {ex.kind === 'dialog' && <strong className="with-icon"><Icon name="circle-check" /> {t(lang, 'dialogDone')}</strong>}
           <button className="btn primary" onClick={() => advance(queue)} autoFocus>
             {t(lang, 'next')}
           </button>

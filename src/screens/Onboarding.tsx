@@ -1,6 +1,7 @@
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import { LANGUAGES } from '../languages';
+import { Icon } from '../icons';
 
 /** Before a language is chosen, every text is shown in all explanation languages, each with its own lang/dir. */
 function AllLangs({ k }: { k: Parameters<typeof t>[1] }) {
@@ -34,7 +35,7 @@ export function Onboarding({ onChoose }: { onChoose: (lang: Lang) => void }) {
         ))}
       </div>
       <p className="trust">
-        <span aria-hidden>🔒</span>
+        <Icon name="lock" size={20} />
         <span>
           <AllLangs k="privacy" />
         </span>

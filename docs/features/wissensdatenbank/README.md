@@ -1,5 +1,5 @@
 # Wissensdatenbank „Deutschland verstehen“
-**Stand:** 2026-11-30 · **Status:** live (11 Artikel) · **Inhaltlich geprüft:** gegen Recherche 2026-11 (keine überholten Rechtsangaben gefunden), fachliche Prüfung durch Beratungsstelle steht aus
+**Stand:** 2026-12-03 · **Status:** live (11 Artikel) · **Inhaltlich geprüft:** gegen Recherche 2026-11 (keine überholten Rechtsangaben gefunden), fachliche Prüfung durch Beratungsstelle steht aus
 
 ## Zweck
 Erklären, was in Deutschland **anders** läuft als in vielen Herkunftsländern (Post statt App, Termine, Anmeldung, Verträge …), in der Muttersprache und mit Bezug zum Sprachkurs.
@@ -8,7 +8,7 @@ Erklären, was in Deutschland **anders** läuft als in vielen Herkunftsländern 
 - `knowledge.json`: `asOf` (Stand, JJJJ-MM), `categories`, `articles`.
 - Artikel: `id`, `icon`, `category`, `title`, `summary`, `paragraphs`, optional `tips` („Was tun?“), `words` (IDs von Kurseinträgen → mit Vorlese-Knopf), `sources` (offizielle https-Links).
 - Stand-Datum wird oben in jedem Artikel angezeigt.
-- Geöffnete Artikel werden als gelesen markiert (`readArticles`), Zähler auf der Startseite.
+- Geöffnete Artikel werden als gelesen markiert (`readArticles`), Zähler oben in der Liste. Erreichbar über den Tab **Wissen** (`#/wissen`).
 - Routen: `#/wissen`, `#/wissen/<id>`.
 
 ## Artikel

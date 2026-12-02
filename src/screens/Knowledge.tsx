@@ -3,20 +3,21 @@ import { findItem, knowledge } from '../content';
 import type { KnowledgeArticle, Lang } from '../content/types';
 import { t } from '../i18n';
 import type { AppState } from '../storage';
-import { De, Header, SpeakButton } from '../components';
+import { Chevron, De, Header, SpeakButton, TabBar } from '../components';
 import { langInfo } from '../languages';
+import { Icon } from '../icons';
 
 function formatAsOf(asOf: string, lang: Lang): string {
   const [y, m] = asOf.split('-').map(Number);
   return new Date(y, m - 1, 1).toLocaleDateString(langInfo(lang).locale, { month: 'long', year: 'numeric' });
 }
 
-export function KnowledgeList({ state, lang, go }: { state: AppState; lang: Lang; go: (p: string) => void }) {
+export function KnowledgeList({ state, lang, go, dueCount }: { state: AppState; lang: Lang; go: (p: string) => void; dueCount: number }) {
   const total = knowledge.articles.length;
   const read = knowledge.articles.filter((a) => state.readArticles.includes(a.id)).length;
   return (
-    <div className="screen">
-      <Header title={t(lang, 'knowledge')} lang={lang} onBack={() => go('/')} />
+    <div className="screen has-tabbar">
+      <Header title={t(lang, 'knowledge')} lang={lang} />
       <main className="content">
         <p className="module-sub">
           {t(lang, 'knowledgeSub')}
@@ -35,16 +36,14 @@ export function KnowledgeList({ state, lang, go }: { state: AppState; lang: Lang
                   const isRead = state.readArticles.includes(a.id);
                   return (
                     <button key={a.id} className={`lesson-card${isRead ? ' done' : ''}`} onClick={() => go(`/wissen/${a.id}`)}>
-                      <span className="module-icon kb-icon" aria-hidden>
-                        {a.icon}
-                      </span>
+                      <span className="module-icon"><Icon name={a.icon} /></span>
                       <span className="module-text">
                         <strong>
-                          {a.title[lang]} {isRead && <span className="read-mark">✓</span>}
+                          {a.title[lang]} {isRead && <span className="read-mark"><Icon name="circle-check" size={18} /></span>}
                         </strong>
-                        <small className="muted">{a.summary[lang]}</small>
+                        <small>{a.summary[lang]}</small>
                       </span>
-                      <span className="chev">›</span>
+                      <Chevron />
                     </button>
                   );
                 })}
@@ -55,6 +54,7 @@ export function KnowledgeList({ state, lang, go }: { state: AppState; lang: Lang
           {t(lang, 'asOf')} {formatAsOf(knowledge.asOf, lang)} · {t(lang, 'disclaimer')}
         </p>
       </main>
+      <TabBar active="knowledge" lang={lang} go={go} badge={{ practice: dueCount }} />
     </div>
   );
 }
@@ -79,13 +79,11 @@ export function KnowledgeArticleView({
       <Header title={t(lang, 'knowledge')} lang={lang} onBack={() => go('/wissen')} />
       <main className="content article">
         <div className="article-head">
-          <span className="article-icon" aria-hidden>
-            {article.icon}
-          </span>
+          <span className="module-icon article-icon"><Icon name={article.icon} size={30} /></span>
           <h1>{article.title[lang]}</h1>
           <p className="article-summary">{article.summary[lang]}</p>
           <span className="asof-badge">
-            🗓️ {t(lang, 'asOf')} {formatAsOf(knowledge.asOf, lang)}
+            {t(lang, 'asOf')} {formatAsOf(knowledge.asOf, lang)}
           </span>
         </div>
 
@@ -97,7 +95,7 @@ export function KnowledgeArticleView({
 
         {article.tips && article.tips.length > 0 && (
           <section className="card tips-card">
-            <h2>✅ {t(lang, 'whatToDo')}</h2>
+            <h2 className="with-icon"><Icon name="clipboard-check" /> {t(lang, 'whatToDo')}</h2>
             <ul className="tips">
               {article.tips.map((tip, i) => (
                 <li key={i}>{tip[lang]}</li>
@@ -108,7 +106,7 @@ export function KnowledgeArticleView({
 
         {words.length > 0 && (
           <section>
-            <h2 className="section-title">🗣️ {t(lang, 'keyWords')}</h2>
+            <h2 className="section-title">{t(lang, 'keyWords')}</h2>
             <div className="phrase-list">
               {words.map((w) => (
                 <div key={w.id} className="phrase">
@@ -125,12 +123,12 @@ export function KnowledgeArticleView({
 
         {article.sources && article.sources.length > 0 && (
           <section>
-            <h2 className="section-title">🔗 {t(lang, 'sources')}</h2>
+            <h2 className="section-title">{t(lang, 'sources')}</h2>
             <ul className="sources">
               {article.sources.map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer">
-                    {s.label} ↗
+                    {s.label} <Icon name="external-link" size={14} />
                   </a>
                 </li>
               ))}

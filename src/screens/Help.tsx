@@ -3,17 +3,18 @@ import { help } from '../content';
 import type { HelpPhrase, Lang } from '../content/types';
 import { t } from '../i18n';
 import { speak } from '../speech';
-import { Header, SpeakButton } from '../components';
+import { Header, SpeakButton, TabBar } from '../components';
+import { Icon } from '../icons';
 
-export function Help({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path: string) => void }) {
+export function Help({ lang, slow, go, dueCount }: { lang: Lang; slow: boolean; go: (path: string) => void; dueCount: number }) {
   const [shown, setShown] = useState<HelpPhrase | null>(null);
 
   return (
-    <div className="screen">
-      <Header title={t(lang, 'help')} lang={lang} onBack={() => go('/')} />
+    <div className="screen has-tabbar">
+      <Header title={t(lang, 'help')} lang={lang} />
       <main className="content">
         <section className="card">
-          <h2>☎️ {t(lang, 'emergencyNumbers')}</h2>
+          <h2 className="with-icon"><Icon name="phone" /> {t(lang, 'emergencyNumbers')}</h2>
           <div className="numbers">
             {help.numbers.map((n) => (
               <a key={n.number} className="number" href={`tel:${n.number.replace(/\s/g, '')}`} aria-label={`${t(lang, 'call')} ${n.number}`}>
@@ -26,8 +27,8 @@ export function Help({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path:
 
         {help.sections.map((s) => (
           <section key={s.id}>
-            <h2 className="section-title">
-              {s.icon} {s.title[lang]}
+            <h2 className="section-title with-icon">
+              <Icon name={s.icon} size={18} /> {s.title[lang]}
             </h2>
             <div className="phrase-list">
               {s.phrases.map((p) => (
@@ -50,6 +51,7 @@ export function Help({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path:
           </section>
         ))}
       </main>
+      <TabBar active="help" lang={lang} go={go} badge={{ practice: dueCount }} />
 
       {shown && (
         <div className="fullscreen" onClick={() => setShown(null)} role="dialog" aria-modal="true">

@@ -7,6 +7,7 @@ import { OfflineStatus } from '../components/EnvNotice';
 import { APP_URL, shareApp } from '../env';
 import { loadAudioManifest, type Speaker } from '../speech';
 import { LANGUAGES } from '../languages';
+import { Icon } from '../icons';
 
 interface Props {
   state: AppState;
@@ -61,13 +62,13 @@ export function Settings({ state, lang, update, go }: Props) {
           <div className="segmented">
             {(
               [
-                ['system', '📱', 'themeSystem'],
-                ['light', '☀️', 'themeLight'],
-                ['dark', '🌙', 'themeDark'],
+                ['system', 'smartphone', 'themeSystem'],
+                ['light', 'sun', 'themeLight'],
+                ['dark', 'moon', 'themeDark'],
               ] as const
             ).map(([value, icon, key]) => (
               <button key={value} className={state.theme === value ? 'active' : ''} onClick={() => update({ ...state, theme: value })}>
-                {icon} {t(lang, key)}
+                <Icon name={icon} size={18} /> {t(lang, key)}
               </button>
             ))}
           </div>
@@ -80,16 +81,16 @@ export function Settings({ state, lang, update, go }: Props) {
               {t(lang, 'normal')}
             </button>
             <button className={state.slowSpeech ? 'active' : ''} onClick={() => update({ ...state, slowSpeech: true })}>
-              🐢 {t(lang, 'slow')}
+              <Icon name="snail" size={18} /> {t(lang, 'slow')}
             </button>
           </div>
         </section>
 
         <section className="card">
-          <h2>📅 {t(lang, 'planTitle')}</h2>
+          <h2 className="with-icon"><Icon name="calendar" /> {t(lang, 'planTitle')}</h2>
           <p className="muted">{t(lang, 'planIntro')}</p>
           <button className="btn" onClick={() => go('/plan')}>
-            {t(lang, state.plan ? 'planTitle' : 'planPromptBtn')} ›
+            {t(lang, state.plan ? 'planTitle' : 'planPromptBtn')}
           </button>
         </section>
 
@@ -128,7 +129,7 @@ export function Settings({ state, lang, update, go }: Props) {
               setShareMsg(r === 'shared' ? null : r);
             }}
           >
-            📤 {t(lang, 'shareApp')}
+            <Icon name="share-2" size={20} /> {t(lang, 'shareApp')}
           </button>
           {shareMsg === 'copied' && <p className="small">✓ {t(lang, 'linkCopied')}</p>}
           {shareMsg === 'failed' && (
@@ -139,16 +140,16 @@ export function Settings({ state, lang, update, go }: Props) {
         </section>
 
         <section className="card">
-          <h2>💬 {t(lang, 'fbTitle')}</h2>
+          <h2 className="with-icon"><Icon name="message-circle" /> {t(lang, 'fbTitle')}</h2>
           <p className="muted">{t(lang, 'fbSettingsHint')}</p>
           <button className="btn" onClick={() => go('/feedback')}>
-            {t(lang, 'fbOpen')} ›
+            {t(lang, 'fbOpen')}
           </button>
         </section>
 
         {speakers.length > 0 && (
           <section className="card">
-            <h2>🎙️ {t(lang, 'audioCredits')}</h2>
+            <h2 className="with-icon"><Icon name="mic" /> {t(lang, 'audioCredits')}</h2>
             <p className="muted">{t(lang, 'audioCreditsHint')}</p>
             <ul className="credits">
               {speakers.map((sp) => (
@@ -181,7 +182,7 @@ export function Settings({ state, lang, update, go }: Props) {
         </section>
 
         <p className="trust">
-          <span aria-hidden>🔒</span>
+          <Icon name="lock" size={20} />
           <span>{t(lang, 'privacy')}</span>
         </p>
         <p className="muted small center">{t(lang, 'about')}</p>

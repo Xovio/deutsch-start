@@ -1,5 +1,5 @@
 # Brief verstehen & E-Mail schreiben
-**Stand:** 2026-12-02 · **Status:** live
+**Stand:** 2026-12-03 · **Status:** live
 
 ## Zweck
 Zwei Alltagsaufgaben, bei denen Neuankommende oft allein sind: **Behördenbriefe lesen** und **kurze, höfliche E-Mails schreiben**. Grundlage: [Recherche](../../research/2026-11-recherche-bericht.md), Empfehlung 11. „Brief verstehen“ auf Ukrainisch fehlt bei den bestehenden Angeboten. Das Schreiben entspricht dem DTZ-Prüfungsteil „kurzer Brief/E-Mail“.
@@ -23,7 +23,7 @@ Zwei Alltagsaufgaben, bei denen Neuankommende oft allein sind: **Behördenbriefe
 - Eine fertige Aufgabe zählt als „Tag mit Deutsch“ (`markActive`).
 
 ### Einstieg
-Startseite: zwei Kacheln „Briefe verstehen“ und „E-Mail schreiben“ unter dem Artikeltraining.
+Einstieg: zwei Zeilen „Briefe verstehen“ und „E-Mail schreiben“ im Tab **Üben** (`#/ueben`), unter dem Artikeltraining.
 
 ## Dateien
 `src/content/letters.json`, `src/content/writing.json`, `src/content/types.ts` (`Letter`, `WritingTask`), `src/content/index.ts`, `src/screens/Letters.tsx`, `src/screens/Writing.tsx`, `src/screens/Home.tsx`, `src/App.tsx`, `scripts/check-content.mjs`

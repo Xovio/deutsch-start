@@ -1,6 +1,7 @@
 import type { Lang, Module } from '../content/types';
 import { t } from '../i18n';
 import { Header } from '../components';
+import { Icon } from '../icons';
 
 /**
  * "Good to know" before the first lesson of a module (e.g. Sie/du in module 1).
@@ -12,8 +13,8 @@ export function ModuleIntro({ module, lang, onStart, onBack }: { module: Module;
       <Header title={module.title} lang={lang} onBack={onBack} />
       <main className="content">
         <section className="card info-card module-intro">
-          <h2>
-            💡 {t(lang, 'goodToKnow')}: {module.info.title[lang]}
+          <h2 className="with-icon">
+            <Icon name="lightbulb" /> {t(lang, 'goodToKnow')}: {module.info.title[lang]}
           </h2>
           <div className="info-body">
             {module.info.paragraphs.map((p, i) => (
@@ -22,7 +23,7 @@ export function ModuleIntro({ module, lang, onStart, onBack }: { module: Module;
           </div>
         </section>
         <button className="btn primary block" onClick={onStart} autoFocus>
-          {t(lang, 'continueBtn')} <span className="flip" aria-hidden>→</span>
+          {t(lang, 'continueBtn')} <Icon name="arrow-right" className="flip" size={20} />
         </button>
       </main>
     </div>

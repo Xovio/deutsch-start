@@ -1,5 +1,5 @@
 # Test „Leben in Deutschland“ & Einbürgerungstest
-**Stand:** 2026-12-02 · **Status:** live (Text-Fragen mit Übersetzung), Bildfragen offen
+**Stand:** 2026-12-03 · **Status:** live (Text-Fragen mit Übersetzung), Bildfragen offen
 
 ## Zweck
 Recherche-Empfehlung 15. Am Ende des Integrationskurses steht der Test „Leben in Deutschland“ (LiD). Für die Einbürgerung braucht man den Einbürgerungstest. Beide nutzen **denselben amtlichen Fragenkatalog**: 300 allgemeine Fragen und je 10 Fragen pro Bundesland. Im Test werden 33 Fragen gestellt (30 allgemeine und 3 zum eigenen Bundesland).
@@ -9,7 +9,7 @@ Recherche-Empfehlung 15. Am Ende des Integrationskurses steht der Test „Leben 
 Die Fragen sind nur auf Deutsch und sprachlich schwer. Die App hilft mit Übersetzung, Vorlesen und Wiederholung, ganz ohne Druck.
 
 ## Wie es funktioniert
-- **Einstieg:** Banner „Test «Життя в Німеччині»“ auf der Startseite, Route `/test`.
+- **Einstieg:** Zeile „Test «Життя в Німеччині»“ im Tab **Üben** unter „Іспити“, Route `/test`.
 - **Übersicht (`/test`):**
   - Erklärung des Tests und Auswahl des Bundeslands. Die Auswahl wird gespeichert (`state.lid.land`).
   - Fortschritt: „X / Y Fragen sicher“ (sicher heißt: zweimal hintereinander richtig, `SURE = 2`).

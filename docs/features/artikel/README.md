@@ -1,11 +1,11 @@
 # Artikeltraining (der / die / das)
-**Stand:** 2026-12-01 · **Status:** in Arbeit (Branch `feature/artikeltrainer`)
+**Stand:** 2026-12-03 · **Status:** in Arbeit (Branch `feature/artikeltrainer`)
 
 ## Zweck
 Artikel sind eine der häufigsten Fehlerquellen. Der Trainer übt sie getrennt von der Wortbedeutung: Nomen ohne Artikel sehen, der/die/das wählen, danach eine passende Eselsbrücke bekommen (Endungsregel, zusammengesetztes Wort oder Ausnahme).
 
 ## Wie es funktioniert
-- **Einstieg:** Banner „Artikel: der, die, das“ auf der Startseite (mit Zähler für fällige Artikel) → `#/artikel` (Übersicht) → `#/artikel/ueben` (Übung).
+- **Einstieg:** Zeile „Artikel: der, die, das“ im Tab **Üben** (`#/ueben`, mit Zähler für fällige Artikel) → `#/artikel` (Übersicht) → `#/artikel/ueben` (Übung).
 - **Übersicht** (`ArticlesHome`): kurze Erklärung, Fortschritt, „Trainieren“, allgemeine Merktipps (`tips`) und Endungsregeln (`rules`) aus `src/content/articles.json`.
 - **Nomen** kommen direkt aus dem Kurs: jedes Item, dessen `de` mit `der/die/das ` beginnt. Plurale (`plural` in `articles.json`) fehlen, denn „die“ sagt dort nichts über das Geschlecht. Neue Kurs-Nomen sind automatisch dabei.
 - **Übung** (`ArticleDrill`): „? Wohnung“ + Übersetzung, drei große Knöpfe in den Artikelfarben. Nach der Antwort wird das Nomen mit Artikel gezeigt und vorgelesen, dazu die Eselsbrücke. Falsch beantwortete Nomen kommen **einmal** am Ende wieder.

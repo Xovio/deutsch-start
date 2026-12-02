@@ -2,9 +2,10 @@ import { useState } from 'react';
 import type { Lang, Module } from '../content/types';
 import { plural, t } from '../i18n';
 import type { AppState } from '../storage';
-import { Header } from '../components';
+import { Header, Chevron } from '../components';
 import { ShareButton } from '../components/ShareButton';
 import { cheatSheetText } from '../share';
+import { Icon } from '../icons';
 
 interface Props {
   module: Module;
@@ -20,7 +21,7 @@ export function ModuleView({ module, state, lang, go }: Props) {
       <Header title={module.title} lang={lang} onBack={() => go('/')} />
       <main className="content">
         <p className="module-sub">
-          {module.icon} {module.titleTr[lang]}
+          {module.titleTr[lang]}
         </p>
         <p className="level-line">
           <span className="level-tag">{module.level}</span> <span className="muted small">{t(lang, 'levelHint')}</span>
@@ -28,8 +29,8 @@ export function ModuleView({ module, state, lang, go }: Props) {
 
         <section className="card info-card">
           <button className="info-toggle" onClick={() => setInfoOpen(!infoOpen)} aria-expanded={infoOpen}>
-            <span>
-              💡 <strong>{t(lang, 'goodToKnow')}:</strong> {module.info.title[lang]}
+            <span className="with-icon">
+              <Icon name="lightbulb" /> <span><strong>{t(lang, 'goodToKnow')}:</strong> {module.info.title[lang]}</span>
             </span>
             <span className="chev">{infoOpen ? '▾' : '▸'}</span>
           </button>
@@ -55,12 +56,12 @@ export function ModuleView({ module, state, lang, go }: Props) {
                   <small className="muted">
                     {l.titleTr[lang]} · {l.items.length} {plural(lang, 'words', l.items.length)}
                   </small>
-                  {l.dialog && <span className="dialog-tag">🎭 {t(lang, 'withDialog')}</span>}
+                  {l.dialog && <span className="dialog-tag with-icon"><Icon name="messages-square" size={16} /> {t(lang, 'withDialog')}</span>}
                   <small className={`lesson-goal${done ? ' reached' : ''}`}>
-                    <span aria-hidden>{done ? '✓' : '🎯'}</span> {l.canDo.tr[lang]}
+                    <Icon name={done ? 'check' : 'target'} size={16} /> {l.canDo.tr[lang]}
                   </small>
                 </span>
-                <span className="chev">›</span>
+                <Chevron />
               </button>
             );
           })}

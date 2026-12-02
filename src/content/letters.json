@@ -3,7 +3,7 @@
   "letters": [
     {
       "id": "brief-einladung",
-      "icon": "📨",
+      "icon": "mail-open",
       "title": {
         "uk": "Запрошення на зустріч (Einladung)",
         "en": "Invitation to an appointment (Einladung)"
@@ -194,7 +194,7 @@
     },
     {
       "id": "brief-bescheid",
-      "icon": "📄",
+      "icon": "file-text",
       "title": {
         "uk": "Рішення (Bescheid)",
         "en": "Decision letter (Bescheid)"
@@ -399,7 +399,7 @@
     },
     {
       "id": "brief-unterlagen",
-      "icon": "📎",
+      "icon": "paperclip",
       "title": {
         "uk": "Прохання надіслати документи",
         "en": "Request for documents"

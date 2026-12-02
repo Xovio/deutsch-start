@@ -1,6 +1,7 @@
 import type { Lang, Mission } from '../content/types';
 import { t } from '../i18n';
 import { De, SpeakButton } from '../components';
+import { Icon } from '../icons';
 
 interface Props {
   mission: Mission;
@@ -14,8 +15,8 @@ interface Props {
 export function MissionBox({ mission, lang, slow, compact }: Props) {
   return (
     <div className={`mission${compact ? ' compact' : ''}`}>
-      <span className="mission-label">
-        <span aria-hidden>🧭</span> {t(lang, 'missionLabel')}
+      <span className="mission-label with-icon">
+        <Icon name="compass" size={18} /> {t(lang, 'missionLabel')}
       </span>
       <span>{mission.tr[lang]}</span>
       <span className="mission-de">

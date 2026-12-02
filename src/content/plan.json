@@ -8,11 +8,11 @@
     "en": "Deutsch Start: 5 minutes of German"
   },
   "anchors": [
-    { "id": "transit", "icon": "🚌", "text": { "uk": "Коли я їду в автобусі чи потязі", "en": "When I’m on the bus or train" } },
-    { "id": "waiting", "icon": "🪑", "text": { "uk": "Коли я чекаю — у приймальні чи в черзі", "en": "When I’m waiting — at the doctor’s or in a queue" } },
-    { "id": "coffee", "icon": "☕", "text": { "uk": "Після ранкової кави чи чаю", "en": "After my morning coffee or tea" } },
-    { "id": "kids-asleep", "icon": "🌙", "text": { "uk": "Коли діти заснули", "en": "When the children are asleep" } },
-    { "id": "lunch", "icon": "🥪", "text": { "uk": "В обідню перерву", "en": "During my lunch break" } },
-    { "id": "walk", "icon": "🚶", "text": { "uk": "Коли я йду пішки чи гуляю", "en": "When I’m walking somewhere" } }
+    { "id": "transit", "icon": "bus", "text": { "uk": "Коли я їду в автобусі чи потязі", "en": "When I’m on the bus or train" } },
+    { "id": "waiting", "icon": "armchair", "text": { "uk": "Коли я чекаю — у приймальні чи в черзі", "en": "When I’m waiting — at the doctor’s or in a queue" } },
+    { "id": "coffee", "icon": "coffee", "text": { "uk": "Після ранкової кави чи чаю", "en": "After my morning coffee or tea" } },
+    { "id": "kids-asleep", "icon": "moon", "text": { "uk": "Коли діти заснули", "en": "When the children are asleep" } },
+    { "id": "lunch", "icon": "sandwich", "text": { "uk": "В обідню перерву", "en": "During my lunch break" } },
+    { "id": "walk", "icon": "footprints", "text": { "uk": "Коли я йду пішки чи гуляю", "en": "When I’m walking somewhere" } }
   ]
 }

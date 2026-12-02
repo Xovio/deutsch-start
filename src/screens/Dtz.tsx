@@ -4,6 +4,7 @@ import type { HelpPhrase, Lang } from '../content/types';
 import { t } from '../i18n';
 import { speak } from '../speech';
 import { Header, SpeakButton } from '../components';
+import { Icon } from '../icons';
 
 /**
  * DTZ exam (A2–B1): what the exam looks like, where to practise each part in the app,
@@ -14,15 +15,15 @@ export function Dtz({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path: 
 
   return (
     <div className="screen">
-      <Header title={t(lang, 'dtzTitle')} lang={lang} onBack={() => go('/')} />
+      <Header title={t(lang, 'dtzTitle')} lang={lang} onBack={() => go('/ueben')} />
       <main className="content">
         <p className="module-sub">{dtz.intro[lang]}</p>
 
         <h2 className="section-title">{t(lang, 'dtzParts')}</h2>
         {dtz.parts.map((p) => (
           <section key={p.id} className="card dtz-part">
-            <h3>
-              <span aria-hidden>{p.icon}</span> {p.title[lang]}
+            <h3 className="with-icon">
+              <Icon name={p.icon} style={{ color: 'var(--primary)' }} /> {p.title[lang]}
             </h3>
             <p>{p.text[lang]}</p>
             {p.practice && (
@@ -37,8 +38,8 @@ export function Dtz({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path: 
         <p className="muted small">{t(lang, 'dtzPhrasesHint')}</p>
         {dtz.phraseGroups.map((g) => (
           <section key={g.id}>
-            <h3 className="dtz-group">
-              <span aria-hidden>{g.icon}</span> {g.title[lang]}
+            <h3 className="dtz-group with-icon">
+              <Icon name={g.icon} style={{ color: 'var(--primary)' }} /> {g.title[lang]}
             </h3>
             <div className="phrase-list">
               {g.phrases.map((p) => (
@@ -67,7 +68,7 @@ export function Dtz({ lang, slow, go }: { lang: Lang; slow: boolean; go: (path: 
         <p className="muted small">{t(lang, 'dtzLinksHint')}</p>
         {dtz.links.map((l) => (
           <a key={l.id} className="card dtz-link" href={l.url} target="_blank" rel="noopener noreferrer">
-            <strong>{l.name} ↗</strong>
+            <strong className="with-icon">{l.name} <Icon name="external-link" size={16} /></strong>
             <span className="muted small">{l.text[lang]}</span>
           </a>
         ))}

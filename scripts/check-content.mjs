@@ -348,6 +348,22 @@ for (const [text, clips] of Object.entries(audio.clips ?? {})) {
 if (existsSync(audioDir))
   for (const f of readdirSync(audioDir)) if (!usedFiles.has(f)) warnings.push(`public/audio/${f} is not listed in audio.json`);
 
+// Every "icon" in the content must be a name from src/icons.tsx (one consistent line-icon set, no emoji).
+const iconNames = new Set(
+  [...readFileSync(join(dir, '..', 'icons.tsx'), 'utf8').matchAll(/^ {2}'([a-z0-9-]+)': '/gm)].map((m) => m[1]),
+);
+const checkIcons = (file, node) => {
+  if (Array.isArray(node)) node.forEach((n) => checkIcons(file, n));
+  else if (node && typeof node === 'object')
+    for (const [k, v] of Object.entries(node)) {
+      if (k === 'icon' && typeof v === 'string' && !iconNames.has(v))
+        err(`${file}${node.id ? ` ${node.id}` : ''}`, `icon "${v}" is not in src/icons.tsx`);
+      else checkIcons(file, v);
+    }
+};
+for (const f of readdirSync(dir).filter((f) => f.endsWith('.json')))
+  checkIcons(f, JSON.parse(readFileSync(join(dir, f), 'utf8')));
+
 if (warnings.length) console.warn(`Review due (${warnings.length}):\n- ` + warnings.join('\n- '));
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ` + errors.join('\n- '));

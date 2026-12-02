@@ -2,7 +2,7 @@
   "tasks": [
     {
       "id": "mail-arzt",
-      "icon": "🩺",
+      "icon": "stethoscope",
       "level": "A2",
       "title": {
         "uk": "Скасувати запис до лікаря",
@@ -150,7 +150,7 @@
     },
     {
       "id": "mail-kita",
-      "icon": "🎒",
+      "icon": "backpack",
       "level": "A2",
       "title": {
         "uk": "Повідомити садочок про хворобу",
@@ -298,7 +298,7 @@
     },
     {
       "id": "mail-vermieter",
-      "icon": "🔧",
+      "icon": "wrench",
       "level": "A2",
       "title": {
         "uk": "Попросити про ремонт",
@@ -446,7 +446,7 @@
     },
     {
       "id": "mail-heizung",
-      "icon": "🔥",
+      "icon": "flame",
       "level": "B1",
       "title": {
         "uk": "Скарга: не працює опалення",
@@ -660,7 +660,7 @@
     },
     {
       "id": "mail-vhs",
-      "icon": "🎓",
+      "icon": "graduation-cap",
       "level": "B1",
       "title": {
         "uk": "Запит про курс німецької",
@@ -874,7 +874,7 @@
     },
     {
       "id": "mail-nachbarin",
-      "icon": "🪴",
+      "icon": "sprout",
       "level": "B1",
       "title": {
         "uk": "Попросити сусідку про допомогу",

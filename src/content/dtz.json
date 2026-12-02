@@ -11,7 +11,7 @@
   "parts": [
     {
       "id": "hoeren",
-      "icon": "🎧",
+      "icon": "headphones",
       "title": {
         "uk": "Аудіювання (Hören)",
         "en": "Listening (Hören)"
@@ -23,7 +23,7 @@
     },
     {
       "id": "lesen",
-      "icon": "📄",
+      "icon": "file-text",
       "title": {
         "uk": "Читання (Lesen)",
         "en": "Reading (Lesen)"
@@ -36,7 +36,7 @@
     },
     {
       "id": "schreiben",
-      "icon": "✍️",
+      "icon": "pen-line",
       "title": {
         "uk": "Письмо (Schreiben)",
         "en": "Writing (Schreiben)"
@@ -49,7 +49,7 @@
     },
     {
       "id": "sprechen",
-      "icon": "🗣️",
+      "icon": "speech",
       "title": {
         "uk": "Говоріння (Sprechen)",
         "en": "Speaking (Sprechen)"
@@ -64,7 +64,7 @@
   "phraseGroups": [
     {
       "id": "vorstellen",
-      "icon": "👋",
+      "icon": "hand",
       "title": {
         "uk": "Розповісти про себе",
         "en": "Talking about yourself"
@@ -122,7 +122,7 @@
     },
     {
       "id": "bild",
-      "icon": "🖼️",
+      "icon": "image",
       "title": {
         "uk": "Картинка й досвід",
         "en": "A picture and your experiences"
@@ -180,7 +180,7 @@
     },
     {
       "id": "planen",
-      "icon": "🗓️",
+      "icon": "calendar-days",
       "title": {
         "uk": "Разом щось спланувати",
         "en": "Planning something together"
@@ -246,7 +246,7 @@
     },
     {
       "id": "meinung",
-      "icon": "💬",
+      "icon": "message-circle",
       "title": {
         "uk": "Висловити думку",
         "en": "Giving your opinion"

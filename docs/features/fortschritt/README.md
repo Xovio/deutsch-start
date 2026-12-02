@@ -1,5 +1,5 @@
 # Fortschritt: „Ich kann …“, Mini-Missionen, Tage mit Deutsch
-**Stand:** 2026-12-01 · **Status:** live
+**Stand:** 2026-12-03 · **Status:** live
 
 ## Zweck
 Fortschritt sichtbar machen, ohne Belohnungswährung und ohne Druck. Grundlage: [Recherche](../../research/2026-11-recherche-bericht.md), Empfehlungen 8 und 13. Erwartbare Belohnungen (Punkte, XP) senken die intrinsische Motivation. Verlierbare Streaks erzeugen Verlustangst. Can-do-Beschreibungen empfiehlt der Europarat für erwachsene Migrant:innen.
@@ -23,7 +23,7 @@ Fortschritt sichtbar machen, ohne Belohnungswährung und ohne Druck. Grundlage: 
   - Modulansicht → **Spickzettel teilen**: alle Sätze des Moduls mit Übersetzung und jeder Dialog als Skript mit Rollen (Gegenüber / „Ви“). Gedacht zum Mitnehmen zu Terminen oder zum Rollenspiel mit einer echten Person.
   - Ablauf: `navigator.share` (Teilen-Menü des Handys) → sonst in die Zwischenablage kopieren → sonst Text in einem Feld zum Markieren anzeigen. Nichts geht über einen eigenen Server.
 - **Tage mit Deutsch:** `daysWithGerman` zählt verschiedene Tage, an denen eine Lektion, eine Wiederholung oder ein Artikeltraining abgeschlossen wurde. `markActive()` in `src/storage.ts` erhöht nur, wenn `lastActiveDay` nicht heute ist. Der Zähler **wird nie zurückgesetzt**, eine Pause kostet nichts.
-- **Startseite:** schmale Leiste „🌱 Tage mit Deutsch: N · ✓ Was ich schon kann: M ›“. Sie erscheint erst nach der ersten Aktivität, damit der Start ruhig bleibt.
+- **Startseite:** Zeile mit Pflanzen-Icon „Tage mit Deutsch: N / Was ich schon kann: M“. Sie erscheint erst nach der ersten Aktivität, damit der Start ruhig bleibt.
 - Speicher: Format v2, Migration siehe [Speicher & Einstellungen](../speicher-einstellungen/README.md).
 
 ## Dateien

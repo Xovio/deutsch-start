@@ -2,8 +2,9 @@ import { useState } from 'react';
 import { letterContent } from '../content';
 import type { Lang, Letter } from '../content/types';
 import { t } from '../i18n';
-import { De, Header, SpeakButton } from '../components';
+import { De, Header, SpeakButton, Chevron } from '../components';
 import { langInfo } from '../languages';
+import { Icon } from '../icons';
 
 function asOfLabel(asOf: string, lang: Lang): string {
   const [y, m] = asOf.split('-').map(Number);
@@ -13,20 +14,18 @@ function asOfLabel(asOf: string, lang: Lang): string {
 export function LettersList({ lang, go }: { lang: Lang; go: (p: string) => void }) {
   return (
     <div className="screen">
-      <Header title={t(lang, 'lettersTitle')} lang={lang} onBack={() => go('/')} />
+      <Header title={t(lang, 'lettersTitle')} lang={lang} onBack={() => go('/ueben')} />
       <main className="content">
         <p className="module-sub">{t(lang, 'lettersIntro')}</p>
         <div className="lesson-list">
           {letterContent.letters.map((l) => (
             <button key={l.id} className="lesson-card" onClick={() => go(`/briefe/${l.id}`)}>
-              <span className="module-icon kb-icon" aria-hidden>
-                {l.icon}
-              </span>
+              <span className="module-icon"><Icon name={l.icon} /></span>
               <span className="module-text">
                 <strong>{l.title[lang]}</strong>
                 <small className="muted">{l.summary[lang]}</small>
               </span>
-              <span className="chev">›</span>
+              <Chevron />
             </button>
           ))}
         </div>
@@ -89,18 +88,18 @@ export function LetterView({ letter, lang, slow, go }: { letter: Letter; lang: L
             <div className="row">
               {step > 0 && (
                 <button className="btn" onClick={() => setStep(step - 1)}>
-                  <span className="flip" aria-hidden>←</span> {t(lang, 'back')}
+                  <Icon name="arrow-left" className="flip" size={20} /> {t(lang, 'back')}
                 </button>
               )}
               <button className="btn primary" onClick={() => setStep(step + 1)}>
-                {t(lang, 'next')} <span className="flip" aria-hidden>→</span>
+                {t(lang, 'next')} <Icon name="arrow-right" className="flip" size={20} />
               </button>
             </div>
           </section>
         ) : (
           <>
             <section className="card">
-              <h2>✅ {t(lang, 'whatToDo')}</h2>
+              <h2 className="with-icon"><Icon name="clipboard-check" /> {t(lang, 'whatToDo')}</h2>
               <ol className="letter-todo">
                 {letter.todo.map((x, i) => (
                   <li key={i}>{x[lang]}</li>
@@ -108,7 +107,7 @@ export function LetterView({ letter, lang, slow, go }: { letter: Letter; lang: L
               </ol>
             </section>
             <section className="card">
-              <h2>💬 {t(lang, 'letterPhrases')}</h2>
+              <h2 className="with-icon"><Icon name="message-circle" /> {t(lang, 'letterPhrases')}</h2>
               <ul className="cando-list">
                 {letter.phrases.map((p) => (
                   <li key={p.de} className="cando-item">
@@ -122,12 +121,12 @@ export function LetterView({ letter, lang, slow, go }: { letter: Letter; lang: L
               </ul>
             </section>
             <p className="trust">
-              <span aria-hidden>🤝</span>
+              <Icon name="handshake" />
               <span>{t(lang, 'lettersHelp')}</span>
             </p>
             <div className="row">
               <button className="btn" onClick={() => setStep(0)}>
-                ↺ {t(lang, 'letterRestart')}
+                <Icon name="rotate-ccw" size={18} /> {t(lang, 'letterRestart')}
               </button>
               <button className="btn primary" onClick={() => go('/briefe')}>
                 {t(lang, 'toOverview')}

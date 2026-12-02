@@ -4,6 +4,7 @@ import { t } from '../i18n';
 import { speak } from '../speech';
 import type { Grade } from '../srs';
 import { De, SpeakButton } from '../components';
+import { Icon } from '../icons';
 
 interface Props {
   item: Item;
@@ -21,7 +22,7 @@ export function SpeakExercise({ item, lang, slow, onGrade }: Props) {
 
   return (
     <>
-      <p className="prompt-label">🗣️ {t(lang, 'speakPrompt')}</p>
+      <p className="prompt-label">{t(lang, 'speakPrompt')}</p>
       <div className="card prompt-card">
         <div className="tr big">{item.tr[lang]}</div>
         {!revealed && <p className="muted small">{t(lang, 'speakHint')}</p>}
@@ -48,13 +49,13 @@ export function SpeakExercise({ item, lang, slow, onGrade }: Props) {
           <p className="prompt-label">{t(lang, 'howDidItGo')}</p>
           <div className="self-grade">
             <button className="self right" onClick={() => onGrade('right')}>
-              <span aria-hidden>✓</span> {t(lang, 'selfRight')}
+              <Icon name="check" /> {t(lang, 'selfRight')}
             </button>
             <button className="self almost" onClick={() => onGrade('almost')}>
-              <span aria-hidden>≈</span> {t(lang, 'selfAlmost')}
+              <Icon name="circle-check" /> {t(lang, 'selfAlmost')}
             </button>
             <button className="self wrong" onClick={() => onGrade('wrong')}>
-              <span aria-hidden>↺</span> {t(lang, 'selfNotYet')}
+              <Icon name="rotate-ccw" /> {t(lang, 'selfNotYet')}
             </button>
           </div>
         </>

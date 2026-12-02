@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react';
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import { shareText, type ShareResult } from '../env';
+import { Icon } from '../icons';
 
 interface Props {
   lang: Lang;
@@ -26,7 +27,7 @@ export function ShareButton({ lang, title, getText, children }: Props) {
           setResult(r === 'shared' ? null : r);
         }}
       >
-        📤 {children}
+        <Icon name="share-2" size={20} /> {children}
       </button>
       {result === 'copied' && <p className="small">✓ {t(lang, 'textCopied')}</p>}
       {result === 'failed' && (

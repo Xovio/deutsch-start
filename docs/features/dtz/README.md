@@ -1,5 +1,5 @@
 # DTZ-Prüfung & B1
-**Stand:** 2026-12-02 · **Status:** live
+**Stand:** 2026-12-03 · **Status:** live
 
 ## Zweck
 Recherche-Empfehlung 16: **Bis B1 erweitern, aber nicht duplizieren.**
@@ -11,7 +11,7 @@ Recherche-Empfehlung 16: **Bis B1 erweitern, aber nicht duplizieren.**
   - B1-Schreibaufgaben (siehe [Brief verstehen & E-Mail schreiben](../briefe-schreiben/README.md)).
 
 ## Wie es funktioniert
-- **Einstieg:** Banner „Іспит DTZ і рівень B1“ auf der Startseite (unter dem Test „Leben in Deutschland“), Route `/dtz`.
+- **Einstieg:** Zeile „Іспит DTZ і рівень B1“ im Tab **Üben** unter „Іспити“ (nach dem Test „Leben in Deutschland“), Route `/dtz`.
 - **Einleitung:** Was der DTZ ist, Dauer (schriftlich etwa 100 Minuten, mündlich etwa 15 Minuten zu zweit), Ergebnis A2/B1.
 - **Prüfungsteile:** Hören, Lesen, Schreiben, Sprechen. Je eine kurze Erklärung, dazu ein Knopf „In der App üben“ (`practice`-Route):
   - Lesen → `/briefe`,
@@ -30,7 +30,7 @@ Recherche-Empfehlung 16: **Bis B1 erweitern, aber nicht duplizieren.**
 
 ## Dateien
 - `src/content/dtz.json`: `asOf`, `intro`, `note`, `parts[]` (`practice` optional), `phraseGroups[]` (Sätze im Format der Sofort-Hilfe, IDs `dtz-…`), `links[]`.
-- `src/screens/Dtz.tsx`, Route in `src/App.tsx`, Banner in `src/screens/Home.tsx`.
+- `src/screens/Dtz.tsx`, Route in `src/App.tsx`, Zeile in `src/screens/Practice.tsx`.
 - `src/content/types.ts`: `DtzContent`; `Level` um `B1` erweitert. `WritingTask.level` ist ein Pflichtfeld.
 - `scripts/check-content.mjs` prüft:
   - Übersetzungen und eindeutige IDs,

@@ -1,5 +1,5 @@
 # Sofort-Hilfe
-**Stand:** 2026-12-01 · **Status:** live
+**Stand:** 2026-12-03 · **Status:** live
 
 ## Zweck
 Hilfe ohne Lernen: In einer Notsituation oder beim Amt sofort den richtigen Satz zeigen oder vorlesen lassen.
@@ -7,7 +7,7 @@ Hilfe ohne Lernen: In einer Notsituation oder beim Amt sofort den richtigen Satz
 ## Wie es funktioniert
 - Notrufnummern (112, 110, 116 117) als `tel:`-Links.
 - Satzgruppen: Verständigung, Notfall, Arzt, Amt, Kind krank. Tippen auf einen Satz → **Vollbild** (großer Text zum Hinhalten) + Vorlesen.
-- Prominent auf der Startseite (rote Kachel).
+- Eigener Tab **Hilfe** in der unteren Navigation (`#/help`) – von jeder Hauptseite mit einem Tipp erreichbar. Notrufnummern bleiben rot.
 
 ## Dateien
 `src/content/help.json`, `src/screens/Help.tsx`

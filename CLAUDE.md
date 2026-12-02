@@ -43,7 +43,7 @@ Kostenlose Lern-App, die Menschen, die neu nach Deutschland kommen, **zuerst das
 | Wiederholung / Spaced Repetition | [docs/features/wiederholung](docs/features/wiederholung/README.md) | `src/srs.ts` |
 | Sofort-Hilfe | [docs/features/sofort-hilfe](docs/features/sofort-hilfe/README.md) | `src/content/help.json`, `src/screens/Help.tsx` |
 | Wissensdatenbank | [docs/features/wissensdatenbank](docs/features/wissensdatenbank/README.md) | `src/content/knowledge.json`, `src/screens/Knowledge.tsx` |
-| Design, Farben, Hell/Dunkel | [docs/features/design](docs/features/design/README.md) | `src/styles.css`, `src/theme.ts` |
+| Design-System, Icons, Navigation (Tabs), Farben, Hell/Dunkel | [docs/features/design](docs/features/design/README.md) | `src/styles.css`, `src/icons.tsx`, `src/components.tsx`, `src/theme.ts` |
 | Speicher, Einstellungen | [docs/features/speicher-einstellungen](docs/features/speicher-einstellungen/README.md) | `src/storage.ts`, `src/screens/Settings.tsx` |
 | Sprachausgabe, Audiodateien, mehrere Stimmen | [docs/features/sprachausgabe](docs/features/sprachausgabe/README.md) | `src/speech.ts`, `src/content/audio.json`, `public/audio/` |
 | Erklärsprachen, UI-Texte, RTL | [docs/features/mehrsprachigkeit](docs/features/mehrsprachigkeit/README.md) | `src/content/languages.json`, `src/languages.ts`, `src/i18n.ts`, `src/content/types.ts` |

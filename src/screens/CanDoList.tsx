@@ -2,10 +2,11 @@ import { canDos } from '../content';
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import type { AppState } from '../storage';
-import { De, Header, SpeakButton } from '../components';
+import { De, Header, SpeakButton, Chevron } from '../components';
 import { MissionBox } from '../components/MissionBox';
 import { ShareButton } from '../components/ShareButton';
 import { canDoShareText } from '../share';
+import { Icon } from '../icons';
 
 interface Props {
   state: AppState;
@@ -33,7 +34,7 @@ export function CanDoList({ state, lang, update, go }: Props) {
       <main className="content">
         <section className="card days-card">
           <span className="days-num" aria-hidden>
-            🌱 {state.daysWithGerman}
+            <Icon name="sprout" size={28} /> {state.daysWithGerman}
           </span>
           <span>
             <strong>{t(lang, 'daysWithGerman')}</strong>
@@ -59,11 +60,11 @@ export function CanDoList({ state, lang, update, go }: Props) {
                     <span className="cando-text">
                       <De text={canDo.de} articles={false} className="cando-de" />
                       <small className="muted">
-                        {module.icon} {canDo.tr[lang]}
+                        {canDo.tr[lang]}
                       </small>
                       {!used && <MissionBox mission={lesson.mission} lang={lang} slow={state.slowSpeech} compact />}
                       <button className={`chip${used ? ' on' : ''}`} aria-pressed={used} onClick={() => toggleUsed(canDo.id)}>
-                        {used ? '🌟' : '☆'} {t(lang, 'usedInLife')}
+                        <Icon name="star" size={18} style={used ? { fill: 'currentColor' } : undefined} /> {t(lang, 'usedInLife')}
                       </button>
                     </span>
                     <SpeakButton text={canDo.de} lang={lang} slow={state.slowSpeech} />
@@ -88,15 +89,15 @@ export function CanDoList({ state, lang, update, go }: Props) {
                 <li key={canDo.id}>
                   <button className="cando-item upcoming" onClick={() => go(`/lesson/${lesson.id}`)}>
                     <span className="cando-check" aria-hidden>
-                      🎯
+                      <Icon name="target" size={18} />
                     </span>
                     <span className="cando-text">
                       <De text={canDo.de} articles={false} className="cando-de" />
                       <small className="muted">
-                        {module.icon} {canDo.tr[lang]}
+                        {canDo.tr[lang]}
                       </small>
                     </span>
-                    <span className="chev">›</span>
+                    <Chevron />
                   </button>
                 </li>
               ))}

@@ -4,6 +4,7 @@ import { t } from '../i18n';
 import type { AppState, StudyPlan } from '../storage';
 import { Header } from '../components';
 import { exportIcs, planContent, planSentence, weekdayName, weekdayOrder } from '../plan';
+import { Icon } from '../icons';
 
 interface Props {
   state: AppState;
@@ -47,7 +48,7 @@ export function Plan({ state, lang, update, go }: Props) {
                 aria-pressed={draft.anchor === a.id}
                 onClick={() => set({ anchor: a.id })}
               >
-                <span aria-hidden>{a.icon}</span> {a.text[lang]}
+                <Icon name={a.icon} style={{ color: 'var(--primary)' }} /> {a.text[lang]}
               </button>
             ))}
             <button
@@ -55,7 +56,7 @@ export function Plan({ state, lang, update, go }: Props) {
               aria-pressed={draft.anchor === 'custom'}
               onClick={() => set({ anchor: 'custom' })}
             >
-              <span aria-hidden>✏️</span> {t(lang, 'planCustom')}
+              <Icon name="pencil" style={{ color: 'var(--primary)' }} /> {t(lang, 'planCustom')}
             </button>
           </div>
           {draft.anchor === 'custom' && (
@@ -116,11 +117,11 @@ export function Plan({ state, lang, update, go }: Props) {
 
         {current && (
           <section className="card">
-            <h2>📅 {t(lang, 'planCalendar')}</h2>
+            <h2 className="with-icon"><Icon name="calendar" /> {t(lang, 'planCalendar')}</h2>
             <p className="muted">{t(lang, 'planCalendarHint')}</p>
             {canRemind ? (
               <button className="btn" onClick={() => exportIcs(current, lang)}>
-                📅 {t(lang, 'planCalendar')}
+                <Icon name="calendar" size={20} /> {t(lang, 'planCalendar')}
               </button>
             ) : (
               <p className="small">{t(lang, 'planNeedTime')}</p>

@@ -4,6 +4,7 @@ import { t, type StringKey } from '../i18n';
 import type { AppState } from '../storage';
 import { Header } from '../components';
 import { ShareButton } from '../components/ShareButton';
+import { Icon } from '../icons';
 
 interface Props {
   state: AppState;
@@ -96,7 +97,7 @@ export function Feedback({ state, lang, go }: Props) {
         </section>
 
         <p className="trust">
-          <span aria-hidden>🔒</span>
+          <Icon name="lock" size={20} />
           <span>{t(lang, 'fbPrivacy')}</span>
         </p>
       </main>

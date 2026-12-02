@@ -7,7 +7,7 @@
   "sections": [
     {
       "id": "h-verstaendigung",
-      "icon": "💬",
+      "icon": "message-circle",
       "title": { "uk": "Порозумітися", "en": "Communicating" },
       "phrases": [
         { "id": "h1", "de": "Ich verstehe nicht.", "tr": { "uk": "Я не розумію.", "en": "I don’t understand." } },
@@ -20,7 +20,7 @@
     },
     {
       "id": "h-notfall",
-      "icon": "🆘",
+      "icon": "life-buoy",
       "title": { "uk": "Екстрений випадок", "en": "Emergency" },
       "phrases": [
         { "id": "h10", "de": "Hilfe! Bitte rufen Sie einen Krankenwagen!", "tr": { "uk": "Допоможіть! Будь ласка, викличте швидку!", "en": "Help! Please call an ambulance!" } },
@@ -32,7 +32,7 @@
     },
     {
       "id": "h-arzt",
-      "icon": "🩺",
+      "icon": "stethoscope",
       "title": { "uk": "У лікаря", "en": "At the doctor’s" },
       "phrases": [
         { "id": "h20", "de": "Ich möchte einen Termin machen.", "tr": { "uk": "Я хочу записатися на прийом.", "en": "I would like to make an appointment." } },
@@ -43,7 +43,7 @@
     },
     {
       "id": "h-amt",
-      "icon": "🏛️",
+      "icon": "landmark",
       "title": { "uk": "В установі", "en": "At an office" },
       "phrases": [
         { "id": "h30", "de": "Ich habe einen Termin um … Uhr.", "tr": { "uk": "У мене призначено на … годину.", "en": "I have an appointment at … o’clock." } },
@@ -55,7 +55,7 @@
     },
     {
       "id": "h-kind",
-      "icon": "🧸",
+      "icon": "baby",
       "title": { "uk": "Дитина захворіла", "en": "My child is ill" },
       "phrases": [
         { "id": "h40", "de": "Mein Kind ist krank.", "tr": { "uk": "Моя дитина захворіла.", "en": "My child is ill." } },

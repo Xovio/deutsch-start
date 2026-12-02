@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { Lang } from '../content/types';
 import { t } from '../i18n';
 import { APP_URL, copyText, isInAppBrowser, storageWorks, useOfflineReady } from '../env';
+import { Icon } from '../icons';
 
 const DISMISS_KEY = 'deutsch-start-inapp-dismissed';
 
@@ -26,7 +27,7 @@ export function EnvNotice({ lang }: { lang: Lang }) {
   if (!canStore) {
     return (
       <p className="notice" role="status">
-        <span aria-hidden>💾</span>
+        <Icon name="hard-drive" size={20} />
         <span>{t(lang, 'noStorage')}</span>
       </p>
     );
@@ -35,13 +36,13 @@ export function EnvNotice({ lang }: { lang: Lang }) {
 
   return (
     <section className="notice notice-block" role="status">
-      <strong>
-        <span aria-hidden>🌐</span> {t(lang, 'inAppTitle')}
+      <strong className="with-icon">
+        <Icon name="globe" size={20} /> {t(lang, 'inAppTitle')}
       </strong>
       <span>{t(lang, 'inAppText')}</span>
       <div className="row">
         <button className="btn primary" onClick={async () => setCopied(await copyText(APP_URL))}>
-          🔗 {t(lang, 'copyLink')}
+          <Icon name="link" size={18} /> {t(lang, 'copyLink')}
         </button>
         <button
           className="btn"
@@ -73,7 +74,7 @@ export function OfflineStatus({ lang }: { lang: Lang }) {
   if (!ready) return null;
   return (
     <p className="muted small center offline-ready">
-      <span aria-hidden>✓</span> {t(lang, 'offlineReady')}
+      ✓ {t(lang, 'offlineReady')}
     </p>
   );
 }
